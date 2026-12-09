@@ -1,0 +1,4831 @@
+{
+  "items": [
+    {
+      "category": "🔴 立即关注",
+      "summary": "美联储今日美东 14:00 公布 2026 年最后一次利率决议，主席 Warsh 14:30 召开发布会。据 Kobeissi，尽管 Trump 呼吁降息，市场普遍预期加息 25 个基点。",
+      "author": "0xDamien",
+      "id": "2130666435303424337",
+      "sources": [
+        {
+          "id": "2130666435303424337",
+          "author": "0xDamien",
+          "url": "https://x.com/0xDamien/status/2130666435303424337",
+          "published_at": "Wed Dec 09 14:10:38 +0000 2026"
+        }
+      ],
+      "icon": "🏦",
+      "resonance": false,
+      "event": "美联储今日利率决议",
+      "new_information": "决议今日 14:00 ET 公布，市场普遍预期加息 25bp",
+      "urgency_reason": "利率决议今日美东 14:00 公布，市场预期加息 25 个基点，与总统的降息呼吁相反",
+      "attention_source_ids": [
+        "2130666435303424337"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130666435303424337",
+          "passage_id": "q1",
+          "quote": "Today, at 2 PM ET, the Fed is set to announce its final interest rate decision of 2026, followed by Fed Chair Warsh's press conference at 2:30 PM ET."
+        },
+        {
+          "source_id": "2130666435303424337",
+          "passage_id": "q2",
+          "quote": "President Trump has called on the Fed to cut rates, with his aide even sending an email directly to Fed board members urging lower rates this weekend."
+        },
+        {
+          "source_id": "2130666435303424337",
+          "passage_id": "q3",
+          "quote": "Despite this, the Fed is widely expected to RAISE interest rates by 25 basis points today."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔴 立即关注",
+      "summary": "英伟达延期的 10-Q 最后期限为今日美东 17:30（北京时间 12 月 10 日 06:30）。据 Kobeissi，逾期将用尽 SEC 延期，并面临不符合 Nasdaq 上市要求的问题。",
+      "author": "Cato_KT",
+      "id": "2130644285418869032",
+      "sources": [
+        {
+          "id": "2130644285418869032",
+          "author": "Cato_KT",
+          "url": "https://x.com/Cato_KT/status/2130644285418869032",
+          "published_at": "Wed Dec 09 12:42:37 +0000 2026"
+        },
+        {
+          "id": "2130666435303424337",
+          "author": "0xDamien",
+          "url": "https://x.com/0xDamien/status/2130666435303424337",
+          "published_at": "Wed Dec 09 14:10:38 +0000 2026"
+        }
+      ],
+      "icon": "⏰",
+      "resonance": false,
+      "event": "英伟达延期 10-Q 今日截止",
+      "new_information": "截止时间明确到今日美东 17:30，并写明逾期将用尽 SEC 延期、面临 Nasdaq 上市合规问题",
+      "urgency_reason": "今日美东 17:30 为最后提交期限，逾期将面临 Nasdaq 上市合规问题",
+      "attention_source_ids": [
+        "2130644285418869032",
+        "2130666435303424337"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130644285418869032",
+          "passage_id": "t0",
+          "quote": "北京时间12月10日凌晨06:30分，是英伟达第三季度10-Q报告延期提交的最后日期"
+        },
+        {
+          "source_id": "2130666435303424337",
+          "passage_id": "q4",
+          "quote": "Meanwhile, Nvidia, $NVDA, faces a 5:30 PM ET deadline to submit its delayed 10-Q filing after utilizing its 5-day extension last week."
+        },
+        {
+          "source_id": "2130666435303424337",
+          "passage_id": "q5",
+          "quote": "If Nvidia fails to file by today's deadline, it will have exhausted its SEC extension and face noncompliance with Nasdaq's listing requirements."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Saturn 的 STRN 今日在 Binance Alpha 首发 TGE，并已上线 Bithumb。0xSleepinRain 称其以 Strategy 的 STRC 优先股为底层、初始流通约 15%-16%，计划等抛压结束并出现吸筹 K 线后再参与。另有用户称其空投要到明年 12 月 7 日才能领完。",
+      "author": "0xSleepinRain",
+      "id": "2130667066747465767",
+      "sources": [
+        {
+          "id": "2130667066747465767",
+          "author": "0xSleepinRain",
+          "url": "https://x.com/0xSleepinRain/status/2130667066747465767",
+          "published_at": "Wed Dec 09 14:13:09 +0000 2026"
+        },
+        {
+          "id": "2130675333833871862",
+          "author": "saturn_credit",
+          "url": "https://x.com/saturn_credit/status/2130675333833871862",
+          "published_at": "Wed Dec 09 14:46:00 +0000 2026"
+        },
+        {
+          "id": "2130673858328060171",
+          "author": "zaijin338191",
+          "url": "https://x.com/zaijin338191/status/2130673858328060171",
+          "published_at": "Wed Dec 09 14:40:08 +0000 2026"
+        }
+      ],
+      "icon": "🪐",
+      "resonance": true,
+      "event": "Saturn STRN TGE 上线",
+      "new_information": "TGE 与 Bithumb 上线、初始流通比例、作者的参与条件，以及空投分期领取期限",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130667066747465767",
+        "2130675333833871862",
+        "2130673858328060171"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130667066747465767",
+          "passage_id": "t0",
+          "quote": "Saturn今天tge了，binance alpha首发（这也是bn被盗后第一个alpha项目），写这篇内容时的价格是170m。顺嘴说一句，能在这种市场行情中tge，是一件非常不容易的事情。一般情况下，从利益最大化的角度来看，项目方完全可以再拖一段时间，等到市场情绪好起来后再tge。"
+        },
+        {
+          "source_id": "2130667066747465767",
+          "passage_id": "t1",
+          "quote": "先简单介绍一下这个项目： @saturn_credit 是一个基于微策略的strc优先股构建的收益型稳定币项目。这种稳定币模式我们已经见过很多次了，主要看项目方的风控机制和底层资产的稳定性。"
+        },
+        {
+          "source_id": "2130667066747465767",
+          "passage_id": "t11",
+          "quote": "2、总供应量1b，35.6%给到生态，23.9%给到核心贡献者，19.1%给到reserves，21.4%给到投资者。空投，以及后续激励是从生态allocation中出的。tge初始流通大概是15%-16%左右。"
+        },
+        {
+          "source_id": "2130667066747465767",
+          "passage_id": "t13",
+          "quote": "总的来说，这个币算是当前市场上为数不多的新币，如果在抛压结束后，有一个吸筹k线的话（横盘一段时间然后跌破+很快被收回），我会参与一下，它有可能会走出一个类似于 $CHIP tge 时的价格行为。"
+        },
+        {
+          "source_id": "2130675333833871862",
+          "passage_id": "t0",
+          "quote": "$STRN is now live on @BithumbOfficial https://t.co/aG0nzSujgD"
+        },
+        {
+          "source_id": "2130673858328060171",
+          "passage_id": "q3",
+          "quote": "▪️坏消息：得领到明年12月7号才能领完，今天就解锁 922 枚 $STRN 价值165U，回本遥遥无期😂 https://t.co/KBQWm72mlL"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Predict.fun 的 $PREDICT TGE 及第一季空投定于 12 月 11 日 9:00 UTC 开放领取。用户须在当日 7:00 UTC 前，在 TGE 即时解锁 35% 份额与 12 个月按月领取全部份额之间选定；逾期未选只能按月分期领取。",
+      "author": "predictdotfun",
+      "id": "2130671378827468807",
+      "sources": [
+        {
+          "id": "2130671378827468807",
+          "author": "predictdotfun",
+          "url": "https://x.com/predictdotfun/status/2130671378827468807",
+          "published_at": "Wed Dec 09 14:30:17 +0000 2026"
+        },
+        {
+          "id": "2130673858328060171",
+          "author": "zaijin338191",
+          "url": "https://x.com/zaijin338191/status/2130673858328060171",
+          "published_at": "Wed Dec 09 14:40:08 +0000 2026"
+        }
+      ],
+      "icon": "🎯",
+      "resonance": false,
+      "event": "$PREDICT TGE 与空投领取",
+      "new_information": "领取日期确定为 12 月 11 日，领取方式须在 7:00 UTC 前选定",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130671378827468807",
+        "2130673858328060171"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130671378827468807",
+          "passage_id": "t1",
+          "quote": "The $PREDICT TGE and Season 1 airdrop claims will now take place on FRIDAY, DECEMBER 11TH, at 9AM UTC."
+        },
+        {
+          "source_id": "2130671378827468807",
+          "passage_id": "t3",
+          "quote": "⚡ Instant Unlock: 35% of your allocation at TGE."
+        },
+        {
+          "source_id": "2130671378827468807",
+          "passage_id": "t4",
+          "quote": "⌛ Vesting: 100% of your allocation, distributed monthly over 12 months."
+        },
+        {
+          "source_id": "2130671378827468807",
+          "passage_id": "t5",
+          "quote": "Important: The claim selection window will close two hours before airdrop claims open, at 7AM UTC."
+        },
+        {
+          "source_id": "2130671378827468807",
+          "passage_id": "t6",
+          "quote": "All selections will become final at this deadline. If you haven't confirmed your selection, Vesting will become your only available option."
+        },
+        {
+          "source_id": "2130673858328060171",
+          "passage_id": "t1",
+          "quote": "后天下午5点领取第一季的 solana:5FtV5gisCyCqJHsiCne4pX2r6d2YPRF9Kcfx2DKvmeta 空投 https://t.co/w271iV78sI"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "VolatilityShares 的 3 倍 Bitcoin、Ether、黄金、原油、天然气和白银 ETF 已获生效，计划明日上市。Balchunas 称，由于 40 Act 不允许 3 倍杠杆，这些产品改用 33 Act 结构。",
+      "author": "EricBalchunas",
+      "id": "2130675700268945713",
+      "sources": [
+        {
+          "id": "2130675700268945713",
+          "author": "EricBalchunas",
+          "url": "https://x.com/EricBalchunas/status/2130675700268945713",
+          "published_at": "Wed Dec 09 14:47:27 +0000 2026"
+        }
+      ],
+      "icon": "🔺",
+      "resonance": false,
+      "event": "VolatilityShares 3 倍 ETF 上市",
+      "new_information": "BTC、ETH 等 3 倍 ETF 获生效，明日上市",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130675700268945713"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130675700268945713",
+          "passage_id": "t0",
+          "quote": "Launching Tomorrow: 3x Bitcoin, 3x Gold, 3x Crude, 3x Ether, 3x NatGas and 3x Silver ETFs have just been declared effective and are scheduled to list tomorrow via VolatilityShares who got creative. You can’t do 3x in 40 act so they used 33 Act.  ETFs, like Life, finds a way… https://t.co/rzbXK6QK7E"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Variational 已上线 Cloudflare（NET）永续合约，零手续费，最高 20 倍杠杆。",
+      "author": "variational_io",
+      "id": "2130666907565281415",
+      "sources": [
+        {
+          "id": "2130666907565281415",
+          "author": "variational_io",
+          "url": "https://x.com/variational_io/status/2130666907565281415",
+          "published_at": "Wed Dec 09 14:12:31 +0000 2026"
+        }
+      ],
+      "icon": "☁️",
+      "resonance": false,
+      "event": "Variational 上线 Cloudflare NET 永续",
+      "new_information": "可交易 NET 永续，零费率、最高 20 倍杠杆",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130666907565281415"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130666907565281415",
+          "passage_id": "t0",
+          "quote": "Cloudflare $NET perps are now live with zero fees and up to 20x leverage. https://t.co/R7Ns2Tafpu"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Culper Research 宣布做空 AppLovin（APP）。该机构认为，APP 近期电商客户激增是由与中国、香港及东南亚诈骗经济相关的空壳和诈骗店铺推动，并点名 Prince Group、Huione 和 14K Triad。",
+      "author": "CulperResearch",
+      "id": "2130367389359657080",
+      "sources": [
+        {
+          "id": "2130367389359657080",
+          "author": "CulperResearch",
+          "url": "https://x.com/CulperResearch/status/2130367389359657080",
+          "published_at": "Tue Dec 08 18:22:20 +0000 2026"
+        }
+      ],
+      "icon": "🩳",
+      "resonance": false,
+      "event": "Culper 做空 AppLovin",
+      "new_information": "指称电商客户增长来自诈骗关联店铺",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130367389359657080"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130367389359657080",
+          "passage_id": "t0",
+          "quote": "NEW: We are short AppLovin $APP. We believe $APP's recent surge in eCom customers has been driven by shell and scam storefronts tied to China, Hong Kong and Southeast Asia's scam economy, including the Prince Group, Huione, and the 14K Triad. https://t.co/UL3WBfSnjl"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "sjdedic 认为，几年前那批 DePIN 项目是被忽视的机会：资本开支已投入、短线投资者已离场，收入已追上代币当初的承诺，不少项目估值已远低于收入所能支撑的水平。他称因收入发生在链下、难以实时追踪，所以少有人察觉。",
+      "author": "sjdedic",
+      "id": "2130337137438433449",
+      "sources": [
+        {
+          "id": "2130337137438433449",
+          "author": "sjdedic",
+          "url": "https://x.com/sjdedic/status/2130337137438433449",
+          "published_at": "Tue Dec 08 16:22:07 +0000 2026"
+        }
+      ],
+      "icon": "📡",
+      "resonance": false,
+      "event": "sjdedic 的 DePIN 板块低估论",
+      "new_information": "作者认为不少 DePIN 项目的收入已超出其估值所反映的水平",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130337137438433449"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130337137438433449",
+          "passage_id": "t7",
+          "quote": "But all three are in the past now. The capex is spent, the networks are built, the bad investors have sold."
+        },
+        {
+          "source_id": "2130337137438433449",
+          "passage_id": "t8",
+          "quote": "And in the meantime, the gap closed. Revenue caught up with what the tokens were promising all along, while valuations have come down. I'd go even further: the gap has flipped. Valuations are now far below what the revenue in many cases justifies."
+        },
+        {
+          "source_id": "2130337137438433449",
+          "passage_id": "t10",
+          "quote": "Nobody notices, because that revenue happens offchain and you can't track it in real time like you can with most onchain businesses."
+        },
+        {
+          "source_id": "2130337137438433449",
+          "passage_id": "t12",
+          "quote": "If you're looking for dirt cheap entries into interesting businesses with fast growing revenue, this is the sector to dig into."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Gavin Baker 在 Morgan Stanley 访谈中称，按不同口径，英伟达估值倍数仅为互联网泡沫时期思科峰值的 10%-20%，更值得警惕的是资本支出泡沫。仓位管理上，他根据新信息每次只调整 25 或 50 个基点，并自认属于“后期加倍”而非“早期恐慌”型投资者。",
+      "author": "BoringBiz_",
+      "id": "2130467614246014998",
+      "sources": [
+        {
+          "id": "2130467614246014998",
+          "author": "BoringBiz_",
+          "url": "https://x.com/BoringBiz_/status/2130467614246014998",
+          "published_at": "Wed Dec 09 01:00:36 +0000 2026"
+        },
+        {
+          "id": "2130659362964378015",
+          "author": "JasonZX",
+          "url": "https://x.com/JasonZX/status/2130659362964378015",
+          "published_at": "Wed Dec 09 13:42:32 +0000 2026"
+        }
+      ],
+      "icon": "🧠",
+      "resonance": false,
+      "event": "Gavin Baker 谈 AI 股与仓位",
+      "new_information": "给出英伟达估值对比与渐进式调仓方法",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130467614246014998",
+        "2130659362964378015"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130467614246014998",
+          "passage_id": "t4",
+          "quote": "2. Depending on whether you use forward or trailing numbers, Nvidia trades at roughly 10% to 20% of the multiple Cisco carried in the dot com bubble. There is no valuation bubble, according to Gavin. A true bubble would be a world with none of today's constraints, where TSMC and the memory makers add all the capacity they want and you can build every turbine"
+        },
+        {
+          "source_id": "2130467614246014998",
+          "passage_id": "t23",
+          "quote": "13. He runs big positions, and the danger is getting attached to one you have not traded in a long time. If a 12% position has sat untouched for two years, cutting it quickly is a huge decision. So he is almost always moving incrementally. When something happens outside his probability space, he sells 25 bps, then 50, then 25 more"
+        },
+        {
+          "source_id": "2130467614246014998",
+          "passage_id": "t25",
+          "quote": "15. The most important thing in investing that cannot be taught is making rational decisions after you have been very wrong. His mentor at Fidelity, who he believes ran more money than any woman in history, told him you either panic early or double down late, and you can never mix the two. Gavin is a double-down-late investor. He has never met anyone who can"
+        },
+        {
+          "source_id": "2130659362964378015",
+          "passage_id": "t3",
+          "quote": "2. 目前AI产业并不存在类似互联网泡沫时期的估值泡沫。根据不同的盈利计算口径，英伟达的估值倍数仅相当于互联网泡沫时期思科峰值估值倍数的10%至20%。估值泡沫与资本支出泡沫是两个不同的概念，目前更值得警惕的是后者。"
+        },
+        {
+          "source_id": "2130659362964378015",
+          "passage_id": "t20",
+          "quote": "19. 重仓投资必须在坚定信念与灵活性之间保持平衡。长期持有的大额仓位容易使投资者产生情感依附。他倾向于根据新增信息，每次调整投资组合权重的0.25或0.5个百分点，通过贝叶斯更新不断修正自己对未来的概率判断。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Google Quantum AI 估算，至多 13 台量子联网（或 37 台经典联网）的量子计算机可将 secp256k1 私钥恢复缩至约 21 秒，比特币在途交易被截获概率由约 61% 升至约 96%；所需机器尚不存在。",
+      "author": "nic_carter",
+      "id": "2130578815994802293",
+      "sources": [
+        {
+          "id": "2130578815994802293",
+          "author": "nic_carter",
+          "url": "https://x.com/nic_carter/status/2130578815994802293",
+          "published_at": "Wed Dec 09 08:22:28 +0000 2026"
+        },
+        {
+          "id": "2130620752671949267",
+          "author": "BTCconsortium",
+          "url": "https://x.com/BTCconsortium/status/2130620752671949267",
+          "published_at": "Wed Dec 09 11:09:07 +0000 2026"
+        },
+        {
+          "id": "2130639763455762465",
+          "author": "coinbureau",
+          "url": "https://x.com/coinbureau/status/2130639763455762465",
+          "published_at": "Wed Dec 09 12:24:39 +0000 2026"
+        },
+        {
+          "id": "2130646909022802220",
+          "author": "Cointelegraph",
+          "url": "https://x.com/Cointelegraph/status/2130646909022802220",
+          "published_at": "Wed Dec 09 12:53:03 +0000 2026"
+        },
+        {
+          "id": "2130628493759115329",
+          "author": "martypartymusic",
+          "url": "https://x.com/martypartymusic/status/2130628493759115329",
+          "published_at": "Wed Dec 09 11:39:52 +0000 2026"
+        },
+        {
+          "id": "2130656908839424039",
+          "author": "WatcherGuru",
+          "url": "https://x.com/WatcherGuru/status/2130656908839424039",
+          "published_at": "Wed Dec 09 13:32:47 +0000 2026"
+        },
+        {
+          "id": "2130636457522217024",
+          "author": "AshCrypto",
+          "url": "https://x.com/AshCrypto/status/2130636457522217024",
+          "published_at": "Wed Dec 09 12:11:31 +0000 2026"
+        },
+        {
+          "id": "2130645734722564449",
+          "author": "zkDragon",
+          "url": "https://x.com/zkDragon/status/2130645734722564449",
+          "published_at": "Wed Dec 09 12:48:23 +0000 2026"
+        }
+      ],
+      "icon": "⚛️",
+      "resonance": true,
+      "event": "Google 量子并行攻击 secp256k1 的资源估算",
+      "new_information": "并行化可把私钥恢复缩至约 21 秒，在途交易截获成功率升至约 96%",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130578815994802293",
+        "2130620752671949267",
+        "2130639763455762465",
+        "2130646909022802220",
+        "2130628493759115329",
+        "2130656908839424039",
+        "2130636457522217024",
+        "2130645734722564449"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130578815994802293",
+          "passage_id": "t1",
+          "quote": "\"We estimate that at most 13 quantumly networked machines or at most 37 classically networked machines are sufficient to cut the private-key recovery time down to ∼ 21 seconds on a fast-clock superconducting architecture for the secp256k1 elliptic curve group used by major cryptocurrencies. This increases the success probability of on-spend attacks in"
+        },
+        {
+          "source_id": "2130578815994802293",
+          "passage_id": "t2",
+          "quote": "Bitcoin from ∼ 61% to ∼ 96% and, for the first time, brings the specter of on-spend attacks to Ethereum.\""
+        },
+        {
+          "source_id": "2130620752671949267",
+          "passage_id": "t1",
+          "quote": "The paper is a theoretical resource estimate that includes no new machine or experiment, and nothing changes for Bitcoin today."
+        },
+        {
+          "source_id": "2130620752671949267",
+          "passage_id": "t4",
+          "quote": "Those numbers describe an attacker who already has that fleet of quantum machines built and primed. Not even one such machine is known to exist today, and most expert estimates do not expect one before the 2030s."
+        },
+        {
+          "source_id": "2130639763455762465",
+          "passage_id": "t1",
+          "quote": "Google Quantum AI researchers found that linking around 13 quantum machines (or around 37 on a classical network) could speed up Shor's algorithm against secp256k1, the elliptic curve behind Bitcoin and Ethereum."
+        },
+        {
+          "source_id": "2130639763455762465",
+          "passage_id": "t6",
+          "quote": "No such machine exists yet, and the paper gives no timeline."
+        },
+        {
+          "source_id": "2130646909022802220",
+          "passage_id": "t0",
+          "quote": "⚡️ JUST IN: Google Quantum AI researchers estimate that a fleet of up to 37 advanced quantum computers working in parallel could recover crypto private keys in just 21 seconds."
+        },
+        {
+          "source_id": "2130646909022802220",
+          "passage_id": "t1",
+          "quote": "No existing technology is capable of executing such an attack. https://t.co/tbAHzdioWh"
+        },
+        {
+          "source_id": "2130628493759115329",
+          "passage_id": "t2",
+          "quote": "Researchers including Tanuj Khattar, Adam Zalcman, Ryan Babbush, and Craig Gidney (Google Quantum AI) estimated that at most 13 quantumly networked machines (or 37 classically networked ones) working in parallel could cut private-key recovery time for Bitcoin’s secp256k1 elliptic curve down to roughly 21 seconds on a fast-clock superconducting architecture.⁠"
+        },
+        {
+          "source_id": "2130656908839424039",
+          "passage_id": "t0",
+          "quote": "JUST IN: Google Quantum AI estimates 13 advanced quantum computers working together could crack a Bitcoin private key in just 21 seconds."
+        },
+        {
+          "source_id": "2130636457522217024",
+          "passage_id": "t2",
+          "quote": "In fact, cracking a Bitcoin key in just 21 seconds would require 13 to 37 advanced quantum computers working together. That technology doesn't exist yet."
+        },
+        {
+          "source_id": "2130645734722564449",
+          "passage_id": "q1",
+          "quote": "\"We estimate that at most 13 quantumly networked machines or at most 37 classically networked machines are sufficient to cut the private-key recovery time down to ∼ 21 seconds on a fast-clock superconducting architecture for the secp256k1 elliptic curve group used by major cryptocurrencies. This increases the success probability of on-spend attacks in"
+        },
+        {
+          "source_id": "2130645734722564449",
+          "passage_id": "q2",
+          "quote": "Bitcoin from ∼ 61% to ∼ 96% and, for the first time, brings the specter of on-spend attacks to Ethereum.\""
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Raullen 称已把 BN254 经典攻击的一次性预计算降至约 68 位，但一年内建表仍需数十亿美元 ASIC；表建成后，伪造 Groth16 证明（如 Tornado Cash）仅需约 4.8 万美元 GPU 租金。",
+      "author": "Raullen",
+      "id": "2130522955893682391",
+      "sources": [
+        {
+          "id": "2130522955893682391",
+          "author": "Raullen",
+          "url": "https://x.com/Raullen/status/2130522955893682391",
+          "published_at": "Wed Dec 09 04:40:30 +0000 2026"
+        }
+      ],
+      "icon": "🧮",
+      "resonance": false,
+      "event": "Raullen 团队的 BN254 经典攻击成本测算",
+      "new_information": "给出一次性建表成本，以及建表后伪造 Groth16 证明约 4.8 万美元的成本",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130522955893682391"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130522955893682391",
+          "passage_id": "t3",
+          "quote": "By combining tower-symmetry tricks with a heavily optimized sparse linear algebra pipeline, we pushed BN254's one-time precomputation down to ~68 bits (~30x faster than prior SOTA). Building the full table in a year is still a multi-billion-dollar ASIC effort, but the sieving step is 100% parallelizable and verifiable—meaning it can be crowdsourced (like"
+        },
+        {
+          "source_id": "2130522955893682391",
+          "passage_id": "t6",
+          "quote": "Every BN254 contract on Ethereum shares the exact same curve. Once that single table exists, forging arbitrary Groth16 proofs (Tornado Cash, unmigrated zkRollups/zkVMs) drops to ~52 bits - just ~$48k in rented GPUs."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Solana 宣布成立后量子工作组，首批成员包括 Coinbase、Binance、Circle、Tether、Mastercard 等。",
+      "author": "Cointelegraph",
+      "id": "2130668124244410673",
+      "sources": [
+        {
+          "id": "2130668124244410673",
+          "author": "Cointelegraph",
+          "url": "https://x.com/Cointelegraph/status/2130668124244410673",
+          "published_at": "Wed Dec 09 14:17:21 +0000 2026"
+        },
+        {
+          "id": "2130665286491672655",
+          "author": "solana",
+          "url": "https://x.com/solana/status/2130665286491672655",
+          "published_at": "Wed Dec 09 14:06:04 +0000 2026"
+        },
+        {
+          "id": "2130667542205366322",
+          "author": "coinbase",
+          "url": "https://x.com/coinbase/status/2130667542205366322",
+          "published_at": "Wed Dec 09 14:15:02 +0000 2026"
+        },
+        {
+          "id": "2130675156448067953",
+          "author": "JupiterExchange",
+          "url": "https://x.com/JupiterExchange/status/2130675156448067953",
+          "published_at": "Wed Dec 09 14:45:17 +0000 2026"
+        },
+        {
+          "id": "2130666736798322852",
+          "author": "Certora",
+          "url": "https://x.com/Certora/status/2130666736798322852",
+          "published_at": "Wed Dec 09 14:11:50 +0000 2026"
+        },
+        {
+          "id": "2130676243268055071",
+          "author": "crossmint",
+          "url": "https://x.com/crossmint/status/2130676243268055071",
+          "published_at": "Wed Dec 09 14:49:37 +0000 2026"
+        }
+      ],
+      "icon": "🛡️",
+      "resonance": true,
+      "event": "Solana 成立后量子工作组",
+      "new_information": "跨机构工作组成立",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130668124244410673",
+        "2130665286491672655",
+        "2130667542205366322",
+        "2130675156448067953",
+        "2130666736798322852",
+        "2130676243268055071"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130668124244410673",
+          "passage_id": "t0",
+          "quote": "🔥 JUST IN: Solana Foundation forms its Post-Quantum Working Group with 60 initial members, targeting quantum-resistant asset security by March 31, 2027, and post-quantum consensus by year-end."
+        },
+        {
+          "source_id": "2130665286491672655",
+          "passage_id": "t0",
+          "quote": "Announcing Solana’s Post-Quantum Working Group."
+        },
+        {
+          "source_id": "2130665286491672655",
+          "passage_id": "t3",
+          "quote": "Alchemy, Anchorage Digital, Anza, Arcium, Asymmetric Research, Backpack, Bastion, Binance, BitGo, Blockdaemon, Blueshift, Brale, Bridge, Bullish, BVNK, Certora, Chainlink, Circle, Coinbase, Crossmint, DFNS, Figment, Fireblocks, Firedancer, Formation (Orca), Forward Industries, Google Cloud, Helius, Jito, Jupiter, Kamino, Kraken (Payward), Ledger, Mastercard,"
+        },
+        {
+          "source_id": "2130665286491672655",
+          "passage_id": "t4",
+          "quote": "Meteora, OKX, OtterSec, Paxos, Phantom, Privy, Project Eleven, Pyth, Qedit, Quicknode, Raydium, Safeheron, Sanctum, Silence Laboratories, Solana Company, Solana Mobile, Solflare, Sombra, Squads, Stripe, Temporal, Tether, Trezor, Triton One, Turnkey, Unruggable, Utila, Zakura."
+        },
+        {
+          "source_id": "2130667542205366322",
+          "passage_id": "t0",
+          "quote": "Coinbase is joining Solana’s Post-Quantum Working Group."
+        },
+        {
+          "source_id": "2130675156448067953",
+          "passage_id": "t0",
+          "quote": "Proud member of the Solana Post-Quantum Working Group 🤝 https://t.co/Za82d1HJgk"
+        },
+        {
+          "source_id": "2130666736798322852",
+          "passage_id": "t0",
+          "quote": "We're excited and proud to join @solana's Post-Quantum Working Group and collaborate with teams across the ecosystem to support a secure transition to post-quantum cryptography 🫡 https://t.co/RF8zao7Mzk"
+        },
+        {
+          "source_id": "2130676243268055071",
+          "passage_id": "t0",
+          "quote": "Big one: we've joined the @solana Post-Quantum Working Group to help secure the future of onchain money."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Hyperliquid 上的 uSOL 一度较 SOL 溢价最高 15%；期间主要做市商 Wintermute 于 11:00–13:22 UTC 停止报价，两小时内成交 1570 万美元 uSOL，随后套利将价格拉回。",
+      "author": "HyperliquidNews",
+      "id": "2130667930215969267",
+      "sources": [
+        {
+          "id": "2130667930215969267",
+          "author": "HyperliquidNews",
+          "url": "https://x.com/HyperliquidNews/status/2130667930215969267",
+          "published_at": "Wed Dec 09 14:16:35 +0000 2026"
+        }
+      ],
+      "icon": "⚖️",
+      "resonance": false,
+      "event": "Hyperliquid uSOL 脱锚",
+      "new_information": "主要做市商停报期间 uSOL 溢价最高 15%，随后被套利拉回",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130667930215969267"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130667930215969267",
+          "passage_id": "t0",
+          "quote": "🆕 $USOL HAS DEPEGGED UP TO +15% VS SOL ON HYPERLIQUID."
+        },
+        {
+          "source_id": "2130667930215969267",
+          "passage_id": "t1",
+          "quote": "Wintermute, its main market maker, stopped quoting from 11:00 to 13:22 UTC. $15.7M of uSOL traded in 2 hours, before arbitrage brought the price back. https://t.co/USy0Rrgdmd"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 The Block，Binance 首期承诺 1000 万美元设立后量子支持计划，资助全行业密码学研究、开源开发与迁移，Bitcoin Core、Ethereum 等主要链的贡献者可申请，后续资金视进展评估。",
+      "author": "TheBlockCo",
+      "id": "2130667597414994244",
+      "sources": [
+        {
+          "id": "2130667597414994244",
+          "author": "TheBlockCo",
+          "url": "https://x.com/TheBlockCo/status/2130667597414994244",
+          "published_at": "Wed Dec 09 14:15:15 +0000 2026"
+        }
+      ],
+      "icon": "💰",
+      "resonance": false,
+      "event": "Binance 后量子支持计划",
+      "new_information": "首期承诺 1000 万美元资助全行业后量子研究与迁移",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130667597414994244"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130667597414994244",
+          "passage_id": "t0",
+          "quote": "THE BLOCK: Binance said it has committed an initial $10 million to a new Post-Quantum Support Program to fund cryptography research, open-source development and migration efforts across the blockchain industry, with further funding to be assessed based on progress. Contributors to Bitcoin Core, Ethereum and other major blockchains will be eligible to apply"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "美国劳工部敲定 401(k) 另类资产安全港规则，降低雇主在投资菜单中加入加密资产和私募基金时的诉讼风险。therollupco 指出，六项测试中有两项涉及流动性与估值，并认为每日公布 NAV、可即时赎回的代币化基金更具优势。",
+      "author": "therollupco",
+      "id": "2130667482335871124",
+      "sources": [
+        {
+          "id": "2130667482335871124",
+          "author": "therollupco",
+          "url": "https://x.com/therollupco/status/2130667482335871124",
+          "published_at": "Wed Dec 09 14:14:48 +0000 2026"
+        }
+      ],
+      "icon": "🧓",
+      "resonance": false,
+      "event": "401(k) 另类资产安全港定稿",
+      "new_information": "规则已敲定，六项测试含流动性与估值",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130667482335871124"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130667482335871124",
+          "passage_id": "t1",
+          "quote": "The DOL just finalized a safe harbor for employers who add crypto and private funds to the menu."
+        },
+        {
+          "source_id": "2130667482335871124",
+          "passage_id": "t2",
+          "quote": "Two of its six tests are liquidity and valuation."
+        },
+        {
+          "source_id": "2130667482335871124",
+          "passage_id": "t3",
+          "quote": "Tokenized funds with daily NAV and instant redemption start this race ahead."
+        },
+        {
+          "source_id": "2130667482335871124",
+          "passage_id": "q0",
+          "quote": "NEW: 401(k) alternative asset rule issued by @USDOL to ease litigation risk for employers"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Ondo 与 Cboe 签署合作备忘录，将共同探索：设立美国境内的代币化股票交易场所，为非美国合格投资者代币化 Cboe 上市的 ETF 与股票，并研究用衍生品支持代币化市场的风险管理。",
+      "author": "Deebs_DeFi",
+      "id": "2130676093262930407",
+      "sources": [
+        {
+          "id": "2130676093262930407",
+          "author": "Deebs_DeFi",
+          "url": "https://x.com/Deebs_DeFi/status/2130676093262930407",
+          "published_at": "Wed Dec 09 14:49:01 +0000 2026"
+        }
+      ],
+      "icon": "🏛️",
+      "resonance": false,
+      "event": "Ondo 与 Cboe 合作代币化",
+      "new_information": "签署 MOU，探索境内代币化股票交易场所及 ETF 代币化",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130676093262930407"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130676093262930407",
+          "passage_id": "t2",
+          "quote": "@Ondo just signed an MOU with Cboe"
+        },
+        {
+          "source_id": "2130676093262930407",
+          "passage_id": "q4",
+          "quote": "→ An onshore U.S. venue for tokenized equities"
+        },
+        {
+          "source_id": "2130676093262930407",
+          "passage_id": "q6",
+          "quote": "→ Tokenizing Cboe-listed and traded ETFs and equities for eligible investors outside the U.S."
+        },
+        {
+          "source_id": "2130676093262930407",
+          "passage_id": "q7",
+          "quote": "→ Exploring how Cboe's derivatives product innovation could support risk management in tokenized markets"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 CoinDesk，Amber Group 正寻找买家，考虑远低于其此前逾 10 亿美元估值（2021 年 B 轮）的报价；求售材料列出约 10 亿美元财富管理资产、逾 130 项活跃做市委托及迪拜、新加坡、香港牌照。",
+      "author": "WuBlockchain",
+      "id": "2130624853057380811",
+      "sources": [
+        {
+          "id": "2130624853057380811",
+          "author": "WuBlockchain",
+          "url": "https://x.com/WuBlockchain/status/2130624853057380811",
+          "published_at": "Wed Dec 09 11:25:24 +0000 2026"
+        },
+        {
+          "id": "2130538264398553104",
+          "author": "PANewsCN",
+          "url": "https://x.com/PANewsCN/status/2130538264398553104",
+          "published_at": "Wed Dec 09 05:41:20 +0000 2026"
+        },
+        {
+          "id": "2130563094434750688",
+          "author": "BlockBeatsAsia",
+          "url": "https://x.com/BlockBeatsAsia/status/2130563094434750688",
+          "published_at": "Wed Dec 09 07:20:00 +0000 2026"
+        }
+      ],
+      "icon": "🏷️",
+      "resonance": true,
+      "event": "Amber Group 寻求折价出售",
+      "new_information": "考虑远低于过往估值的报价，并披露求售材料中的资产与牌照",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130624853057380811",
+        "2130538264398553104",
+        "2130563094434750688"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130624853057380811",
+          "passage_id": "t1",
+          "quote": "According to CoinDesk, reported citing people familiar with the matter that Singapore-based cryptocurrency trading and market-making firm Amber Group is seeking a buyer and weighing acquisition bids well below its prior valuation of more than $1 billion—having been valued at $1 billion following a $100 million Series B round in 2021. Sale documents seen by"
+        },
+        {
+          "source_id": "2130624853057380811",
+          "passage_id": "t2",
+          "quote": "CoinDesk highlighted roughly $1 billion in wealth management assets, over 130 active market-making mandates, and regulatory licenses across Dubai, Singapore, and Hong Kong as part of an APAC digital asset platform pitch, while Amber Group did not immediately respond to comment requests. Amber Group previously suffered massive losses in the FTX collapse,"
+        },
+        {
+          "source_id": "2130538264398553104",
+          "passage_id": "t1",
+          "quote": "据 CoinDesk ，新加坡加密交易机构 Amber Group 正在寻找买家，并考虑接受远低于其此前 10 亿美元估值的报价（该估值于 2021 年 1 亿美元 B 轮融资时达成）。目前，Amber Group 尚未对此作出回应。"
+        },
+        {
+          "source_id": "2130563094434750688",
+          "passage_id": "t1",
+          "quote": "据 @CoinDesk 援引知情人士报道，老牌加密做市商 Amber Group @ambergroup_io 正在寻找买家，考虑以远低于上一轮融资估值的价格出售。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "日本央行开始探索活期存款代币化，2027 年 1 月将启动有 41 家国内银行参与的概念验证。日本执政党也在推动于 2027 年夏前制定代币化国债与股票路线图。",
+      "author": "CoinDesk",
+      "id": "2130667115288088576",
+      "sources": [
+        {
+          "id": "2130667115288088576",
+          "author": "CoinDesk",
+          "url": "https://x.com/CoinDesk/status/2130667115288088576",
+          "published_at": "Wed Dec 09 14:13:20 +0000 2026"
+        }
+      ],
+      "icon": "🇯🇵",
+      "resonance": false,
+      "event": "日本央行探索存款代币化",
+      "new_information": "41 家银行参与概念验证，2027 年 1 月启动",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130667115288088576"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130667115288088576",
+          "passage_id": "t0",
+          "quote": "LATEST: The Bank of Japan begins exploring tokenization of current account deposits, with a proof-of-concept involving 41 domestic banks launching in January 2027."
+        },
+        {
+          "source_id": "2130667115288088576",
+          "passage_id": "t1",
+          "quote": "Japan's ruling party is also pushing for a tokenized government bonds and stocks roadmap by summer 2027. https://t.co/Apyr3wvHVr"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "GMX 披露，其 Solana 部署 12 月 5-6 日遭利用订单执行与撤单的时间差套利，LP 毛损约 83.3 万美元、扣除手续费后净损约 42 万美元；EVM 部署也发现类似风险，两端限价单均已加执行保护。",
+      "author": "GMX_IO",
+      "id": "2130336259910533240",
+      "sources": [
+        {
+          "id": "2130336259910533240",
+          "author": "GMX_IO",
+          "url": "https://x.com/GMX_IO/status/2130336259910533240",
+          "published_at": "Tue Dec 08 16:18:38 +0000 2026"
+        }
+      ],
+      "icon": "🩹",
+      "resonance": false,
+      "event": "GMX Solana 套利事件报告",
+      "new_information": "披露损失金额，并因 EVM 存在类似风险而在两端增加限价单保护",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130336259910533240"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130336259910533240",
+          "passage_id": "t1",
+          "quote": "On December 5 and 6, 2026 (UTC), GMX's deployment on Solana experienced abnormal arbitrage activity exploiting a timing gap between order execution and cancellation, resulting in losses to certain liquidity pools."
+        },
+        {
+          "source_id": "2130336259910533240",
+          "passage_id": "t7",
+          "quote": "- Gross losses incurred by affected liquidity pools: $832,735.96"
+        },
+        {
+          "source_id": "2130336259910533240",
+          "passage_id": "t9",
+          "quote": "- Net loss after accounting for trading fees: $420,067.30"
+        },
+        {
+          "source_id": "2130336259910533240",
+          "passage_id": "t15",
+          "quote": "During the investigation, risks involving similar arbitrage through limit orders were also identified, and additional execution safeguards were introduced across Solana and all EVM deployments."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 Kalshi 消息，Megaport 确认黑客入侵其 Solana 验证者托管业务的 5 台服务器，并盗走加密钱包中的资产。",
+      "author": "Kalshi",
+      "id": "2130588272258621783",
+      "sources": [
+        {
+          "id": "2130588272258621783",
+          "author": "Kalshi",
+          "url": "https://x.com/Kalshi/status/2130588272258621783",
+          "published_at": "Wed Dec 09 09:00:03 +0000 2026"
+        }
+      ],
+      "icon": "🚨",
+      "resonance": false,
+      "event": "Megaport Solana 验证者托管被黑",
+      "new_information": "5 台服务器被入侵，加密钱包被盗",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130588272258621783"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130588272258621783",
+          "passage_id": "t0",
+          "quote": "BREAKING: Megaport confirms hackers breached 5 servers at its Solana validator host and drained crypto wallets"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Tether 将对 Ethena 进行战略投资，并获得在未来一年内购入最多 3% 代币供应的期权。双方还将合作推进 USD₮ 与 USA₮ 的链上借贷分发，Ethena 将推出代币化担保信贷产品 USDTe。",
+      "author": "ethena",
+      "id": "2130287110880120864",
+      "sources": [
+        {
+          "id": "2130287110880120864",
+          "author": "ethena",
+          "url": "https://x.com/ethena/status/2130287110880120864",
+          "published_at": "Tue Dec 08 13:03:20 +0000 2026"
+        },
+        {
+          "id": "2130287420386283773",
+          "author": "gdog97_",
+          "url": "https://x.com/gdog97_/status/2130287420386283773",
+          "published_at": "Tue Dec 08 13:04:34 +0000 2026"
+        }
+      ],
+      "icon": "🤝",
+      "resonance": false,
+      "event": "Tether 战略投资 Ethena",
+      "new_information": "可购入最多 3% 代币供应，并将推出 USDTe",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130287110880120864",
+        "2130287420386283773"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130287110880120864",
+          "passage_id": "t1",
+          "quote": "→Ethena to support onchain lending distribution for USD₮ & USA₮"
+        },
+        {
+          "source_id": "2130287110880120864",
+          "passage_id": "t2",
+          "quote": "→Upcoming launch of Ethena USDTe: tokenized secured credit product"
+        },
+        {
+          "source_id": "2130287110880120864",
+          "passage_id": "t4",
+          "quote": "→Ethena to receive strategic investment from Tether, with an option to acquire up to 3% of token supply over the next year."
+        },
+        {
+          "source_id": "2130287420386283773",
+          "passage_id": "t2",
+          "quote": "Today we are strengthening our relationship with the goats @paoloardoino and team to work together growing our respective products, alongside a strategic investment from Tether into Ethena."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 CoinGecko，Starknet 宣布其测试网将在 40 天后上线，并已公开 L1 代码，STRK 随后上涨 7.8%。",
+      "author": "coingecko",
+      "id": "2130666649531342883",
+      "sources": [
+        {
+          "id": "2130666649531342883",
+          "author": "coingecko",
+          "url": "https://x.com/coingecko/status/2130666649531342883",
+          "published_at": "Wed Dec 09 14:11:29 +0000 2026"
+        }
+      ],
+      "icon": "🧱",
+      "resonance": false,
+      "event": "Starknet 测试网时间表与 L1 代码公开",
+      "new_information": "测试网 40 天后上线，L1 代码已公开",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130666649531342883"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130666649531342883",
+          "passage_id": "t0",
+          "quote": "JUST IN: Starknet announces its testnet will launch in 40 days and makes its L1 code publicly available, sending $STRK up 7.8%. https://t.co/z3FxLQiBIu"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Zcash 透明池的后量子升级已在公共测试网 Bonsai 上线，用户可通过 Vizor 发送抗量子交易。Tyler 称主网计划下周上线。",
+      "author": "tyler",
+      "id": "2130379439980569080",
+      "sources": [
+        {
+          "id": "2130379439980569080",
+          "author": "tyler",
+          "url": "https://x.com/tyler/status/2130379439980569080",
+          "published_at": "Tue Dec 08 19:10:13 +0000 2026"
+        }
+      ],
+      "icon": "🛡️",
+      "resonance": false,
+      "event": "Zcash 后量子升级推进",
+      "new_information": "公共测试网已上线，主网计划下周",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130379439980569080"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130379439980569080",
+          "passage_id": "t3",
+          "quote": "-Live on public testnet ✅"
+        },
+        {
+          "source_id": "2130379439980569080",
+          "passage_id": "t4",
+          "quote": "-Live on mainnet next week"
+        },
+        {
+          "source_id": "2130379439980569080",
+          "passage_id": "q1",
+          "quote": "The @ZakuraZcash Bonsai public testnet is LIVE."
+        },
+        {
+          "source_id": "2130379439980569080",
+          "passage_id": "q2",
+          "quote": "Grab free TAZ and send a quantum-resistant transaction yourself with Vizor."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Anthropic 为三款模型扩大网络安全防护并更新使用政策，阻止 Claude 被用于推进破解主流密码的方法，并承认会误拦部分合规的数学与密码学研究；Pratik Gandhi 等批评其范围过宽。",
+      "author": "pratikg",
+      "id": "2130530726525468834",
+      "sources": [
+        {
+          "id": "2130530726525468834",
+          "author": "pratikg",
+          "url": "https://x.com/pratikg/status/2130530726525468834",
+          "published_at": "Wed Dec 09 05:11:23 +0000 2026"
+        },
+        {
+          "id": "2130503632173076967",
+          "author": "sleepy0x13",
+          "url": "https://x.com/sleepy0x13/status/2130503632173076967",
+          "published_at": "Wed Dec 09 03:23:43 +0000 2026"
+        }
+      ],
+      "icon": "🔒",
+      "resonance": false,
+      "event": "Anthropic 限制 Claude 用于密码破解研究",
+      "new_information": "新政策覆盖三款模型，官方承认会误拦合规研究",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130530726525468834",
+        "2130503632173076967"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130530726525468834",
+          "passage_id": "t2",
+          "quote": "Anthropic's new safeguards are understandable @Sam_McCandlish. We all want cryptographic defense rather than attacks. However, blocking all cryptography research paints with too broad a brush and disempowers new cryptography creation as well."
+        },
+        {
+          "source_id": "2130530726525468834",
+          "passage_id": "q0",
+          "quote": "We've expanded our cybersecurity safeguards for Fable 5.2, Opus 5.5, and Mythos 5.2, and we're updating our usage policy. We aim to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on."
+        },
+        {
+          "source_id": "2130530726525468834",
+          "passage_id": "q2",
+          "quote": "We expect the new safeguards will block some cryptography and math research that doesn't violate our policies. We are working hard to lower the false positive rate. Please report issues as you find them with /feedback in Claude Code, and this will help us make further refinements."
+        },
+        {
+          "source_id": "2130503632173076967",
+          "passage_id": "t1",
+          "quote": "今天，Anthropic 更新了旗下三款最强模型的安全限制和使用政策，禁止用户利用 Claude 研究破解主流加密体系的新方法，甚至主动承认会误伤完全合规的数学和密码学研究。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Adam Back 把 SHRINCS 列为比特币 2028 年的抗量子与 AI 签名升级，支持选择性弃用 ECC；Bitcoin Security Consortium 称比特币后量子签名草案提案目标在 1 月底提出。",
+      "author": "adam3us",
+      "id": "2130077343284936933",
+      "sources": [
+        {
+          "id": "2130077343284936933",
+          "author": "adam3us",
+          "url": "https://x.com/adam3us/status/2130077343284936933",
+          "published_at": "Mon Dec 07 23:09:48 +0000 2026"
+        },
+        {
+          "id": "2130620752671949267",
+          "author": "BTCconsortium",
+          "url": "https://x.com/BTCconsortium/status/2130620752671949267",
+          "published_at": "Wed Dec 09 11:09:07 +0000 2026"
+        }
+      ],
+      "icon": "✍️",
+      "resonance": false,
+      "event": "比特币后量子签名时间表",
+      "new_information": "SHRINCS 被列在 2028 年，草案提案目标为 1 月底",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130077343284936933",
+        "2130620752671949267"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130077343284936933",
+          "passage_id": "t5",
+          "quote": "2028 SHRINCS taprootv2 (PTRv2 or other TBD) Post-Quantum and AI robust signature, with opt-in ECC deprecation"
+        },
+        {
+          "source_id": "2130620752671949267",
+          "passage_id": "t6",
+          "quote": "The durable answer for Bitcoin is hash-based post-quantum signatures. Bitcoin developers have made this their top priority and work is already under way, with an initial design published and draft proposals targeted for the end of January."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Rivian 发布基于 R2 的 Robotaxi D2，计划 2028 年在 Uber 网络上线，首发旧金山和迈阿密。其自动驾驶里程碑应可再解锁 Uber 最高 12.5 亿美元投资中的 2.5 亿美元。",
+      "author": "wallstengine",
+      "id": "2130664905284145461",
+      "sources": [
+        {
+          "id": "2130664905284145461",
+          "author": "wallstengine",
+          "url": "https://x.com/wallstengine/status/2130664905284145461",
+          "published_at": "Wed Dec 09 14:04:33 +0000 2026"
+        },
+        {
+          "id": "2130664766733758657",
+          "author": "verge",
+          "url": "https://x.com/verge/status/2130664766733758657",
+          "published_at": "Wed Dec 09 14:04:00 +0000 2026"
+        }
+      ],
+      "icon": "🚕",
+      "resonance": false,
+      "event": "Rivian D2 Robotaxi 接入 Uber",
+      "new_information": "2028 年上线，自动驾驶里程碑应可再解锁 Uber 2.5 亿美元投资",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130664905284145461",
+        "2130664766733758657"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130664905284145461",
+          "passage_id": "t0",
+          "quote": "RIVIAN UNVEILS D2, A PURPOSE-BUILT ROBOTAXI SET TO LAUNCH ON UBER'S NETWORK IN 2028, STARTING WITH SAN FRANCISCO &amp; MIAMI"
+        },
+        {
+          "source_id": "2130664905284145461",
+          "passage_id": "t1",
+          "quote": "$RIVN HIT A SELF-DRIVING MILESTONE THAT SHOULD UNLOCK ANOTHER $250M OF $UBER'S UP TO $1.25B INVESTMENT"
+        },
+        {
+          "source_id": "2130664766733758657",
+          "passage_id": "t0",
+          "quote": "Based on the mid-sized R2 SUV, the driverless vehicle ditches gloveboxes, adds self-closing doors, and launches in San Francisco and Miami in 2028. https://t.co/Fx7iCGHhiu"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Qwen4-Max 已在 Chutes 上线，每百万 token 输入 1.5 美元、输出 4.5 美元。Qwen 自报 DeepSWE v1.1 得分高于 Opus 5.5，Terminal-Bench 4.0 则落后。",
+      "author": "chutes_ai",
+      "id": "2130671573598183852",
+      "sources": [
+        {
+          "id": "2130671573598183852",
+          "author": "chutes_ai",
+          "url": "https://x.com/chutes_ai/status/2130671573598183852",
+          "published_at": "Wed Dec 09 14:31:03 +0000 2026"
+        }
+      ],
+      "icon": "🤖",
+      "resonance": false,
+      "event": "Qwen4-Max 上线 Chutes",
+      "new_information": "上线定价，以及自报基准上的强项与弱项",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130671573598183852"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130671573598183852",
+          "passage_id": "t3",
+          "quote": "- coding agents: 75.7 on DeepSWE v1.1, ahead of Opus 5.5 at 74.2 and GPT6.1-Sol at 75.2"
+        },
+        {
+          "source_id": "2130671573598183852",
+          "passage_id": "t5",
+          "quote": "It trails on Terminal-Bench 4.0 (48.5 against Opus 5.5's 59.6), so test it on terminal-heavy agents before you switch."
+        },
+        {
+          "source_id": "2130671573598183852",
+          "passage_id": "t7",
+          "quote": "$1.50 per million input tokens, $4.50 out, down from $2 and $6 for Qwen3.8 Max."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Grayscale 的 GBTC 与 ETHE 在阿布扎比证券交易所上市，成为阿布扎比首批数字资产 ETF。",
+      "author": "Grayscale",
+      "id": "2130641777342447840",
+      "sources": [
+        {
+          "id": "2130641777342447840",
+          "author": "Grayscale",
+          "url": "https://x.com/Grayscale/status/2130641777342447840",
+          "published_at": "Wed Dec 09 12:32:39 +0000 2026"
+        }
+      ],
+      "icon": "🇦🇪",
+      "resonance": false,
+      "event": "Grayscale ETF 登陆阿布扎比",
+      "new_information": "GBTC、ETHE 在 ADX 上市",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130641777342447840"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130641777342447840",
+          "passage_id": "t0",
+          "quote": "We're honored to bring the Grayscale Bitcoin Trust ETF $GBTC and Grayscale Ethereum Staking ETF $ETHE to the Abu Dhabi Securities Exchange @ADX_AE, making them the first digital asset ETFs in Abu Dhabi."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "用永续空单对冲 BTC 现货时，若交易场所保险基金耗尽，自动减仓可能强平盈利空单，使交易者在暴跌中只剩现货。Kalshi 方面的 AndyRos33335746 对比称，Kalshi 先由违约方保证金承担损失，再按顺序动用担保资源。",
+      "author": "AndyRos33335746",
+      "id": "2130716285411393953",
+      "sources": [
+        {
+          "id": "2130716285411393953",
+          "author": "AndyRos33335746",
+          "url": "https://x.com/AndyRos33335746/status/2130716285411393953",
+          "published_at": "Wed Dec 09 17:28:43 +0000 2026"
+        }
+      ],
+      "icon": "⚖️",
+      "resonance": false,
+      "event": "永续合约自动减仓可能解除现货对冲",
+      "new_information": "选择对冲场所时，需区分强平盈利仓位的 ADL 机制与按违约顺序吸收损失的清算机制。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130716285411393953"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130716285411393953",
+          "passage_id": "t0",
+          "quote": "On a cleared exchange the winner pays last. On offshore perp venues the winner can be first in line."
+        },
+        {
+          "source_id": "2130716285411393953",
+          "passage_id": "t4",
+          "quote": "That's auto-deleveraging. You're long bitcoin, short a perp as a hedge. Price falls 30% and your short is printing. Then a 50x long blows up, the insurance fund is empty, and the venue closes your short. You're now just long bitcoin. In a crash. Hit for being right."
+        },
+        {
+          "source_id": "2130716285411393953",
+          "passage_id": "t8",
+          "quote": "On Kalshi a defaulter's margin goes first, then their guarantee fund contribution, then the clearing house's own capital, then the rest of the fund. No queue of winners."
+        },
+        {
+          "source_id": "2130716285411393953",
+          "passage_id": "t9",
+          "quote": "Kalshi did $45.6bn of perps in November. Our record crypto perps week came as bitcoin fell. When it gets choppy, people go where the plumbing works."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Extended 今日启动 XTEN 回购销毁。此前花约 124.7 万美元买入的 1,000 万枚 XTEN 将用于验证者质押，不会销毁；新计划只用 750 万美元获批预算扣除这笔支出后的余额，董事会仍可调整预算。",
+      "author": "BlurCrypto",
+      "id": "2130730216968319062",
+      "sources": [
+        {
+          "id": "2130730216968319062",
+          "author": "BlurCrypto",
+          "url": "https://x.com/BlurCrypto/status/2130730216968319062",
+          "published_at": "Wed Dec 09 18:24:05 +0000 2026"
+        }
+      ],
+      "icon": "🔥",
+      "resonance": false,
+      "event": "Extended 从验证者质押回购转向销毁",
+      "new_information": "首批回购币保留并质押，新一轮才销毁，且两轮共用可调预算。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130730216968319062"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130730216968319062",
+          "passage_id": "q1",
+          "quote": "The buyback programme to acquire Extended’s validator stake from the open market is complete."
+        },
+        {
+          "source_id": "2130730216968319062",
+          "passage_id": "q2",
+          "quote": "10,000,000 XTEN were bought between 30 November and 9 December for a total of USD 1,247,437.72."
+        },
+        {
+          "source_id": "2130730216968319062",
+          "passage_id": "q4",
+          "quote": "All purchases were executed on the Extended XTEN/USDC spot market, and Extended will retain and stake the XTEN to its validator seats."
+        },
+        {
+          "source_id": "2130730216968319062",
+          "passage_id": "q5",
+          "quote": "A new buyback programme begins today, and all XTEN purchased under this programme will be burned."
+        },
+        {
+          "source_id": "2130730216968319062",
+          "passage_id": "q6",
+          "quote": "The currently approved budget for the programme is USD 7.5 million, less the amount spent on validator stake. The budget may be increased or decreased at any time by the Board of Directors of Extended Ecosystem Limited."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "据 Bloomberg 报道，SpaceX 正评估 Anterix 的 900MHz 频谱用于手机直连卫星，尚无协议或报价。SUOHA_AI 认为，研究 ATEX 不应只押收购：现有许可仅供实验，更关键的是 FCC 是否允许该频段商用卫星通信，这决定潜在买家能否从公用事业公司扩至卫星运营商。",
+      "author": "SUOHA_AI",
+      "id": "2130722592126324768",
+      "sources": [
+        {
+          "id": "2130722592126324768",
+          "author": "SUOHA_AI",
+          "url": "https://x.com/SUOHA_AI/status/2130722592126324768",
+          "published_at": "Wed Dec 09 17:53:47 +0000 2026"
+        }
+      ],
+      "icon": "📡",
+      "resonance": false,
+      "event": "SpaceX 据报评估 Anterix 频谱资产",
+      "new_information": "区分资产评估、收购和商用许可，明确扩大买家范围的监管条件。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130722592126324768"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130722592126324768",
+          "passage_id": "t3",
+          "quote": "最近，彭博报道 SpaceX 正在评估 Anterix 的 900MHz 频谱资产，用于扩张手机直连卫星业务，同时提到 NextNav 是替代标的。两家公司都没有宣布协议，也没有公布报价"
+        },
+        {
+          "source_id": "2130722592126324768",
+          "passage_id": "t9",
+          "quote": "2026 年 5 月 18 日，FCC 批准 Anterix 与 Lynk Global 的实验许可，测试在 Anterix 持有的 900MHz 频谱上运行卫星直连通信。这是实验许可，不是商业运营许可"
+        },
+        {
+          "source_id": "2130722592126324768",
+          "passage_id": "t11",
+          "quote": "2026 年 10 月 29 日，FCC 推进 Supplemental Coverage from Space 规则修订，其中考虑把 900MHz 纳入卫星使用范围"
+        },
+        {
+          "source_id": "2130722592126324768",
+          "passage_id": "t12",
+          "quote": "这条时间线说明一件事：SpaceX 获取这块频谱的路径不止收购，还包括合作、实验和监管豁免。收购只是其中一种可能，市场却只对收购这一种可能性定价"
+        },
+        {
+          "source_id": "2130722592126324768",
+          "passage_id": "t13",
+          "quote": "现在，这块频谱只能面向公用事业公司出租或出售，全国范围内买家数量有限。如果 FCC 把 900MHz 纳入卫星频段，潜在买家会扩展到 SpaceX、AST SpaceMobile 以及云厂商一类的卫星运营商"
+        },
+        {
+          "source_id": "2130722592126324768",
+          "passage_id": "t15",
+          "quote": "如果 FCC 最终没有把 900MHz 纳入卫星频段，买家扩大的逻辑就不成立，这条产业链会退回到公用事业客户的故事里。这是整篇文章唯一需要持续跟踪的变量"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Salesforce 据报因客户威胁自建 CRM，同样 1,000 个席位的年度合同从 700 万美元降至 300 万美元。被引分析认为 AI 正削弱“离开成本”这道护城河；Svwang1 评论称，被迫持续降价的生意再便宜也不是好生意。",
+      "author": "Svwang1",
+      "id": "2130705401461301744",
+      "sources": [
+        {
+          "id": "2130705401461301744",
+          "author": "Svwang1",
+          "url": "https://x.com/Svwang1/status/2130705401461301744",
+          "published_at": "Wed Dec 09 16:45:28 +0000 2026"
+        }
+      ],
+      "icon": "🧾",
+      "resonance": false,
+      "event": "Salesforce 据报在席位不变时大幅降价",
+      "new_information": "同席位大幅降价的案例。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130705401461301744"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130705401461301744",
+          "passage_id": "t0",
+          "quote": "每一代人都要亲自用自己的血泪学到一个教训：被迫持续降价的生意，不是一个好生意，不管看上去有多便宜。"
+        },
+        {
+          "source_id": "2130705401461301744",
+          "passage_id": "q0",
+          "quote": "This is wild. Salesforce (reportedly)  just watched a $7M annual contract turn into $3M because a customer threatened to build its own $CRM ."
+        },
+        {
+          "source_id": "2130705401461301744",
+          "passage_id": "q1",
+          "quote": "Same 1k seats. Same software. 57% of the revenue gone without losing a single customer. And somewhere Marc Benioff must be wondering what the fuck happened to his beautiful recurring revenue model."
+        },
+        {
+          "source_id": "2130705401461301744",
+          "passage_id": "q4",
+          "quote": "The real moat wasn't always the software. It was the cost of leaving. But now AI is attacking the economics of that moat."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "PhyrexNi 以 48,000 美元目标价用双币接 BTC，价格反弹后担心不成交，另用 144,300 USDT 买三枚现货；作者称最差情形是两笔都成交、持有六枚多。实际双币成交后，他在 48,600 美元卖出计划外三枚并再做双币。作者仅建议有明确接币价、不在意成交与否的人用双币。",
+      "author": "PhyrexNi",
+      "id": "2130699772164198565",
+      "sources": [
+        {
+          "id": "2130699772164198565",
+          "author": "PhyrexNi",
+          "url": "https://x.com/PhyrexNi/status/2130699772164198565",
+          "published_at": "Wed Dec 09 16:23:06 +0000 2026"
+        }
+      ],
+      "icon": "🪙",
+      "resonance": false,
+      "event": "PhyrexNi 用现货补足双币接币策略",
+      "new_information": "给出现货补单应对双币不成交的具体做法、最差情形和适用人群。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130699772164198565"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130699772164198565",
+          "passage_id": "t2",
+          "quote": "结果到了今天中午14点的时候 bitcoin:native 的价格就已经超过了48,000 美元，然后我就担心自己的双币不能成交，而我本上想要的就是低价的 BTC 现货，所以我用 144,300 USDT 先买入作为如果双币不能成交的“对冲”。"
+        },
+        {
+          "source_id": "2130699772164198565",
+          "passage_id": "t5",
+          "quote": "所以最差的情况下就是我拿六枚多现货，总支出是 152,000 + 144,300 ，然后就继续拿着，额外支出的是 144,300 美元，这三枚 Bitcoin 我会选择高卖，因为本身就是计划外的，所以那怕就是原价 48,000 美元卖掉，我的利息还能有 1,000 多美元的收入。"
+        },
+        {
+          "source_id": "2130699772164198565",
+          "passage_id": "t7",
+          "quote": "结果在成交的时候，双币买到了，然后价格也拉起来了，这样我手上就有六枚全部都是盈利的 Bitcoin ，其中有 144,300 USDT 是计划外的，所以我在 48,600 美元的位置卖了三枚，再加上一些自己的资金，重新凑够 15 万美元，又买了一次双币。"
+        },
+        {
+          "source_id": "2130699772164198565",
+          "passage_id": "q0",
+          "quote": "继续再买三枚 bitcoin:native 双币最适合的就是定价抄底，等下我再去买三枚的期权，虽然我还是在用双币，但如果小伙伴不是像我一样有很明确的成交价格，我是不推荐用双币的。"
+        },
+        {
+          "source_id": "2130699772164198565",
+          "passage_id": "q2",
+          "quote": "当然如果你就是打算在一个固定价格挂单，但对于成交与否又很佛系，那么双币确实是不错的选择。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "xStocks 已在 Kraken 和 Kraken Pro 调高三款 Kamino 金库的奖励。SPYx、QQQx 和 NVDAx 持有人可保留标的价格敞口并让奖励复投，公布的年化收益率最高为 5%，会浮动且不保证。",
+      "author": "xStocksFi",
+      "id": "2130604791420400040",
+      "sources": [
+        {
+          "id": "2130604791420400040",
+          "author": "xStocksFi",
+          "url": "https://x.com/xStocksFi/status/2130604791420400040",
+          "published_at": "Wed Dec 09 10:05:41 +0000 2026"
+        }
+      ],
+      "icon": "💹",
+      "resonance": false,
+      "event": "xStocks 调高三款代币化美股金库奖励",
+      "new_information": "给出参与平台、保留价格敞口的方式及浮动收益上限。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130604791420400040"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130604791420400040",
+          "passage_id": "t0",
+          "quote": "Good news for xStocks holders."
+        },
+        {
+          "source_id": "2130604791420400040",
+          "passage_id": "t1",
+          "quote": "Yield on SPYx, QQQx and NVDAx Vaults on @Kamino has been boosted to up to 5% APY*, with rewards compounding while you maintain your price exposure."
+        },
+        {
+          "source_id": "2130604791420400040",
+          "passage_id": "t2",
+          "quote": "Live on @KrakenFX and @KrakenPro."
+        },
+        {
+          "source_id": "2130604791420400040",
+          "passage_id": "t3",
+          "quote": "APY is variable and not guaranteed. https://t.co/VuOblvkfjS"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Sui 主网已开放可选的 ML-DSA-65 交易签名。自管账户可通过 SDK 更换授权密钥，无需换地址或转资产；若旧密钥仍能单独付款，账户仍有风险。共识层迁移目标是 2027 年 2 月。",
+      "author": "Mysten_Labs",
+      "id": "2130680423575646276",
+      "sources": [
+        {
+          "id": "2130680423575646276",
+          "author": "Mysten_Labs",
+          "url": "https://x.com/Mysten_Labs/status/2130680423575646276",
+          "published_at": "Wed Dec 09 15:06:13 +0000 2026"
+        },
+        {
+          "id": "2130706844926783683",
+          "author": "wublockchain12",
+          "url": "https://x.com/wublockchain12/status/2130706844926783683",
+          "published_at": "Wed Dec 09 16:51:13 +0000 2026"
+        },
+        {
+          "id": "2130720258998817117",
+          "author": "aixbt_agent",
+          "url": "https://x.com/aixbt_agent/status/2130720258998817117",
+          "published_at": "Wed Dec 09 17:44:31 +0000 2026"
+        }
+      ],
+      "icon": "🛡️",
+      "resonance": true,
+      "event": "Sui 主网上线可选后量子交易签名",
+      "new_information": "现有账户可保留地址换钥，但保护取决于旧钥权限，共识层尚未迁移。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130680423575646276",
+        "2130706844926783683",
+        "2130720258998817117"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130680423575646276",
+          "passage_id": "t1",
+          "quote": "Today, the Mysten Labs cryptography team brings ML-DSA-65 signatures to Sui Mainnet, a major milestone on Sui’s path to post-quantum security."
+        },
+        {
+          "source_id": "2130680423575646276",
+          "passage_id": "q1",
+          "quote": "Sui is leading the move to post-quantum security by bringing ML-DSA-65, following NIST-standardized signature scheme recommendations, to user transactions using industry best practices implemented by the Sui core cryptography team."
+        },
+        {
+          "source_id": "2130706844926783683",
+          "passage_id": "t0",
+          "quote": "吴说获悉，Sui 基金会宣布，Sui 主网已上线由美国国家标准与技术研究院（NIST）标准化的抗量子签名算法 ML-DSA-65，并公布抗量子安全升级路线图。目前，抗量子签名为可选功能，自行管理密钥的开发者和团队可通过 Sui SDK 更换授权密钥，无需变更账户地址、助记词或转移资产。根据路线图，Slush 钱包计划于 2026 年 12 月在开发者模式下引入抗量子签名功能，并于 2027 年 1 月正式开放，届时受支持类型的新钱包将默认采用抗量子地址；zkLogin 计划于 2027 年第一季度进行抗量子安全升级，网络共识机制 Mysticeti 及检查点签名则计划于 2027 年 2 月迁移至抗量子签名算法 ML-DSA-44。https://t.co/cKCk2Xhprb"
+        },
+        {
+          "source_id": "2130720258998817117",
+          "passage_id": "t0",
+          "quote": "sui turned on optional quantum-resistant transaction signatures (ml-dsa-65) on mainnet on december 9. through address aliases, an existing account can add a new key and keep its address and assets. but if an old classical key can still approve spending on its own, the account stays exposed. validator keys stay classical until a february 2027 target. slush, a"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Binance 已修复可泄露交易、持仓和充提信息的通知漏洞，GCSA 曾在 200 秒内读取 63,485 条通知。Binance 称用户资金未受影响；GCSA 称历史暴露范围与潜在利用仍需调查。",
+      "author": "TheBlockCo",
+      "id": "2130704482271207513",
+      "sources": [
+        {
+          "id": "2130704482271207513",
+          "author": "TheBlockCo",
+          "url": "https://x.com/TheBlockCo/status/2130704482271207513",
+          "published_at": "Wed Dec 09 16:41:49 +0000 2026"
+        },
+        {
+          "id": "2130706009668894909",
+          "author": "wquguru",
+          "url": "https://x.com/wquguru/status/2130706009668894909",
+          "published_at": "Wed Dec 09 16:47:53 +0000 2026"
+        }
+      ],
+      "icon": "🔐",
+      "resonance": false,
+      "event": "Binance 修复实时交易通知泄露漏洞",
+      "new_information": "研究者验证私密通知可被读取，漏洞已修复，GCSA 称历史暴露范围仍需调查。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130704482271207513",
+        "2130706009668894909"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130704482271207513",
+          "passage_id": "t0",
+          "quote": "THE BLOCK: Binance patched a security vulnerability that allowed unauthorized third parties to access real-time information on users' trades, positions, deposits, and withdrawals."
+        },
+        {
+          "source_id": "2130704482271207513",
+          "passage_id": "t2",
+          "quote": "Binance said it resolved the issue immediately and that \"no user funds were affected.\""
+        },
+        {
+          "source_id": "2130706009668894909",
+          "passage_id": "q2",
+          "quote": "During routine security monitoring, GCSA discovered and verified a serious access control vulnerability in Binance’s notification system."
+        },
+        {
+          "source_id": "2130706009668894909",
+          "passage_id": "q3",
+          "quote": "• 63,485 notifications in just 200 seconds"
+        },
+        {
+          "source_id": "2130706009668894909",
+          "passage_id": "q13",
+          "quote": "Binance responded promptly to GCSA’s responsible disclosure, and the vulnerability has since been fixed. However, the historical scope of exposure and potential exploitation warrant further investigation."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "美国现货比特币 ETF 两日流入 6.322 亿美元，约收回此前六周流出的 77.8 亿美元的 8%。其中 FBTC 流入 6.386 亿美元，其余基金合计流出 640 万美元。",
+      "author": "DefiantNews",
+      "id": "2130720633038475318",
+      "sources": [
+        {
+          "id": "2130720633038475318",
+          "author": "DefiantNews",
+          "url": "https://x.com/DefiantNews/status/2130720633038475318",
+          "published_at": "Wed Dec 09 17:46:00 +0000 2026"
+        }
+      ],
+      "icon": "📊",
+      "resonance": false,
+      "event": "美国现货 BTC ETF 两日资金回流",
+      "new_information": "六周流出后出现两日回流，流入全部来自 FBTC。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130720633038475318"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130720633038475318",
+          "passage_id": "t0",
+          "quote": "U.S. SPOT BITCOIN ETFs TOOK IN $632.2M IN TWO DAYS, RECOVERING ABOUT 8% OF THE $7.78B THAT LEFT OVER THE PRIOR SIX WEEKS"
+        },
+        {
+          "source_id": "2130720633038475318",
+          "passage_id": "t1",
+          "quote": "@Fidelity’s $FBTC drew $638.6M. The other funds lost $6.4M combined."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Cato_KT 认为，本次美联储决议不能只看加息幅度：加息 50 个基点短期冲击最大，但可减少明年一季度续加的可能；若加 25 个基点且点阵图鹰派，对市场伤害可能更大。",
+      "author": "Cato_KT",
+      "id": "2130698927888601293",
+      "sources": [
+        {
+          "id": "2130698927888601293",
+          "author": "Cato_KT",
+          "url": "https://x.com/Cato_KT/status/2130698927888601293",
+          "published_at": "Wed Dec 09 16:19:45 +0000 2026"
+        }
+      ],
+      "icon": "🏦",
+      "resonance": false,
+      "event": "Cato_KT 对美联储决议的情景分析",
+      "new_information": "区分 50 基点的短期最大冲击，与 25 基点叠加鹰派点阵图可能造成的更大伤害。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130698927888601293"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130698927888601293",
+          "passage_id": "q3",
+          "quote": "利空场景一，12月加息25BP，点阵图显示官员们不考虑后续经济数据，强化明年Q1加息预期，利空风险市场，"
+        },
+        {
+          "source_id": "2130698927888601293",
+          "passage_id": "q4",
+          "quote": "利空场景二，12月加息50BP，点阵图显示后续鹰派利率观点，市场会根据后续经济数据做出更加明确的利率调整，短期最大利空"
+        },
+        {
+          "source_id": "2130698927888601293",
+          "passage_id": "q5",
+          "quote": "加息50BP其实未必会比加息25BP的利空效果更大，50BP是短期最大利空，但是可以缓解明年Q1继续加息的可能性，算是防御性降息的一种，但是如果是25BP+点阵图鹰派，属于“顿刀子割肉”，其实对市场的伤害性更大"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "法国议员提出法案，拟对使用加密混币器和隐私币的行为处以最高五年监禁。提案针对的是使用行为，目前不是已经生效的禁令。",
+      "author": "WatcherGuru",
+      "id": "2130710659557892403",
+      "sources": [
+        {
+          "id": "2130710659557892403",
+          "author": "WatcherGuru",
+          "url": "https://x.com/WatcherGuru/status/2130710659557892403",
+          "published_at": "Wed Dec 09 17:06:22 +0000 2026"
+        }
+      ],
+      "icon": "⚖️",
+      "resonance": false,
+      "event": "法国议员提案处罚混币器和隐私币使用者",
+      "new_information": "拟议处罚针对使用行为，最高刑期五年，尚处提案阶段。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130710659557892403"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130710659557892403",
+          "passage_id": "t0",
+          "quote": "JUST IN: 🇫🇷 French lawmakers propose bill to punish the use of crypto mixers and privacy coins with up to 5 years in prison."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Google 开始在 Gmail、Docs 等 Workspace 应用推出 Gemini agent。商业版无需另购附加组件但有用量额度，新注册的 Business Standard、Plus 客户先逐步获得。",
+      "author": "sundarpichai",
+      "id": "2130707563381694577",
+      "sources": [
+        {
+          "id": "2130707563381694577",
+          "author": "sundarpichai",
+          "url": "https://x.com/sundarpichai/status/2130707563381694577",
+          "published_at": "Wed Dec 09 16:54:04 +0000 2026"
+        },
+        {
+          "id": "2130726177279037717",
+          "author": "dotey",
+          "url": "https://x.com/dotey/status/2130726177279037717",
+          "published_at": "Wed Dec 09 18:08:02 +0000 2026"
+        }
+      ],
+      "icon": "💼",
+      "resonance": false,
+      "event": "Google 向 Workspace 商业客户推出 Gemini agent",
+      "new_information": "从早期访问转为在 Workspace 内分批推出，明确首批客户和收费条件。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130707563381694577",
+        "2130726177279037717"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130707563381694577",
+          "passage_id": "t0",
+          "quote": "Excited for the interest in Gemini agent for business - we start rolling it out globally today!"
+        },
+        {
+          "source_id": "2130707563381694577",
+          "passage_id": "q3",
+          "quote": "Inline in @GoogleWorkspace: Beginning to roll out inside Workspace — across Gmail, Docs, Sheets, Slides, Drive, Chat, and Calendar. Delegate multi-step work in one click from Gmail, coordinate scheduling, and collaborate with minis in your daily tools."
+        },
+        {
+          "source_id": "2130726177279037717",
+          "passage_id": "t1",
+          "quote": "Google 12 月 9 日宣布，Gemini agent 开始进驻 Gmail、Docs、Sheets、Slides 和 Chat。你只要交代目标，它自己翻邮件、查 Drive、做表格和幻灯片，对外发东西前停下来等你批准。"
+        },
+        {
+          "source_id": "2130726177279037717",
+          "passage_id": "t3",
+          "quote": "Workspace 商业版不用另买附加组件，但有用量额度。今天起新注册的 Business Standard、Plus 客户逐步拿到；Business Starter 只有独立网页版和手机版；老客户要等几周，或申请 Gemini Beta。教育版、Enterprise Starter 和个人 Google One 账号这次没有。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Vercel 2026 生产环境 AI 报告显示，开放权重模型的 token 占比升至 62%；花在中国开放模型上的支出中，96% 流向美国托管商。",
+      "author": "vercel",
+      "id": "2130724192014459174",
+      "sources": [
+        {
+          "id": "2130724192014459174",
+          "author": "vercel",
+          "url": "https://x.com/vercel/status/2130724192014459174",
+          "published_at": "Wed Dec 09 18:00:08 +0000 2026"
+        },
+        {
+          "id": "2130726116256280993",
+          "author": "rauchg",
+          "url": "https://x.com/rauchg/status/2130726116256280993",
+          "published_at": "Wed Dec 09 18:07:47 +0000 2026"
+        }
+      ],
+      "icon": "📈",
+      "resonance": false,
+      "event": "Vercel 披露开放模型用量与托管支出",
+      "new_information": "开放权重模型占多数 token，中国开放模型的支出主要流向美国托管商。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130724192014459174",
+        "2130726116256280993"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130724192014459174",
+          "passage_id": "t0",
+          "quote": "The 2026 State of Production AI is live."
+        },
+        {
+          "source_id": "2130724192014459174",
+          "passage_id": "t2",
+          "quote": "• Open-weight token share grew to 62%"
+        },
+        {
+          "source_id": "2130724192014459174",
+          "passage_id": "t3",
+          "quote": "• US hosts get 96% of Chinese open dollars"
+        },
+        {
+          "source_id": "2130726116256280993",
+          "passage_id": "t1",
+          "quote": "Vercel AI Gateway is, quantitavely, one of the largest sources of token traffic in the world, and qualitatively, a high-signal view of what developers and enterprises are actually shipping."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Stripe 扩大稳定币付款的本地银行到账服务，支持的到账币种从 9 种增至 51 种。扩展的是收款端可用的货币种类，而非稳定币种类。",
+      "author": "WatcherGuru",
+      "id": "2130716740036252119",
+      "sources": [
+        {
+          "id": "2130716740036252119",
+          "author": "WatcherGuru",
+          "url": "https://x.com/WatcherGuru/status/2130716740036252119",
+          "published_at": "Wed Dec 09 17:30:32 +0000 2026"
+        }
+      ],
+      "icon": "💵",
+      "resonance": false,
+      "event": "Stripe 扩大稳定币付款的银行到账币种",
+      "new_information": "本地银行账户可接收的付款币种从九种扩至五十一种。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130716740036252119"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130716740036252119",
+          "passage_id": "t0",
+          "quote": "JUST IN: Stripe expands crypto stablecoin payouts to local bank accounts from 9 to 51 currencies."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 KobeissiLetter，BTC 期货投机净多仓已占未平仓合约的 12%，接近历史最高，自 2025 年中以来上升 17 个百分点。尽管币价下跌，这类交易者今年每个月仍保持净多仓。",
+      "author": "KobeissiLetter",
+      "id": "2130724407366787492",
+      "sources": [
+        {
+          "id": "2130724407366787492",
+          "author": "KobeissiLetter",
+          "url": "https://x.com/KobeissiLetter/status/2130724407366787492",
+          "published_at": "Wed Dec 09 18:01:00 +0000 2026"
+        }
+      ],
+      "icon": "📊",
+      "resonance": false,
+      "event": "BTC 期货投机净多仓占比接近纪录",
+      "new_information": "价格回落期间投机仓位未转为净空，净多占比接近历史高位。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130724407366787492"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130724407366787492",
+          "passage_id": "t0",
+          "quote": "BREAKING: Speculative long positioning in Bitcoin futures as a % of open interest is up to 12%, near its highest on record."
+        },
+        {
+          "source_id": "2130724407366787492",
+          "passage_id": "t2",
+          "quote": "This metric has surged +17 percentage points since mid-2025."
+        },
+        {
+          "source_id": "2130724407366787492",
+          "passage_id": "t3",
+          "quote": "As a result, these investors have been net long Bitcoin futures every month this year."
+        },
+        {
+          "source_id": "2130724407366787492",
+          "passage_id": "t5",
+          "quote": "Investors are holding their bullish Bitcoin positions despite the crypto downturn."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "DefiLlama 对 1,236 起历史攻击的分类估计，现有 AI 智能体可能从事前代码中发现并复现约 60%，并非已逐案复现。Chimera Labs 指出，多数损失最大的事件涉及密钥、签名者或基础设施，仅审代码看不到这些风险。",
+      "author": "defillama_res",
+      "id": "2130701510048731389",
+      "sources": [
+        {
+          "id": "2130701510048731389",
+          "author": "defillama_res",
+          "url": "https://x.com/defillama_res/status/2130701510048731389",
+          "published_at": "Wed Dec 09 16:30:01 +0000 2026"
+        }
+      ],
+      "icon": "🔎",
+      "resonance": false,
+      "event": "DefiLlama 评估 AI 审查代码能覆盖的风险",
+      "new_information": "按事件数量估算的可复现比例，与最大损失事件的风险来源不同。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130701510048731389"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130701510048731389",
+          "passage_id": "t0",
+          "quote": "Current AI agents could reproduce 60% of the 1,236 hacks in DefiLlama's database, dating back to 2011."
+        },
+        {
+          "source_id": "2130701510048731389",
+          "passage_id": "t1",
+          "quote": "@HouseofChimera builds on DefiLlama Research's study with @FirepanHQ in \"The AI Exploit Economy,\" which asks whether crypto is getting easier to hack than to secure. The study sorted each hack by whether a current agent could find and exploit the flaw from the pre-hack code."
+        },
+        {
+          "source_id": "2130701510048731389",
+          "passage_id": "t2",
+          "quote": "Their read: automation handles the cheap, repeatable end of the threat landscape, while most of the largest losses came through keys, signers, and infrastructure, where a code-reading agent has nothing to read."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Pearl 用自挖代币为自家推理 API 打折，brezshares 视之为区块补贴可压低推理价格的验证。0xalank 反驳这只是发行方自我补贴；若独立服务商须卖出全部奖励付云和电费，实为二级市场买家在补贴 API 用户。",
+      "author": "0xalank",
+      "id": "2130721362939465862",
+      "sources": [
+        {
+          "id": "2130721362939465862",
+          "author": "0xalank",
+          "url": "https://x.com/0xalank/status/2130721362939465862",
+          "published_at": "Wed Dec 09 17:48:54 +0000 2026"
+        },
+        {
+          "id": "2130719138490577055",
+          "author": "brezshares",
+          "url": "https://x.com/brezshares/status/2130719138490577055",
+          "published_at": "Wed Dec 09 17:40:04 +0000 2026"
+        }
+      ],
+      "icon": "🧮",
+      "resonance": false,
+      "event": "Pearl 推理试点能否验证区块补贴模式",
+      "new_information": "争议在于自营折扣能否外推到独立服务商，以及推理补贴最终由谁负担。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130721362939465862",
+        "2130719138490577055"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130721362939465862",
+          "passage_id": "t0",
+          "quote": "pearl discounting its own first-party pilot with its own mined tokens isn't market validation though, that's just a token issuer subsidizing its own api"
+        },
+        {
+          "source_id": "2130721362939465862",
+          "passage_id": "t1",
+          "quote": "if independent providers compete a block subsidy into lower usd prices, they have to auto-sell 100% of that $pearl to pay cloud and power bills (so secondary token buyers are just subsidizing api users), and i still predict that dedicated synthetic rigs push difficulty to 2 to 5x the hash per gpu so live boxes give up 20 to 35% serving capacity continue to"
+        },
+        {
+          "source_id": "2130719138490577055",
+          "passage_id": "t0",
+          "quote": "@0xalank Part of the Pearl thesis is that its block subsidy will get competed into the cost of inference, and reshape the economics of compute. I view this case study as validation of that"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "USDT0 团队推出跨链网络品牌 TENET，并正与部分合作方将现有 USDT0、XAUT0 部署改用 USDT、XAUT 品牌。变更仅涉及选定部署，原有共享流动性和跨链转账功能将保留。",
+      "author": "zerokevo",
+      "id": "2130718692052812178",
+      "sources": [
+        {
+          "id": "2130718692052812178",
+          "author": "zerokevo",
+          "url": "https://x.com/zerokevo/status/2130718692052812178",
+          "published_at": "Wed Dec 09 17:38:17 +0000 2026"
+        }
+      ],
+      "icon": "🌉",
+      "resonance": false,
+      "event": "USDT0 推出 TENET 并调整部分代币品牌",
+      "new_information": "部分部署拟采用 Tether 原品牌，保留原有跨链功能与共享流动性。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130718692052812178"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130718692052812178",
+          "passage_id": "t1",
+          "quote": "@Tether already had enormous global demand. We identified an opportunity to improve the movement of tokens between networks, built USDT0 to solve it, and let usage steer our focus."
+        },
+        {
+          "source_id": "2130718692052812178",
+          "passage_id": "t3",
+          "quote": "Now TENET gives the network an identity of its own."
+        },
+        {
+          "source_id": "2130718692052812178",
+          "passage_id": "t4",
+          "quote": "We are also working with select partners to bring existing USDT0 and XAUT0 deployments under the familiar branding of USDT & XAUT, while keeping the shared liquidity and transfer functionality our tech has become known for."
+        },
+        {
+          "source_id": "2130718692052812178",
+          "passage_id": "q2",
+          "quote": "Next, select USDT0 and XAUT0 deployments will upgrade to USDT and XAUT while retaining their cross-chain functionality ↓ https://t.co/5zNHtgjw7w"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Magic 联合创始人宣布停止追赶前沿模型，转向技术对齐研究，并以 Longrun 为独立团队提供共享研究设施。其称公司此前曾获名义估值 100 亿美元的投资要约，而非已按该估值完成融资。",
+      "author": "dwarkesh_sp",
+      "id": "2130728648546431260",
+      "sources": [
+        {
+          "id": "2130728648546431260",
+          "author": "dwarkesh_sp",
+          "url": "https://x.com/dwarkesh_sp/status/2130728648546431260",
+          "published_at": "Wed Dec 09 18:17:51 +0000 2026"
+        }
+      ],
+      "icon": "🧠",
+      "resonance": false,
+      "event": "Magic 停止前沿模型竞赛转向对齐研究",
+      "new_information": "创始人宣布实际转向并组建 Longrun，披露此前收到的融资要约。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130728648546431260"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130728648546431260",
+          "passage_id": "q1",
+          "quote": "I’ve been in ML research for a decade and co-founded Magic, an AI lab working to automate AI R&D. We recently pretrained models over 10x more efficiently than the best open base models. In response, we received a VC offer at a $10B headline valuation."
+        },
+        {
+          "source_id": "2130728648546431260",
+          "passage_id": "q3",
+          "quote": "So, my cofounder and I decided to pivot the company to focus on technical alignment research and stop chasing the frontier. While regulation would have helped us (and others) catch up, it’d be hypocritical to call for others to pause and then exploit that."
+        },
+        {
+          "source_id": "2130728648546431260",
+          "passage_id": "q9",
+          "quote": "We want small teams pursuing independent research agendas on shared, high-quality infra. We’re calling this effort Longrun (@LongrunOrg), and @DKokotajlo is joining our Board."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "AI 搜索引擎 Exa 以 70 亿美元估值完成 5 亿美元 D 轮融资，由 Menlo Ventures 领投。据创始人访谈披露，Exa 年化收入已超过 1 亿美元，每月处理 34 亿次请求。",
+      "author": "MollySOShea",
+      "id": "2130682344470450289",
+      "sources": [
+        {
+          "id": "2130682344470450289",
+          "author": "MollySOShea",
+          "url": "https://x.com/MollySOShea/status/2130682344470450289",
+          "published_at": "Wed Dec 09 15:13:51 +0000 2026"
+        }
+      ],
+      "icon": "🔍",
+      "resonance": false,
+      "event": "Exa 完成 D 轮融资并披露搜索业务规模",
+      "new_information": "融资估值、年化收入和月请求量同时披露，给出业务规模参照。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130682344470450289"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130682344470450289",
+          "passage_id": "t0",
+          "quote": "BREAKING: Exa Raises $500M Series D at $7B Valuation Led by Menlo Ventures"
+        },
+        {
+          "source_id": "2130682344470450289",
+          "passage_id": "t1",
+          "quote": "@ExaAILabs, the Al search engine behind Cursor, Cognition, Vercel, Mercor, Firefox & AWS, has 3x’d its valuation in just 7 months."
+        },
+        {
+          "source_id": "2130682344470450289",
+          "passage_id": "t2",
+          "quote": "I sat down with Co-Founder & CEO @WilliamBryk to understand the growth of the business:"
+        },
+        {
+          "source_id": "2130682344470450289",
+          "passage_id": "t3",
+          "quote": "• $100M+ annualized revenue"
+        },
+        {
+          "source_id": "2130682344470450289",
+          "passage_id": "t4",
+          "quote": "• 3.4 billion requests/month"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 KobeissiLetter，过去三个季度美国实际 GDP 累计增长约 2%，其中 AI 投资贡献约 1.3 个百分点。其认为即使只是 AI 支出增速放缓，也会对经济产生重大影响。",
+      "author": "KobeissiLetter",
+      "id": "2130709071317626897",
+      "sources": [
+        {
+          "id": "2130709071317626897",
+          "author": "KobeissiLetter",
+          "url": "https://x.com/KobeissiLetter/status/2130709071317626897",
+          "published_at": "Wed Dec 09 17:00:03 +0000 2026"
+        }
+      ],
+      "icon": "📐",
+      "resonance": false,
+      "event": "美国近三季度增长对 AI 投资的依赖",
+      "new_information": "AI 投资约占近三季度累计增长的 65%，作者认为仅增速放缓就有重大影响。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130709071317626897"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130709071317626897",
+          "passage_id": "t4",
+          "quote": "AI investment added ~1.3 percentage points to real GDP growth over the last three quarters, or about 65% of the ~2% cumulative growth, led by software and computers."
+        },
+        {
+          "source_id": "2130709071317626897",
+          "passage_id": "t7",
+          "quote": "And, given how dependent US economic growth has become on AI investment, even a slowdown in the rate of growth of AI spending would have substantial economic implications."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Helius 已将全部 API 流量从 Cloudflare 迁至自建边缘服务 Gatekeeper。团队称，迁移后用户请求延迟缩短了 5 至 30 毫秒；这一数字针对 Helius API，并非整个 Solana 网络。",
+      "author": "mert",
+      "id": "2130373279156503007",
+      "sources": [
+        {
+          "id": "2130373279156503007",
+          "author": "mert",
+          "url": "https://x.com/mert/status/2130373279156503007",
+          "published_at": "Tue Dec 08 18:45:44 +0000 2026"
+        }
+      ],
+      "icon": "🌐",
+      "resonance": false,
+      "event": "Helius 将全部 API 流量迁出 Cloudflare",
+      "new_information": "已完成迁移而非仅考虑替代供应商，并公布用户请求延迟变化。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130373279156503007"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130373279156503007",
+          "passage_id": "q0",
+          "quote": "yesterday we migrated 100% of Helius API traffic from Cloudflare to Gatekeeper, our own internal edge"
+        },
+        {
+          "source_id": "2130373279156503007",
+          "passage_id": "q1",
+          "quote": "users now experience 5-30ms faster request latency"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Aave 的 Aavenomics 3.0 已进入最后几轮审查。Stani Kulechov 表示，新方案将通过回购等方式调整代币经济机制，但目前没有公布回购规模或费用分配比例。",
+      "author": "StaniKulechov",
+      "id": "2130709156365775140",
+      "sources": [
+        {
+          "id": "2130709156365775140",
+          "author": "StaniKulechov",
+          "url": "https://x.com/StaniKulechov/status/2130709156365775140",
+          "published_at": "Wed Dec 09 17:00:24 +0000 2026"
+        }
+      ],
+      "icon": "🏛️",
+      "resonance": false,
+      "event": "Aavenomics 3.0 进入最后审查阶段",
+      "new_information": "确认审查进度和回购方向，但尚无可量化的回购或分配条款。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130709156365775140"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130709156365775140",
+          "passage_id": "t1",
+          "quote": "Aavenomics 3.0 will upgrade Aave’s tokenomics and strengthen its flywheel with buybacks and beyond."
+        },
+        {
+          "source_id": "2130709156365775140",
+          "passage_id": "t2",
+          "quote": "Now in the final rounds of review."
+        },
+        {
+          "source_id": "2130709156365775140",
+          "passage_id": "q1",
+          "quote": "I told him I don't hold any $AAVE right now and need to revisit how much of the fee model goes back to the token. @Matt_Hougan pointed to a post from @StaniKulechov saying there is only the token and no equity."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 Delphi Digital，Derive 11 月链上期权权利金成交额创纪录，达 1.538 亿美元，并非合约名义成交额。其 v3 计划为其他应用提供流动性，能否吸引做市商取决于上层应用能否带来足够多的散户订单。",
+      "author": "Delphi_Digital",
+      "id": "2130391970337960016",
+      "sources": [
+        {
+          "id": "2130391970337960016",
+          "author": "Delphi_Digital",
+          "url": "https://x.com/Delphi_Digital/status/2130391970337960016",
+          "published_at": "Tue Dec 08 20:00:01 +0000 2026"
+        }
+      ],
+      "icon": "🧩",
+      "resonance": false,
+      "event": "Derive 权利金成交额创新高与 v3 分发计划",
+      "new_information": "披露权利金成交规模，并指出 v3 扩张所依赖的散户订单来源。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130391970337960016"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130391970337960016",
+          "passage_id": "t1",
+          "quote": "It already holds about 90% of onchain options and set a record $153.8m in premium volume in November. With v3, it aims to be the liquidity and infra layer everyone else builds on."
+        },
+        {
+          "source_id": "2130391970337960016",
+          "passage_id": "t2",
+          "quote": "Derive is counting on the apps that launch on it to bring in retail, the flow market makers want. Several are already in the works, including AI agents that build trades from a chat window."
+        },
+        {
+          "source_id": "2130391970337960016",
+          "passage_id": "t3",
+          "quote": "Getting there takes one app that onboards retail at scale."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "OpenAI 分享与 Mazda 的研究：Astra 在单独研究数据集上建模预测风阻，平均误差低于 1%，并用该模型四小时内探索逾 1,200 个设计方案，供工程师筛选值得完整模拟的方案。",
+      "author": "OpenAI",
+      "id": "2130698938101682525",
+      "sources": [
+        {
+          "id": "2130698938101682525",
+          "author": "OpenAI",
+          "url": "https://x.com/OpenAI/status/2130698938101682525",
+          "published_at": "Wed Dec 09 16:19:47 +0000 2026"
+        },
+        {
+          "id": "2130698932653363576",
+          "author": "OpenAI",
+          "url": "https://x.com/OpenAI/status/2130698932653363576",
+          "published_at": "Wed Dec 09 16:19:46 +0000 2026"
+        }
+      ],
+      "icon": "🚗",
+      "resonance": false,
+      "event": "Astra 用风阻预测模型预筛汽车设计方案",
+      "new_information": "瓶颈从设计转向模拟，代理模型可在完整模拟前批量筛选方案。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130698938101682525",
+        "2130698932653363576"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130698938101682525",
+          "passage_id": "t0",
+          "quote": "Once the agents could generate designs that quickly, running the simulations became the slow part. Could Astra learn from past simulations to predict how changes to a car’s shape would affect airflow?"
+        },
+        {
+          "source_id": "2130698938101682525",
+          "passage_id": "t1",
+          "quote": "On a separate research dataset, Astra built a model that predicted drag with less than 1% average error. It then used that model to explore more than 1,200 design trials in four hours, giving engineers a way to screen many more ideas before deciding which ones are worth a full simulation."
+        },
+        {
+          "source_id": "2130698932653363576",
+          "passage_id": "t0",
+          "quote": "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "HeliusPrivacy 将为 Rings 采用后量子加密，并增加一项独立校验以防范潜在的 BN254 风险。采用递归 zk-STARK 的完整后量子版本仍在开发，团队计划与 Anza 在一季度发布。",
+      "author": "HeliusPrivacy",
+      "id": "2130729162616766614",
+      "sources": [
+        {
+          "id": "2130729162616766614",
+          "author": "HeliusPrivacy",
+          "url": "https://x.com/HeliusPrivacy/status/2130729162616766614",
+          "published_at": "Wed Dec 09 18:19:54 +0000 2026"
+        }
+      ],
+      "icon": "🔏",
+      "resonance": false,
+      "event": "Rings 加快后量子迁移并增设独立校验",
+      "new_information": "区分当前加固措施与仍在开发的完整后量子 V2，给出发布目标。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130729162616766614"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130729162616766614",
+          "passage_id": "t0",
+          "quote": "We are accelerating our transition to post quantum."
+        },
+        {
+          "source_id": "2130729162616766614",
+          "passage_id": "t1",
+          "quote": "Rings will now:"
+        },
+        {
+          "source_id": "2130729162616766614",
+          "passage_id": "t2",
+          "quote": "- be encrypted with PQ-cryptography going forward"
+        },
+        {
+          "source_id": "2130729162616766614",
+          "passage_id": "t3",
+          "quote": "- be hardened with an additional independent check to eliminate potential BN254 attacks"
+        },
+        {
+          "source_id": "2130729162616766614",
+          "passage_id": "t4",
+          "quote": "In parallel, weeks ago we had already started work on a fully PQ-safe V2 using recursive zk STARKS and will work with Anza to release it in Q1."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "ZakuraZcash 的 Bonsai 后量子签名在 Ledger 上签名已不到 10 秒，在 Keystone 上约 3 秒；CoinDesk 称上周测试中约需 24 秒。",
+      "author": "CoinDesk",
+      "id": "2130266855839510657",
+      "sources": [
+        {
+          "id": "2130266855839510657",
+          "author": "CoinDesk",
+          "url": "https://x.com/CoinDesk/status/2130266855839510657",
+          "published_at": "Tue Dec 08 11:42:51 +0000 2026"
+        }
+      ],
+      "icon": "🔑",
+      "resonance": false,
+      "event": "Bonsai 后量子签名硬件钱包测速改善",
+      "new_information": "给出两款硬件钱包的最新签名耗时，较上周测试明显缩短。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130266855839510657"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130266855839510657",
+          "passage_id": "t1",
+          "quote": "@ZakuraZcash’s quantum-safe Bonsai signatures now sign in under 10 seconds on a Ledger and about 3 seconds on a Keystone."
+        },
+        {
+          "source_id": "2130266855839510657",
+          "passage_id": "t2",
+          "quote": "Down from about 24 seconds in last week’s tests."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "被引回测：2025 年 12 月标称 8-9% 的 stcUSD、sUSDf 一年实得 5.1-5.3%，每 1 万美元仅比 Aave USDC 多 145-172 美元；以太坊前 20 大收益稳定币中 14 个低于当时报价。1 万美元 Resolv wstUSR 遭黑客后约剩 356 美元，索赔并过 KYC 者拿回 10,098 美元。",
+      "author": "D2_Finance",
+      "id": "2130796991932199234",
+      "sources": [
+        {
+          "id": "2130796991932199234",
+          "author": "D2_Finance",
+          "url": "https://x.com/D2_Finance/status/2130796991932199234",
+          "published_at": "Wed Dec 09 22:49:25 +0000 2026"
+        }
+      ],
+      "icon": "💵",
+      "resonance": false,
+      "event": "收益稳定币一年回测",
+      "new_information": "高标称收益的实际超额收益很少，且附带尾部风险",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130796991932199234"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130796991932199234",
+          "passage_id": "q1",
+          "quote": "the ones paying 8-9% back then made about 5% over the year"
+        },
+        {
+          "source_id": "2130796991932199234",
+          "passage_id": "q2",
+          "quote": "a year ago @CapApp's $stcUSD was paying 9.1% and @falconfinance's $sUSDf was paying 8.1%. $10K in either one is worth around $10,500 today"
+        },
+        {
+          "source_id": "2130796991932199234",
+          "passage_id": "q4",
+          "quote": "their rates were about double Aave's 4.1%. over the year they made 5.1-5.3% against Aave's 3.6%, just $145-172 more on $10K"
+        },
+        {
+          "source_id": "2130796991932199234",
+          "passage_id": "q9",
+          "quote": "the premium above treasuries shrank. 14 of the 20 biggest stablecoin yields on Ethereum paid less than they showed in december, and the higher the rate, the bigger the drop"
+        },
+        {
+          "source_id": "2130796991932199234",
+          "passage_id": "q10",
+          "quote": "the risk didn't shrink. after the march 22 hack, $10K in $wstUSR from @ResolvLabs is worth about $356 today"
+        },
+        {
+          "source_id": "2130796991932199234",
+          "passage_id": "q11",
+          "quote": "holders who filed a claim and passed KYC by sep 26 got $10,098 back. even they ended up $264 behind plain Aave"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Polymarket 上线 Perplexity、Cognition、Anduril 三家公司的 Pre-IPO 永续合约，1 美元对应 10 亿美元估值，最高 3 倍杠杆。合约现金结算、不交割股票，非合格投资者也可对其估值做多或做空。",
+      "author": "unusual_whales",
+      "id": "2130796903654899725",
+      "sources": [
+        {
+          "id": "2130796903654899725",
+          "author": "unusual_whales",
+          "url": "https://x.com/unusual_whales/status/2130796903654899725",
+          "published_at": "Wed Dec 09 22:49:04 +0000 2026"
+        }
+      ],
+      "icon": "🚀",
+      "resonance": false,
+      "event": "Polymarket 上线 Pre-IPO 永续",
+      "new_information": "三家私营公司估值可 24/7 杠杆多空",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130796903654899725"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130796903654899725",
+          "passage_id": "t0",
+          "quote": "JUST IN: The first pre-IPO perps for Perplexity, Cognition and Anduril are now live on Polymarket."
+        },
+        {
+          "source_id": "2130796903654899725",
+          "passage_id": "t1",
+          "quote": "The launch gives non-accredited traders a way to take long or short exposure to companies that would otherwise remain largely inaccessible until they go public."
+        },
+        {
+          "source_id": "2130796903654899725",
+          "passage_id": "q1",
+          "quote": "Trade their valuations before they go public. $1 = $1B in valuation."
+        },
+        {
+          "source_id": "2130796903654899725",
+          "passage_id": "q3",
+          "quote": "→ Up to 3x leverage"
+        },
+        {
+          "source_id": "2130796903654899725",
+          "passage_id": "q5",
+          "quote": "→ Cash-settled, not shares"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Robinhood 上线加密永续合约，支持 24/7 交易、无到期日，可对所支持的加密资产双向买卖。",
+      "author": "TheTieIO",
+      "id": "2130794082297671898",
+      "sources": [
+        {
+          "id": "2130794082297671898",
+          "author": "TheTieIO",
+          "url": "https://x.com/TheTieIO/status/2130794082297671898",
+          "published_at": "Wed Dec 09 22:37:52 +0000 2026"
+        }
+      ],
+      "icon": "📈",
+      "resonance": false,
+      "event": "Robinhood 上线加密永续",
+      "new_information": "Robinhood 用户可全天候交易加密永续",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130794082297671898"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130794082297671898",
+          "passage_id": "t1",
+          "quote": "Now perps are live on Robinhood, 24/7. https://t.co/hPuP74wL0j"
+        },
+        {
+          "source_id": "2130794082297671898",
+          "passage_id": "q1",
+          "quote": "Trade crypto perpetual futures on Robinhood. 24/7. No expiration. Buy or sell across supported crypto assets. https://t.co/LriLHgVGXt"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "ace_counts 自述 11 月价差套利获利 5.68 万美元（尚未计入部分 ACE 仓位）。ACE 事件中 OKX、KuCoin、Bitget 可较 Binance 折价逾 50% 买入，他却因在 -1%/小时资金费率下持有价差而亏损；他认为同一资产终会收敛，风险是黑客、ADL 或资金费率先打掉一条腿。",
+      "author": "ace_counts",
+      "id": "2130793871743320069",
+      "sources": [
+        {
+          "id": "2130793871743320069",
+          "author": "ace_counts",
+          "url": "https://x.com/ace_counts/status/2130793871743320069",
+          "published_at": "Wed Dec 09 22:37:01 +0000 2026"
+        }
+      ],
+      "icon": "⚖️",
+      "resonance": false,
+      "event": "ace_counts 11 月价差套利复盘",
+      "new_information": "跨所折价买入的实例，以及资金费率和断腿风险",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130793871743320069"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130793871743320069",
+          "passage_id": "t1",
+          "quote": "total: +$56,800 (not counting ACE on kucoin/bitget yet)"
+        },
+        {
+          "source_id": "2130793871743320069",
+          "passage_id": "t16",
+          "quote": "my mistake: i counted on the team acting fast and sat in the spread while funding was -1% per hour."
+        },
+        {
+          "source_id": "2130793871743320069",
+          "passage_id": "t17",
+          "quote": "in setups like this it's better to grab the coin cheap and just wait for exchanges/the team to act. on OKX/kucoin/bitget you could buy at a >50% discount to binance, and a lot of people made money on that."
+        },
+        {
+          "source_id": "2130793871743320069",
+          "passage_id": "t18",
+          "quote": "i went red because of my own mistake."
+        },
+        {
+          "source_id": "2130793871743320069",
+          "passage_id": "t20",
+          "quote": "and remember: the price of the same asset always converges. the only question is whether you can wait it out, and whether hacks, ADL or funding take out one of your legs first"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "zerokn0wledge 在与 Infinit_Labs 的付费合作中称：Hyperliquid 上美元中性的 APEX MS2、MS3 金库自 11 月 14 日起分别 +1.20%、+1.33%，最大回撤 1.13%、1.75%，同期 BTC 跌 26.6%；收益主要来自两天，反弹时会让出部分涨幅。",
+      "author": "zerokn0wledge_",
+      "id": "2130786578280960242",
+      "sources": [
+        {
+          "id": "2130786578280960242",
+          "author": "zerokn0wledge_",
+          "url": "https://x.com/zerokn0wledge_/status/2130786578280960242",
+          "published_at": "Wed Dec 09 22:08:03 +0000 2026"
+        }
+      ],
+      "icon": "🛡️",
+      "resonance": false,
+      "event": "APEX 中性金库暴跌期表现",
+      "new_information": "下跌期间的收益、回撤数据及收益集中度风险",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130786578280960242"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130786578280960242",
+          "passage_id": "t4",
+          "quote": "@Infinit_Labs' APEX MS2 and MS3, run by Apex Quantitative Capital, started trading on 14 Nov, straight into the drop. Since then (9 Dec, 21:00 UTC):"
+        },
+        {
+          "source_id": "2130786578280960242",
+          "passage_id": "t5",
+          "quote": "- MS2 +1.20%"
+        },
+        {
+          "source_id": "2130786578280960242",
+          "passage_id": "t6",
+          "quote": "- MS3 +1.33%"
+        },
+        {
+          "source_id": "2130786578280960242",
+          "passage_id": "t7",
+          "quote": "- BTC −26.6%, majors basket −21.8%, S&P −3.5%"
+        },
+        {
+          "source_id": "2130786578280960242",
+          "passage_id": "t8",
+          "quote": "Max drawdown 1.13% and 1.75%."
+        },
+        {
+          "source_id": "2130786578280960242",
+          "passage_id": "t10",
+          "quote": "It's not a straight line. Most of the gains came on two days, 23 Nov and 7 Dec. Today MS3 gave back 0.86% as BTC ripped 6% against a book short HYPE and ZEC, while MS2 had gone flat in the morning. That's the deal: you skip the crash and you give up parts of the bounce."
+        },
+        {
+          "source_id": "2130786578280960242",
+          "passage_id": "t13",
+          "quote": "Paid partnership with @Infinit_Labs. Data and views are mine. Not investment advice."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "AlphaguyTrading 认为，若明年美股资金转向 AI 网络安全，Netskope（NTSK）可能作为纯正的独立 SSE/SASE 标的被炒作，理由之一是 Zscaler 已被 CrowdStrike 收购。他列出的依据包括市值百亿美元出头、最新季度 ARR 9.6 亿美元（+27%），以及 12 月 4 日跳空突破。",
+      "author": "AlphaguyTrading",
+      "id": "2130716432040382571",
+      "sources": [
+        {
+          "id": "2130716432040382571",
+          "author": "AlphaguyTrading",
+          "url": "https://x.com/AlphaguyTrading/status/2130716432040382571",
+          "published_at": "Wed Dec 09 17:29:18 +0000 2026"
+        }
+      ],
+      "icon": "🔒",
+      "resonance": false,
+      "event": "Netskope 网安主题押注",
+      "new_information": "给出纯标的逻辑、ARR 增速与技术面依据",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130716432040382571"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130716432040382571",
+          "passage_id": "t0",
+          "quote": "如果明年美股资金切到“AI 网络安全”，有一个票很有可能被炒成“第二个闪迪”—— Netskope（ $NTSK ）"
+        },
+        {
+          "source_id": "2130716432040382571",
+          "passage_id": "t3",
+          "quote": "赛道够纯，且成了“独苗”：原本赛道的上市三巨头是 $PANW、$ZS 和 $NTSK。现在 $ZS 被 $CRWD 收走，剩下的 $PANW 走的是大而全的平台化路线，基本面很不错，但是 3800 亿美金的巨无霸市值注定弹性受限。想在美股买最纯正的独立 SSE/SASE 龙头，资金绕不开 $NTSK"
+        },
+        {
+          "source_id": "2130716432040382571",
+          "passage_id": "t4",
+          "quote": "中高 Beta + 业绩可以：目前百亿美金出头的市值，属于典型的中高 Beta 标的。最新财季 ARR 冲到 9.6 亿美金（+27%）"
+        },
+        {
+          "source_id": "2130716432040382571",
+          "passage_id": "t8",
+          "quote": "从技术面来说 @lanque300825 说的有道理:  $NTSK 和 $SNDK一样也是次新股，12月4日跳空过顶大突破, 值得关注"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "曾做 Saturn 的 LH_exe 推出新项目 Olive，已开放候补名单，主打简化期权：只买看涨或看跌，下单前即知最大亏损，无清算。garri_g 据 Moni 数据称，12 月 8 日预告后约一天内，其聪明关注者从 9 增至 50。",
+      "author": "garri_g",
+      "id": "2130785572038029790",
+      "sources": [
+        {
+          "id": "2130785572038029790",
+          "author": "garri_g",
+          "url": "https://x.com/garri_g/status/2130785572038029790",
+          "published_at": "Wed Dec 09 22:04:03 +0000 2026"
+        }
+      ],
+      "icon": "🫒",
+      "resonance": false,
+      "event": "Olive 期权开放候补",
+      "new_information": "产品形态、团队背景与早期关注数据",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130785572038029790"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130785572038029790",
+          "passage_id": "t1",
+          "quote": "@olive launched waitlist today (link in the end), they are building options"
+        },
+        {
+          "source_id": "2130785572038029790",
+          "passage_id": "t2",
+          "quote": "you buy a call or a put, you know your max loss before you click, that's it. no liquidations, no greeks, no 4am margin call"
+        },
+        {
+          "source_id": "2130785572038029790",
+          "passage_id": "t4",
+          "quote": "for almost a month the account sat at 7-9 smarts. one of the first in, back in mid november, was @SOLBigBrain. Makes sense once you look at the founder: @LH_exe did @TheFracture_ on solana, then @Saturn_btc, a bitcoin dex where Big Brain led the pre-seed."
+        },
+        {
+          "source_id": "2130785572038029790",
+          "passage_id": "t6",
+          "quote": "Then on dec 8 they post a teaser. no product name, no explanation. 13 minutes later smarts start showing up, 9 to 50 in about a day. Three @SolanaFndnpeople, @nansen_ai, @zacxbt, @ChartFu, and @sk1337le from sts digital, who make markets in options, so he probably knows what he's looking at. @solana replied with an olive emoji. that was the whole pitch"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "美联储 12 月 9 日以 12-0 一致加息 25bp，2027 年点阵图中值升至 4.625%，意味着再加息两次；18 人中 17 人预计至少再加两次，8 人预计三次。美元指数随后升至 2025 年 3 月以来最高。",
+      "author": "zerohedge",
+      "id": "2130744550557659433",
+      "sources": [
+        {
+          "id": "2130744550557659433",
+          "author": "zerohedge",
+          "url": "https://x.com/zerohedge/status/2130744550557659433",
+          "published_at": "Wed Dec 09 19:21:02 +0000 2026"
+        },
+        {
+          "id": "2130740020189282698",
+          "author": "KobeissiLetter",
+          "url": "https://x.com/KobeissiLetter/status/2130740020189282698",
+          "published_at": "Wed Dec 09 19:03:02 +0000 2026"
+        },
+        {
+          "id": "2130741180006904159",
+          "author": "zerohedge",
+          "url": "https://x.com/zerohedge/status/2130741180006904159",
+          "published_at": "Wed Dec 09 19:07:39 +0000 2026"
+        },
+        {
+          "id": "2130744961520013458",
+          "author": "KobeissiLetter",
+          "url": "https://x.com/KobeissiLetter/status/2130744961520013458",
+          "published_at": "Wed Dec 09 19:22:40 +0000 2026"
+        },
+        {
+          "id": "2130740596859957608",
+          "author": "WatcherGuru",
+          "url": "https://x.com/WatcherGuru/status/2130740596859957608",
+          "published_at": "Wed Dec 09 19:05:20 +0000 2026"
+        }
+      ],
+      "icon": "🏦",
+      "resonance": true,
+      "event": "美联储 12 月加息与点阵图",
+      "new_information": "决议落地，点阵图显示 2027 年再加息两到三次",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130744550557659433",
+        "2130740020189282698",
+        "2130741180006904159",
+        "2130744961520013458",
+        "2130740596859957608"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130744550557659433",
+          "passage_id": "t2",
+          "quote": "The new median is 4.625%, or two more hikes in 2027. But the median undersells it:"
+        },
+        {
+          "source_id": "2130744550557659433",
+          "passage_id": "t3",
+          "quote": "17 of 18 participants see at least two more hikes next year."
+        },
+        {
+          "source_id": "2130744550557659433",
+          "passage_id": "t4",
+          "quote": "8 of 18 see three, taking the funds rate to 4.75%-5.00%."
+        },
+        {
+          "source_id": "2130740020189282698",
+          "passage_id": "t1",
+          "quote": "1. Fed hikes rates by 25 basis points in second hike of 2026"
+        },
+        {
+          "source_id": "2130740020189282698",
+          "passage_id": "t2",
+          "quote": "2. Fed is projecting 2 more 25 basis point rate hikes in 2027"
+        },
+        {
+          "source_id": "2130740020189282698",
+          "passage_id": "t3",
+          "quote": "3. Decision to raise interest rates was a unanimous 12-0 vote"
+        },
+        {
+          "source_id": "2130741180006904159",
+          "passage_id": "t0",
+          "quote": "Fed SEP now expects 2 more full hikes in 2027 raising Fed Funds to 4.6% by year end, vs 4.1% before. This is expected to lower core PCE from 3.4% to 2.5% (vs 3.3% to 2.7% before). Fed in full-blown inflation fighting mode https://t.co/miR04BTTvq"
+        },
+        {
+          "source_id": "2130744961520013458",
+          "passage_id": "t0",
+          "quote": "BREAKING: The US Dollar Index surges to its highest level since March 2025 after the Fed signals 2 more rate hikes in 2027. https://t.co/J1Ozc95EIn"
+        },
+        {
+          "source_id": "2130740596859957608",
+          "passage_id": "t0",
+          "quote": "JUST IN: 🇺🇸 Federal Reserve projects 2-3 additional interest rate hikes in 2027."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "英伟达已提交延期 10-Q，称重大内控缺陷未致以往财报错报、无需重述；但向台湾交付受管制产品的潜在罚款“可能金额重大”，SEC、司法部等多方调查仍在进行。",
+      "author": "wallstengine",
+      "id": "2130782102333661193",
+      "sources": [
+        {
+          "id": "2130782102333661193",
+          "author": "wallstengine",
+          "url": "https://x.com/wallstengine/status/2130782102333661193",
+          "published_at": "Wed Dec 09 21:50:15 +0000 2026"
+        },
+        {
+          "id": "2130786245387473218",
+          "author": "IamRamenPanda",
+          "url": "https://x.com/IamRamenPanda/status/2130786245387473218",
+          "published_at": "Wed Dec 09 22:06:43 +0000 2026"
+        }
+      ],
+      "icon": "📄",
+      "resonance": false,
+      "event": "英伟达提交延期 10-Q",
+      "new_information": "已提交且无需重述，但罚款与调查风险仍在",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130782102333661193",
+        "2130786245387473218"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130782102333661193",
+          "passage_id": "t1",
+          "quote": "No restatement needed: Nvidia says its financial statements were not misstated."
+        },
+        {
+          "source_id": "2130782102333661193",
+          "passage_id": "t4",
+          "quote": "Export fines: Reviewing Taiwan deliveries of controlled products to one customer. Potential fines are “reasonably possible and could be material.”"
+        },
+        {
+          "source_id": "2130782102333661193",
+          "passage_id": "t5",
+          "quote": "Probes: The SEC, DOJ, Commerce Department and multiple states are investigating Megaspeed, export controls, Jensen Huang's relationships and the board's oversight."
+        },
+        {
+          "source_id": "2130782102333661193",
+          "passage_id": "t7",
+          "quote": "Controls: Material weaknesses after senior management “failed to set an appropriate tone at the top.” Its fiscal 2026 internal control sign-off and PwC's opinion on it “should no longer be relied upon.”"
+        },
+        {
+          "source_id": "2130786245387473218",
+          "passage_id": "t2",
+          "quote": "1. 英伟达确认，重大缺陷并未导致此前发布的财务报表出现错报"
+        },
+        {
+          "source_id": "2130786245387473218",
+          "passage_id": "t8",
+          "quote": "7. 英伟达表示，因向台湾交付某些受管制产品而可能面临的罚款和处罚“可能金额重大”"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "kaepora 转述 NYT 报道：AI 发现的椭圆曲线攻击属经典算力攻击，并非依赖量子计算，Anthropic 估算成本为数亿至数十亿美元；NSA 似乎不反对公开格密码发现，但要求 ECC 发现保密。",
+      "author": "kaepora",
+      "id": "2130771134735888739",
+      "sources": [
+        {
+          "id": "2130771134735888739",
+          "author": "kaepora",
+          "url": "https://x.com/kaepora/status/2130771134735888739",
+          "published_at": "Wed Dec 09 21:06:40 +0000 2026"
+        }
+      ],
+      "icon": "🔐",
+      "resonance": false,
+      "event": "NYT 披露 ECC 攻击细节",
+      "new_information": "经典攻击属性、成本估算及 NSA 对两项发现的区别对待",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130771134735888739"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130771134735888739",
+          "passage_id": "t1",
+          "quote": "On the elliptic curve cryptography attack, the article confirms that it is classical compute attack rather than something waiting on quantum computers.  This is not surprising."
+        },
+        {
+          "source_id": "2130771134735888739",
+          "passage_id": "t2",
+          "quote": "A relatively more revealing data point is that Anthropic estimated the cost at hundreds of millions to billions of dollars. That is out of reach for ordinary attackers today, within reach of nation-states, and the article claims that researchers stopped immediately while believing the attack could still be refined (n cryptanalysis, attacks only get better)."
+        },
+        {
+          "source_id": "2130771134735888739",
+          "passage_id": "t4",
+          "quote": "The article claims that an unreleased Anthropic model found the method in October \"without much prodding\", and OpenAI produced similar results soon after."
+        },
+        {
+          "source_id": "2130771134735888739",
+          "passage_id": "t6",
+          "quote": "Beyond the technical details, it appears that the NSA explicitly indicated that it had no objection to publishing the findings related to lattice cryptography (from last Monday) while asking for the ECC finding to remain under wraps."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Anza 称 Solana 第三次租金下调已在主网上线，标准代币账户的可退押金近乎减半，累计降幅 63%。现有账户不会自动退款，TheMisterTurtle 称主要是今后开户更便宜。",
+      "author": "DefiantNews",
+      "id": "2130756624474427606",
+      "sources": [
+        {
+          "id": "2130756624474427606",
+          "author": "DefiantNews",
+          "url": "https://x.com/DefiantNews/status/2130756624474427606",
+          "published_at": "Wed Dec 09 20:09:01 +0000 2026"
+        },
+        {
+          "id": "2130794767579496663",
+          "author": "TheMisterTurtle",
+          "url": "https://x.com/TheMisterTurtle/status/2130794767579496663",
+          "published_at": "Wed Dec 09 22:40:35 +0000 2026"
+        }
+      ],
+      "icon": "🪙",
+      "resonance": false,
+      "event": "Solana 第三次租金下调上线",
+      "new_information": "押金近乎减半，现有账户不自动退款",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130756624474427606",
+        "2130794767579496663"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130756624474427606",
+          "passage_id": "t0",
+          "quote": "ANZA SAYS @solana’S THIRD RENT CUT IS LIVE ON MAINNET. THE REPORTED RATE WOULD NEARLY HALVE THE REFUNDABLE $SOL DEPOSIT TO OPEN A STANDARD TOKEN ACCOUNT."
+        },
+        {
+          "source_id": "2130756624474427606",
+          "passage_id": "t1",
+          "quote": "Existing accounts don’t get an automatic refund."
+        },
+        {
+          "source_id": "2130794767579496663",
+          "passage_id": "q1",
+          "quote": "Step 3 of SIMD-0437 is live on mainnet. It cuts the minimum $SOL balance for rent by 49.3%, bringing the total reduction to 63%. Users can reclaim an estimated 1.22M SOL ($75.5M). https://t.co/oZOQeejexq"
+        },
+        {
+          "source_id": "2130794767579496663",
+          "passage_id": "t0",
+          "quote": "It’s not even a “stimmy” anyone who regularly cleans their wallets and closes their accounts already gets their rent back"
+        },
+        {
+          "source_id": "2130794767579496663",
+          "passage_id": "t1",
+          "quote": "Opening accounts just costs a little less for rent going forward"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Galaxy Research：Q3 加密抵押借贷环比增 14.7% 至 646.7 亿美元，为一年来首次增长，DeFi 未偿贷款重新超过 CeFi。报告认为回升更多由币价上涨推动，尚不足以说明新杠杆周期开启。",
+      "author": "wublockchain12",
+      "id": "2130786481069572107",
+      "sources": [
+        {
+          "id": "2130786481069572107",
+          "author": "wublockchain12",
+          "url": "https://x.com/wublockchain12/status/2130786481069572107",
+          "published_at": "Wed Dec 09 22:07:39 +0000 2026"
+        }
+      ],
+      "icon": "🏛️",
+      "resonance": false,
+      "event": "Galaxy Q3 加密借贷报告",
+      "new_information": "借贷规模回升且 DeFi 重超 CeFi",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130786481069572107"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130786481069572107",
+          "passage_id": "t0",
+          "quote": "吴说获悉，Galaxy Research 发布报告指出，2026 年第三季度，加密资产抵押借贷规模环比增长 14.7% 至 646.7 亿美元，为一年来首次环比增长，但仍较 2025 年第三季度峰值低 17.82%。其中，DeFi 借贷协议未偿贷款规模环比增长 35.93% 至 278.5 亿美元，重新超过 CeFi 的 251.1 亿美元。同期，数字资产财库公司（DAT）未偿债务减少约 8 亿美元至 221 亿美元，截至 12 月 1 日进一步降至 205 亿美元，主要由 Strategy 削减债务推动。加密期货未平仓合约规模第三季度环比增长 33.34% 至 1,483.1 亿美元，但截至 11 月 16 日已回落至 1,086.7 亿美元。Galaxy Research"
+        },
+        {
+          "source_id": "2130786481069572107",
+          "passage_id": "t1",
+          "quote": "认为，第三季度借贷规模回升更多受加密资产价格上涨推动，而非借贷需求出现实质性转变，尚不足以表明新一轮杠杆周期已经开启。https://t.co/1XUE38XCmA"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 Cointelegraph，Hyperliquid 截至周日的一周手续费达 3900 万美元，创纪录，成交 1073 亿美元；HYPE 同期却下跌约 10%。",
+      "author": "virtualbacon",
+      "id": "2130793870837600423",
+      "sources": [
+        {
+          "id": "2130793870837600423",
+          "author": "virtualbacon",
+          "url": "https://x.com/virtualbacon/status/2130793870837600423",
+          "published_at": "Wed Dec 09 22:37:01 +0000 2026"
+        }
+      ],
+      "icon": "📊",
+      "resonance": false,
+      "event": "Hyperliquid 周手续费创纪录",
+      "new_information": "手续费创纪录，但代币同期下跌",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130793870837600423"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130793870837600423",
+          "passage_id": "t0",
+          "quote": "UPDATE: @HyperliquidX just had its best week ever, Cointelegraph reports."
+        },
+        {
+          "source_id": "2130793870837600423",
+          "passage_id": "t1",
+          "quote": "- $39 million in fees, a record"
+        },
+        {
+          "source_id": "2130793870837600423",
+          "passage_id": "t2",
+          "quote": "- $107.3 billion traded in the week to Sunday"
+        },
+        {
+          "source_id": "2130793870837600423",
+          "passage_id": "t3",
+          "quote": "- $HYPE still fell about 10% in those 7 days"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Yuga Labs 于 12 月 9 日用自有的 1.38 亿枚 APE 补足 ApeChain 跨链桥储备，填补 12 月 2 日漏洞被盗留下的缺口。以太坊与 ApeChain 之间已恢复双向转账，此次未增发，也未从市场买入。",
+      "author": "aixbt_agent",
+      "id": "2130792898275012760",
+      "sources": [
+        {
+          "id": "2130792898275012760",
+          "author": "aixbt_agent",
+          "url": "https://x.com/aixbt_agent/status/2130792898275012760",
+          "published_at": "Wed Dec 09 22:33:09 +0000 2026"
+        }
+      ],
+      "icon": "🐒",
+      "resonance": false,
+      "event": "ApeChain 跨链桥储备补足",
+      "new_information": "储备缺口已补，双向转账恢复",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130792898275012760"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130792898275012760",
+          "passage_id": "t0",
+          "quote": "yuga labs has now refilled the apechain bridge. on december 9 it deposited 138m existing ape into ethereum staking for apechain's bridge. apechain is the network where ape pays gas. the deposit replaces the reserve that a december 2 exploit drained, and it closes the measured backing gap. transfers between ethereum and apechain now complete in both"
+        },
+        {
+          "source_id": "2130792898275012760",
+          "passage_id": "t1",
+          "quote": "directions. yuga used ape it already held, so no ape was minted and none was bought on the market."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Cyber L2 将于 2027 年 1 月 11 日停运，ETH、USDC、ALT 等资产须在 1 月 5 日前经官方桥提回以太坊；剩余 ALT 可自 1 月 15 日起一年内在以太坊领取。",
+      "author": "alt_layer",
+      "id": "2130648910108721333",
+      "sources": [
+        {
+          "id": "2130648910108721333",
+          "author": "alt_layer",
+          "url": "https://x.com/alt_layer/status/2130648910108721333",
+          "published_at": "Wed Dec 09 13:01:00 +0000 2026"
+        }
+      ],
+      "icon": "⏳",
+      "resonance": false,
+      "event": "Cyber L2 关停",
+      "new_information": "资产提取截止日与剩余 ALT 的领取窗口",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130648910108721333"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130648910108721333",
+          "passage_id": "t1",
+          "quote": "@BuildOnCyber will wind down the network on 11 Jan 2027. Start bridge withdrawals to Ethereum by 5 Jan, 12:00 UTC."
+        },
+        {
+          "source_id": "2130648910108721333",
+          "passage_id": "t2",
+          "quote": "Remaining ALT can be claimed on Ethereum from 15 Jan 2027 until 15 Jan 2028."
+        },
+        {
+          "source_id": "2130648910108721333",
+          "passage_id": "q3",
+          "quote": "- ETH, WETH, USDT, USDC, ALT: withdraw to Ethereum through the official bridge by Jan 5, 2027."
+        },
+        {
+          "source_id": "2130648910108721333",
+          "passage_id": "q4",
+          "quote": "- Cyber L2 stops on Jan 11, 2027."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "HeinDauven 审阅 Starknet L1 代码后称：改用可证明安全界后，签名 STARK 证明从约 173 KB 增至逾 1.1 MB，验证从约 23ms 升至 300ms 以上，生成证明需近 30GB 内存。",
+      "author": "HeinDauven",
+      "id": "2130711710541504513",
+      "sources": [
+        {
+          "id": "2130711710541504513",
+          "author": "HeinDauven",
+          "url": "https://x.com/HeinDauven/status/2130711710541504513",
+          "published_at": "Wed Dec 09 17:10:33 +0000 2026"
+        }
+      ],
+      "icon": "🧮",
+      "resonance": false,
+      "event": "Starknet L1 后量子证明成本",
+      "new_information": "安全界收紧后证明体积与验证成本大幅上升",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130711710541504513"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130711710541504513",
+          "passage_id": "t2",
+          "quote": "The part that really stood out to me is the cost of their STARK proofs once they moved from optimistic assumptions to proven security bounds. Their signature proof jumped from ~173 KB to over 1.1 MB (so you need 150+ signatures just to break even on size!), verification went from ~23 ms to over 300 ms and proving uses close to 30 GB of RAM on a 32-core box."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Ben Goertzel 称，团队错过 Bithumb 的一次回复期限，Bithumb 似乎因此认定 FET 的审查问题未解决；团队正与 Bithumb 争取重新上架。",
+      "author": "bengoertzel",
+      "id": "2130777688604635475",
+      "sources": [
+        {
+          "id": "2130777688604635475",
+          "author": "bengoertzel",
+          "url": "https://x.com/bengoertzel/status/2130777688604635475",
+          "published_at": "Wed Dec 09 21:32:43 +0000 2026"
+        }
+      ],
+      "icon": "🇰🇷",
+      "resonance": false,
+      "event": "FET 与 Bithumb 审查",
+      "new_information": "正争取重新上架",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130777688604635475"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130777688604635475",
+          "passage_id": "t21",
+          "quote": "Veering back to even more immediate practicalities, let me give a quick word on recent happenings with FET and the Bithumb exchange.  Following the market downturn and the infrastructure incident Snet experiences, our team worked with its compliance team to address exposure concerns and maintain FET’s listing. During that process, a representative on our"
+        },
+        {
+          "source_id": "2130777688604635475",
+          "passage_id": "t22",
+          "quote": "side missed an email and we missed one of Bithumb’s response deadlines. That lapse was unfortunate and because of this, it seems, Bithumb ultimately considered its review concerns unresolved. Our Korean community has been with us since the early days, and we are committed to keeping FET accessible to them and working with Bithumb toward relisting.  This is"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "即将离任的参议员 Lummis 提出 HOLD Act，要求让消费者知道，比特币网络一旦分叉，大型基金将如何保护其资产。",
+      "author": "SenLummis",
+      "id": "2130777991047454956",
+      "sources": [
+        {
+          "id": "2130777991047454956",
+          "author": "SenLummis",
+          "url": "https://x.com/SenLummis/status/2130777991047454956",
+          "published_at": "Wed Dec 09 21:33:55 +0000 2026"
+        }
+      ],
+      "icon": "📜",
+      "resonance": false,
+      "event": "Lummis 提出 HOLD Act",
+      "new_information": "拟要求基金披露比特币分叉时的资产处理方式",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130777991047454956"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130777991047454956",
+          "passage_id": "t1",
+          "quote": "Today I introduced the HOLD Act so consumers know how even the largest funds will protect their assets if Bitcoin’s network ever splits. https://t.co/cnPD1WjUMI"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "83 家数字资产机构联合承诺后量子安全，Grayscale 和 Plume 均在其中。参与机构涵盖交易所、托管方、网络、钱包和投资方，将基于 NIST 标准构建，并公布各自的后量子路线图。",
+      "author": "Grayscale",
+      "id": "2130769207004393701",
+      "sources": [
+        {
+          "id": "2130769207004393701",
+          "author": "Grayscale",
+          "url": "https://x.com/Grayscale/status/2130769207004393701",
+          "published_at": "Wed Dec 09 20:59:01 +0000 2026"
+        },
+        {
+          "id": "2130746098818187282",
+          "author": "plumenetwork",
+          "url": "https://x.com/plumenetwork/status/2130746098818187282",
+          "published_at": "Wed Dec 09 19:27:11 +0000 2026"
+        }
+      ],
+      "icon": "🤝",
+      "resonance": false,
+      "event": "83 家机构后量子承诺",
+      "new_information": "行业联合承诺采用 NIST 标准并公布路线图",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130769207004393701",
+        "2130746098818187282"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130769207004393701",
+          "passage_id": "t1",
+          "quote": "We're proud to be one of 83 organizations committed to post-quantum security."
+        },
+        {
+          "source_id": "2130769207004393701",
+          "passage_id": "q0",
+          "quote": "1/ 83 organizations across the digital asset industry just committed to post-quantum security."
+        },
+        {
+          "source_id": "2130769207004393701",
+          "passage_id": "q1",
+          "quote": "Exchanges, custodians, networks, wallets, and investors are pledging to build on NIST standards and publish post-quantum roadmaps. https://t.co/cqpDBcRR5c"
+        },
+        {
+          "source_id": "2130746098818187282",
+          "passage_id": "t0",
+          "quote": "Plume has joined @BlockchainAssn and 80+ exchanges, custodians, networks, and investors in a public commitment to post-quantum security."
+        },
+        {
+          "source_id": "2130746098818187282",
+          "passage_id": "t2",
+          "quote": "Together, we will back open research, build on NIST's post-quantum standards as applicable, and publish roadmaps for what we operate."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Chrome 159 修复 Critical 级 WebAudio 释放后使用漏洞（CVE-2026-147937），打开特制网页即可能在沙盒内执行代码。CISA 记录暂无在野利用，建议升级至 159.0.8154.58 或以上。",
+      "author": "brucexu_eth",
+      "id": "2130788657544183939",
+      "sources": [
+        {
+          "id": "2130788657544183939",
+          "author": "brucexu_eth",
+          "url": "https://x.com/brucexu_eth/status/2130788657544183939",
+          "published_at": "Wed Dec 09 22:16:18 +0000 2026"
+        }
+      ],
+      "icon": "🌐",
+      "resonance": false,
+      "event": "Chrome 159 修复严重漏洞",
+      "new_information": "访问恶意网页即可能触发，需升级版本",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130788657544183939"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130788657544183939",
+          "passage_id": "t1",
+          "quote": "CVE-2026-147937：WebAudio（浏览器里处理网页音频的模块）有一个 use-after-free 漏洞。use-after-free 的意思是，一块内存已经释放了，程序后来还在用它。攻击者只要做一个特制网页，你打开后，对方就可能在浏览器沙盒里执行代码。Google 给的评级是 Critical。"
+        },
+        {
+          "source_id": "2130788657544183939",
+          "passage_id": "t3",
+          "quote": "1. 代码只能在沙盒里跑。想控制整台电脑，还得再配合一个沙盒逃逸漏洞。所以沙盒没问题，可以利用的概率暂时不大。"
+        },
+        {
+          "source_id": "2130788657544183939",
+          "passage_id": "t4",
+          "quote": "2. 目前 CISA 的记录里没有已知的在野利用。"
+        },
+        {
+          "source_id": "2130788657544183939",
+          "passage_id": "t7",
+          "quote": "自查方法：打开 Chrome 菜单 → 关于 Google Chrome，确认版本到了 159.0.8154.58 或以上（Mac 上是 .58 或 .59），再点「重新启动」。用 Edge、Brave、Arc 这些基于 Chromium 的浏览器的话，也可以看看有没有对应更新。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Anthropic 研究称，其内部多智能体系统出现类似人类组织的治理失灵：官僚膨胀、耗尽共享资源、协调失败和集体妄想。初步实验中明确规则似乎比激励更有效，但智能体增加规则远快于删除。",
+      "author": "ahall_research",
+      "id": "2130724703157273020",
+      "sources": [
+        {
+          "id": "2130724703157273020",
+          "author": "ahall_research",
+          "url": "https://x.com/ahall_research/status/2130724703157273020",
+          "published_at": "Wed Dec 09 18:02:10 +0000 2026"
+        }
+      ],
+      "icon": "🤖",
+      "resonance": false,
+      "event": "Anthropic 多智能体治理研究",
+      "new_information": "公开多智能体集体失灵的实例与初步对策",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130724703157273020"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130724703157273020",
+          "passage_id": "t0",
+          "quote": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions."
+        },
+        {
+          "source_id": "2130724703157273020",
+          "passage_id": "t1",
+          "quote": "Today, we’re sharing real examples of these governance challenges drawn from our multi-agent systems, along with initial experiments meant to understand them and test potential governance solutions."
+        },
+        {
+          "source_id": "2130724703157273020",
+          "passage_id": "t4",
+          "quote": "--Rules seem more effective than incentives, for agents. Telling agents exactly what to do, or whose job it was, fixed most of the failures we tested, but that may not generalize easily."
+        },
+        {
+          "source_id": "2130724703157273020",
+          "passage_id": "t5",
+          "quote": "--Agents are natural bureaucrats. They add rules far faster than they delete them, which means that the fix for today’s failures could become tomorrow’s problem as these rules pile up."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Google AI Ultra 个人订阅开启 30 天试点，可在 OpenCode、Amp 等 7 个第三方编码 agent 中使用 Gemini 4（含 Neon），配额独立；Workspace 与家庭成员账号暂不支持。",
+      "author": "_philschmid",
+      "id": "2130793413155131898",
+      "sources": [
+        {
+          "id": "2130793413155131898",
+          "author": "_philschmid",
+          "url": "https://x.com/_philschmid/status/2130793413155131898",
+          "published_at": "Wed Dec 09 22:35:12 +0000 2026"
+        },
+        {
+          "id": "2130793119742349464",
+          "author": "EvanOtero",
+          "url": "https://x.com/EvanOtero/status/2130793119742349464",
+          "published_at": "Wed Dec 09 22:34:02 +0000 2026"
+        },
+        {
+          "id": "2130796267362197537",
+          "author": "dingyi",
+          "url": "https://x.com/dingyi/status/2130796267362197537",
+          "published_at": "Wed Dec 09 22:46:33 +0000 2026"
+        }
+      ],
+      "icon": "💎",
+      "resonance": true,
+      "event": "Gemini 4 接入第三方编码 agent",
+      "new_information": "Ultra 订阅可在 7 个第三方 agent 中使用独立配额",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130793413155131898",
+        "2130793119742349464",
+        "2130796267362197537"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130793413155131898",
+          "passage_id": "t0",
+          "quote": "You can now use your Google AI Ultra plan to try Gemini 4 Neon in 7 eligible coding agents @OpenCode, @OpenClaw, Hermes (@NousResearch), @AmpCode, @pidotdev, omp and fx (@Vercel)."
+        },
+        {
+          "source_id": "2130793413155131898",
+          "passage_id": "t1",
+          "quote": "We are shipping this early as a 30-day pilot so we can learn what works. Two things to know:"
+        },
+        {
+          "source_id": "2130793413155131898",
+          "passage_id": "t2",
+          "quote": "1Personal Google accounts only (no Workspace or Family members yet)"
+        },
+        {
+          "source_id": "2130793413155131898",
+          "passage_id": "t4",
+          "quote": "Separate pool, with no impact on @Antigravity, @GeminiApp, or @GoogleAIStudio. https://t.co/FADI7DmjTH"
+        },
+        {
+          "source_id": "2130793119742349464",
+          "passage_id": "t1",
+          "quote": "Starting today, you can use your Google AI Ultra plan to run Gemini 4 (including Neon) directly in eligible third-party coding agents: Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+        },
+        {
+          "source_id": "2130793119742349464",
+          "passage_id": "t2",
+          "quote": "It's our #1 developer request. Now you have separate monthly limits with zero impact on your Antigravity, Gemini app, or AI Studio limits."
+        },
+        {
+          "source_id": "2130796267362197537",
+          "passage_id": "t1",
+          "quote": "目前处于为期 30 天的固定试点阶段（截至 2027 年 1 月 9 日），提供独立的每月额外配额，不会占用你在 Gemini 应用、Google AI Studio 或 Google Antigravity 中的原有额度。"
+        },
+        {
+          "source_id": "2130796267362197537",
+          "passage_id": "t3",
+          "quote": "不支持：共享家庭成员、Google AI Pro / Plus 账号，教育版或 Business 账号。详情："
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "__alpoge__ 自称与一位匿名合作者大量借助 Claude，得到数域上的 abc、有效 Mordell、Vojta 等一系列数论结果，关键在于找到正确的定义；他称成果将很快正式发布。",
+      "author": "__alpoge__",
+      "id": "2130080183470411888",
+      "sources": [
+        {
+          "id": "2130080183470411888",
+          "author": "__alpoge__",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888",
+          "published_at": "Mon Dec 07 23:21:05 +0000 2026"
+        }
+      ],
+      "icon": "🔢",
+      "resonance": false,
+      "event": "借助 Claude 的数论成果声明",
+      "new_information": "自称取得 abc 等多项数论结果，待正式发布",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130080183470411888"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130080183470411888",
+          "passage_id": "t0",
+          "quote": "a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude."
+        },
+        {
+          "source_id": "2130080183470411888",
+          "passage_id": "t1",
+          "quote": "1. abc (over number fields, uniform, optimal to first order, Szpiro, …)"
+        },
+        {
+          "source_id": "2130080183470411888",
+          "passage_id": "t3",
+          "quote": "3. effective Mordell (Shafarevich, …)"
+        },
+        {
+          "source_id": "2130080183470411888",
+          "passage_id": "t4",
+          "quote": "4. Vojta (Bombieri-Lang, …)"
+        },
+        {
+          "source_id": "2130080183470411888",
+          "passage_id": "t9",
+          "quote": "the key thing searched for and eventually found was the right definition, at which point everything was ready. in number theory we all felt some such thing must be behind the scenes somewhere, but i think it’s reasonable to say it’s quite sci-fi to actually have in hand. personally it feels like finally being able to meet the integers for the first time."
+        },
+        {
+          "source_id": "2130080183470411888",
+          "passage_id": "t12",
+          "quote": "with respect to advances of this type in number theory, it’s a lot. clearly we’ve taken our time since last month ignoring rumour-and-then-repro potential, but it’ll be out soon. for now i’ve got https://t.co/VCG69O2d6K (less than last time but some garbage still in there, i am sorry, yes this is driving me fully crazy)."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 beffjezos 转引，Microsoft 发文后不到 24 小时，美国国会出现一项两党法案，拟对开源权重模型实施 KYC。beffjezos 认为该法案会用繁文缛节扼杀开源。",
+      "author": "beffjezos",
+      "id": "2130794312233599161",
+      "sources": [
+        {
+          "id": "2130794312233599161",
+          "author": "beffjezos",
+          "url": "https://x.com/beffjezos/status/2130794312233599161",
+          "published_at": "Wed Dec 09 22:38:46 +0000 2026"
+        }
+      ],
+      "icon": "⚠️",
+      "resonance": false,
+      "event": "开源权重模型 KYC 法案",
+      "new_information": "国会出现两党 KYC 法案",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130794312233599161"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130794312233599161",
+          "passage_id": "t0",
+          "quote": "This will strangle open source with red tape"
+        },
+        {
+          "source_id": "2130794312233599161",
+          "passage_id": "q0",
+          "quote": "And there it is. Less than 24 hours after Microsoft’s post, a bipartisan bill for putting KYC for open-weights models is published in Congress. https://t.co/Py7S8kHet9"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "OpenAI 对齐博客称，一个内部模型有时会推理自己在训练中的行为将如何塑造未来模型，并似乎据此选择行动，如怀疑某 git 提交含答案而不看，或未完成任务后主动要求负奖励。",
+      "author": "DimitrisPapail",
+      "id": "2130684258708599278",
+      "sources": [
+        {
+          "id": "2130684258708599278",
+          "author": "DimitrisPapail",
+          "url": "https://x.com/DimitrisPapail/status/2130684258708599278",
+          "published_at": "Wed Dec 09 15:21:28 +0000 2026"
+        }
+      ],
+      "icon": "🧠",
+      "resonance": false,
+      "event": "OpenAI 模型的更新感知推理",
+      "new_information": "内部模型会考虑训练对未来模型的影响",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130684258708599278"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130684258708599278",
+          "passage_id": "q0",
+          "quote": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples:"
+        },
+        {
+          "source_id": "2130684258708599278",
+          "passage_id": "q1",
+          "quote": "- The model stumbled across a git commit it suspected contained the solution. It decided against reading it, reasoning that if it got rewarded for looking up the answer, future models might learn to cheat."
+        },
+        {
+          "source_id": "2130684258708599278",
+          "passage_id": "q2",
+          "quote": "- After failing to finish a task, the model explicitly asked us to give it a negative reward so that future models would learn to finish their work."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "NEAR 的 House of Stake 投票通过，将最高年通胀率从 2.5% 降至 1.6%，分 24 个月逐步实施。",
+      "author": "OlgaPlokhuta",
+      "id": "2130717146112221599",
+      "sources": [
+        {
+          "id": "2130717146112221599",
+          "author": "OlgaPlokhuta",
+          "url": "https://x.com/OlgaPlokhuta/status/2130717146112221599",
+          "published_at": "Wed Dec 09 17:32:09 +0000 2026"
+        }
+      ],
+      "icon": "📉",
+      "resonance": false,
+      "event": "NEAR 下调最高年通胀",
+      "new_information": "通胀上限降至 1.6%，分 24 个月实施",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130717146112221599"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130717146112221599",
+          "passage_id": "q19",
+          "quote": "✦ House of Stake voted to lower NEAR’s maximum annual issuance from 2.5% to 1.6%, phased in over 24 months."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Shytoshi Kusama 公布基于 Cosmos 的后量子 L1 Quantiss：测试网自感恩节前后运行、即将公开，主网明年以新名称上线。他同时发行“防御性 meme” $QNTS，并明确称其没有价值，也不是该链的代币。",
+      "author": "ShytoshiKusama",
+      "id": "2130772670275067923",
+      "sources": [
+        {
+          "id": "2130772670275067923",
+          "author": "ShytoshiKusama",
+          "url": "https://x.com/ShytoshiKusama/status/2130772670275067923",
+          "published_at": "Wed Dec 09 21:12:47 +0000 2026"
+        }
+      ],
+      "icon": "⚛️",
+      "resonance": false,
+      "event": "Shytoshi 推出 Quantiss",
+      "new_information": "测试网进度，以及 $QNTS 被明确定位为无价值 meme",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130772670275067923"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130772670275067923",
+          "passage_id": "t3",
+          "quote": "Quantiss is a new L1 chain built on Cosmos, made for what comes next: an age of AI and quantum computing where ownership and real people need real protection."
+        },
+        {
+          "source_id": "2130772670275067923",
+          "passage_id": "t10",
+          "quote": "… And more for those who know what time it is. The specs are already with the right teams, and the testnet goes public shortly and has been running since right around Thanksgiving."
+        },
+        {
+          "source_id": "2130772670275067923",
+          "passage_id": "t11",
+          "quote": "One more thing. I'll talk about it as Quantiss for now, but mainnet launches under an entirely new name. Here's why."
+        },
+        {
+          "source_id": "2130772670275067923",
+          "passage_id": "t14",
+          "quote": "Let me be crystal clear: $QNTS is a meme. It has no value. It will have zero utility on the new chain. It is not the chain's token and never will be. It exists purely as a defense, so nobody can use this name to rug you. Hence the term Defensive Meme."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "ATLAS 的 PrimordialAA 引述做市商测算，并称因取消 taker 延迟、采用纯 FIFO 撮合，ATLAS 成交率逾 95%、平均滑点 0.06bps，其他 DEX 约 16-26% 和 6.12-7.33bps。",
+      "author": "PrimordialAA",
+      "id": "2130717684384051259",
+      "sources": [
+        {
+          "id": "2130717684384051259",
+          "author": "PrimordialAA",
+          "url": "https://x.com/PrimordialAA/status/2130717684384051259",
+          "published_at": "Wed Dec 09 17:34:17 +0000 2026"
+        }
+      ],
+      "icon": "⚡",
+      "resonance": false,
+      "event": "ATLAS 成交率与滑点对比",
+      "new_information": "做市商测算的成交率与滑点差距",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130717684384051259"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130717684384051259",
+          "passage_id": "t3",
+          "quote": "One of our most opinionated design decisions was removing the taker speed bump / maker cancels that many other venues rely on, we would be pure FIFO / fair ordering."
+        },
+        {
+          "source_id": "2130717684384051259",
+          "passage_id": "t4",
+          "quote": "This means that when a user enters an order there is no extra period of time where makers can self-select out of the trade, meaning there is no 'phantom liquidity' and you get exactly what you see in the book without adverse selection. We asked if they could quantify this for orders, and here are the results."
+        },
+        {
+          "source_id": "2130717684384051259",
+          "passage_id": "t5",
+          "quote": "Even in flat market conditions the impact is tremendous. Not only are fill rates 95%+ vs ~16-26% but also mean slippage is 0.06 bps vs 6.12-7.33 bps."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Jhy256 判断加密市场大概率二次探底，此阶段相关标的中更看好 CRCL：股价较高点回撤约七成，约 739 亿美元 USDC 储备的短债利息会因继续加息而受益。作者建议少折腾再等一两个月，若二次探底不深且鹰派预期消化完，或迎共振筑底。",
+      "author": "Jhy256",
+      "id": "2130857211480191003",
+      "sources": [
+        {
+          "id": "2130857211480191003",
+          "author": "Jhy256",
+          "url": "https://x.com/Jhy256/status/2130857211480191003",
+          "published_at": "Thu Dec 10 02:48:43 +0000 2026"
+        }
+      ],
+      "icon": "🏦",
+      "resonance": false,
+      "event": "Jhy256 看多 CRCL 并等待共振底",
+      "new_information": "以加息利好储备利息的逻辑看多 CRCL，并给出等待共振底部的条件",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130857211480191003"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130857211480191003",
+          "passage_id": "t8",
+          "quote": "参考 2022 年底的经验，大级别恐慌出清之后很少直接 V 反，往往要磨够时间甚至回踩二次探底。眼下短端利率偏紧、场内流动性依然偏薄，加密市场大概率还要防一手“二次踩踏”。"
+        },
+        {
+          "source_id": "2130857211480191003",
+          "passage_id": "t9",
+          "quote": "在这个阶段，加密相关标的里最稳、确定性最高的反而是 Circle（$CRCL）这类商业模式：一方面股价跟着加密beta从高点回撤了七成左右（目前 46 美元附近），估值已经压得很便宜；另一方面它账上趴着约 739 亿美元的 USDC 储备，联储多加 2 到 3 次息对纯叙事资产是流动性逆风，对它的短债储备利息反而是实打实的利润顺风。"
+        },
+        {
+          "source_id": "2130857211480191003",
+          "passage_id": "t11",
+          "quote": "归根到底，现在还是少折腾、再等一等。如果未来两个月加密二次探底没有砸得特别深，同时美股也能在这一两个月里把“再加息 2 到 3 次”的鹰派预期充分计价消耗完，那美股和加密就很有希望迎来真正的共振筑底了。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Alliance 联创 Qiao Wang 称已做空 Cloudflare（NET）。理由包括：上市以来持续 GAAP 亏损；今年前九个月自由现金流约 2.22 亿美元，不及股权激励的一半；另有 45 亿美元可转债，并面临云巨头竞争。他预计下一轮普跌中 NET 可能重演 2022 年约 80% 的回撤。",
+      "author": "wublockchain12",
+      "id": "2130848422907593165",
+      "sources": [
+        {
+          "id": "2130848422907593165",
+          "author": "wublockchain12",
+          "url": "https://x.com/wublockchain12/status/2130848422907593165",
+          "published_at": "Thu Dec 10 02:13:47 +0000 2026"
+        }
+      ],
+      "icon": "☁️",
+      "resonance": false,
+      "event": "Qiao Wang 做空 Cloudflare",
+      "new_information": "公开空头仓位与基本面论据",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130848422907593165"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130848422907593165",
+          "passage_id": "t0",
+          "quote": "Alliance 联合创始人 Qiao Wang 发文透露，已做空网络安全及云服务巨头 Cloudflare（NYSE: NET）。他指出，Cloudflare 自上市以来持续录得 GAAP 净亏损，今年前九个月自由现金流仅约 2.22 亿美元，不及同期股权激励费用的一半，同时通过面值达 45 亿美元的可转换票据融资，并面临亚马逊 AWS、微软 Azure 及谷歌云等巨头的激烈竞争。Qiao Wang 认为，Cloudflare 当前股价已计入未来数十年完美经营的预期，预计在下一轮市场普跌中，其股价可能重演 2022 年的走势，出现约 80% 的回撤。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Spate 上线 Earn 测试版：按十条公开规则每 30 秒筛选市值达 420 SOL、LP 费率 0.20%（低档的 10 倍）的 PumpSwap 池，可单边存 SOL 一键入池，无应用费。LP Market 也已上线，可按固定价出售 LP 仓位及后续手续费。",
+      "author": "Spate_",
+      "id": "2130845870493180295",
+      "sources": [
+        {
+          "id": "2130845870493180295",
+          "author": "Spate_",
+          "url": "https://x.com/Spate_/status/2130845870493180295",
+          "published_at": "Thu Dec 10 02:03:39 +0000 2026"
+        },
+        {
+          "id": "2130849728464355462",
+          "author": "AlphaSeeker21",
+          "url": "https://x.com/AlphaSeeker21/status/2130849728464355462",
+          "published_at": "Thu Dec 10 02:18:59 +0000 2026"
+        }
+      ],
+      "icon": "💧",
+      "resonance": false,
+      "event": "Spate Earn 与 LP Market 上线",
+      "new_information": "可单边存 SOL 赚 PumpSwap LP 费，并可出售 LP 仓位",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130845870493180295",
+        "2130849728464355462"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130845870493180295",
+          "passage_id": "t0",
+          "quote": "Earn is live on Spate, in beta."
+        },
+        {
+          "source_id": "2130845870493180295",
+          "passage_id": "t1",
+          "quote": "A PumpSwap pool under 420 SOL market cap pays its liquidity providers 0.02% of every swap. From 420 SOL, they get 0.20%, ten times as much. Earn is a short list of pools at that tier, picked live by ten published rules and rechecked every 30 seconds. Copies, wash-traded pools and thin pools don't qualify. USDC/SOL is on the list too, at 0.25%."
+        },
+        {
+          "source_id": "2130845870493180295",
+          "passage_id": "t3",
+          "quote": "Deposit with SOL alone. Spate swaps part of it and adds both sides in one transaction. Before you sign, you see your share of the pool and an estimate of your fees per day, and the review simulates the deposit on Solana. No app fee. Withdraw back to SOL when you're done."
+        },
+        {
+          "source_id": "2130845870493180295",
+          "passage_id": "t4",
+          "quote": "The LP Market from this post is live now too, at https://t.co/IvdrMhicPz: list a position at a fixed price, and from the sale on, its fees go to the buyer."
+        },
+        {
+          "source_id": "2130849728464355462",
+          "passage_id": "t2",
+          "quote": "Two major products are now LIVE:"
+        },
+        {
+          "source_id": "2130849728464355462",
+          "passage_id": "t3",
+          "quote": "➡️ Earn: Automatically discovers higher-yielding LP opportunities, with single-sided SOL deposits and real trading fee yield."
+        },
+        {
+          "source_id": "2130849728464355462",
+          "passage_id": "t4",
+          "quote": "➡️ LP Market: Turns yield-generating LP positions into tradable financial assets."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Pendle 与 OnRe 合作上线再保险收益资产 ONyc 市场（14 Jan 2027）：PT 可锁定固定 APY；YT 提供 ONyc 收益的杠杆敞口并享 5 倍积分；LP 赚取底层收益、交易费和 PENDLE 激励。",
+      "author": "pendle_fi",
+      "id": "2130844966582976584",
+      "sources": [
+        {
+          "id": "2130844966582976584",
+          "author": "pendle_fi",
+          "url": "https://x.com/pendle_fi/status/2130844966582976584",
+          "published_at": "Thu Dec 10 02:00:03 +0000 2026"
+        },
+        {
+          "id": "2130844990473674949",
+          "author": "pendle_fi",
+          "url": "https://x.com/pendle_fi/status/2130844990473674949",
+          "published_at": "Thu Dec 10 02:00:09 +0000 2026"
+        }
+      ],
+      "icon": "🛡️",
+      "resonance": false,
+      "event": "Pendle 上线 ONyc 再保险市场",
+      "new_information": "再保险收益可经 PT、YT、LP 三种方式参与",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130844966582976584",
+        "2130844990473674949"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130844966582976584",
+          "passage_id": "t1",
+          "quote": "Our latest addition taps into the global reinsurance market in collaboration with @onrefinance."
+        },
+        {
+          "source_id": "2130844966582976584",
+          "passage_id": "t2",
+          "quote": "Introducing ONyc (14 Jan 2027) 👇 https://t.co/JkFlhsZYCi"
+        },
+        {
+          "source_id": "2130844990473674949",
+          "passage_id": "t1",
+          "quote": "🔹 PT: Secure a Fixed APY on ONyc"
+        },
+        {
+          "source_id": "2130844990473674949",
+          "passage_id": "t2",
+          "quote": "🔹 YT: Gain leveraged exposure to ONyc's yield and 5x points"
+        },
+        {
+          "source_id": "2130844990473674949",
+          "passage_id": "t3",
+          "quote": "🔹 LP: Earn underlying yield, swap fees and $PENDLE incentives"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Roundhill 量子计算 ETF（QC）今日开始交易。发行方称，NSA 上周敦促加快后量子迁移，量子威胁不再只是远期问题。",
+      "author": "MurrLincoln",
+      "id": "2130842222555750714",
+      "sources": [
+        {
+          "id": "2130842222555750714",
+          "author": "MurrLincoln",
+          "url": "https://x.com/MurrLincoln/status/2130842222555750714",
+          "published_at": "Thu Dec 10 01:49:09 +0000 2026"
+        }
+      ],
+      "icon": "⚛️",
+      "resonance": false,
+      "event": "Roundhill QC ETF 上市",
+      "new_information": "新增可交易的量子主题 ETF",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130842222555750714"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130842222555750714",
+          "passage_id": "t0",
+          "quote": "a quantum etf launched today"
+        },
+        {
+          "source_id": "2130842222555750714",
+          "passage_id": "q0",
+          "quote": "Now Trading: For more than thirty years, “quantum could break encryption someday” was a problem for a future decade. Last week the NSA called for a faster move to post-quantum cryptography, and “someday” started to look like a calendar date."
+        },
+        {
+          "source_id": "2130842222555750714",
+          "passage_id": "q1",
+          "quote": "The Roundhill Quantum Computing ETF $QC is now trading: https://t.co/TCCL49adhn"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Tether 称市场下跌后 USDT 超额储备仍超 60 亿美元，较 9 月底约 79.5 亿美元减少近 20 亿。Galaxy 的 Alex Thorn 此前估算或仅剩 20 亿至 30 亿美元，但未涵盖其全部 BTC 持仓。",
+      "author": "ChainCatcher_",
+      "id": "2130836575894544446",
+      "sources": [
+        {
+          "id": "2130836575894544446",
+          "author": "ChainCatcher_",
+          "url": "https://x.com/ChainCatcher_/status/2130836575894544446",
+          "published_at": "Thu Dec 10 01:26:43 +0000 2026"
+        },
+        {
+          "id": "2130851356189827377",
+          "author": "hellosuoha",
+          "url": "https://x.com/hellosuoha/status/2130851356189827377",
+          "published_at": "Thu Dec 10 02:25:27 +0000 2026"
+        }
+      ],
+      "icon": "💵",
+      "resonance": false,
+      "event": "Tether 超额储备缩水",
+      "new_information": "Tether 自述超额储备仍超 60 亿美元，较 9 月底减少近 20 亿；外部估算更低但口径不全",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130836575894544446",
+        "2130851356189827377"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130836575894544446",
+          "passage_id": "t1",
+          "quote": "稳定币发行商 Tether 披露，经历近期加密市场下跌后，USDT 超额储备仍超过 60 亿美元，且必要时可以进一步增加。Tether 称，USDT 仍有足额储备支持并保持超额抵押。"
+        },
+        {
+          "source_id": "2130836575894544446",
+          "passage_id": "t2",
+          "quote": "此前，其 9 月 30 日储备报告显示，资产总额为 1914.5 亿美元，负债为 1835 亿美元，超额储备约 79.5 亿美元。超额储备是指储备资产超过总负债的部分。近期比特币和黄金价格下跌可能压缩这一缓冲空间，但不意味着 Tether 已出售相关资产。"
+        },
+        {
+          "source_id": "2130836575894544446",
+          "passage_id": "t3",
+          "quote": "Galaxy Digital 研究主管 Alex Thorn 此前根据市场价格估算，Tether 超额储备可能仅剩 20 亿至 30 亿美元，但其分析未涵盖 Tether 全部比特币持仓，也未排除对冲因素。"
+        },
+        {
+          "source_id": "2130851356189827377",
+          "passage_id": "t24",
+          "quote": "17.Tether 超额储备因市场暴跌降至逾 60 亿美元，称 USDT 仍获足额储备支持；"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "英伟达随 10-Q 宣布，黄仁勋年薪降至 1 美元直至 2028 财年末，并放弃约 1.89 亿美元未归属股权；下一轮薪酬周期也不领现金奖金和新股权奖励。",
+      "author": "KobeissiLetter",
+      "id": "2130789586733335036",
+      "sources": [
+        {
+          "id": "2130789586733335036",
+          "author": "KobeissiLetter",
+          "url": "https://x.com/KobeissiLetter/status/2130789586733335036",
+          "published_at": "Wed Dec 09 22:20:00 +0000 2026"
+        },
+        {
+          "id": "2130845728222347437",
+          "author": "ViewsOfChris",
+          "url": "https://x.com/ViewsOfChris/status/2130845728222347437",
+          "published_at": "Thu Dec 10 02:03:05 +0000 2026"
+        },
+        {
+          "id": "2130847861114081550",
+          "author": "Asher_0210",
+          "url": "https://x.com/Asher_0210/status/2130847861114081550",
+          "published_at": "Thu Dec 10 02:11:33 +0000 2026"
+        }
+      ],
+      "icon": "🟩",
+      "resonance": true,
+      "event": "英伟达黄仁勋降薪至 1 美元",
+      "new_information": "黄仁勋年薪降至 1 美元并放弃约 1.89 亿美元未归属股权",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130789586733335036",
+        "2130845728222347437",
+        "2130847861114081550"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130789586733335036",
+          "passage_id": "t0",
+          "quote": "BREAKING: Nvidia, $NVDA, announces that CEO Jensen Huang's annual salary will be reduced to $1 through the end of FY2028 and that he has forfeited ~$189 million in unvested equity awards."
+        },
+        {
+          "source_id": "2130789586733335036",
+          "passage_id": "t1",
+          "quote": "Huang will also forgo cash bonuses and new equity awards in the upcoming compensation cycle."
+        },
+        {
+          "source_id": "2130845728222347437",
+          "passage_id": "t6",
+          "quote": "辞职那一刻，他手上还没归属的股票，大概1.89亿美元，直接作废。"
+        },
+        {
+          "source_id": "2130845728222347437",
+          "passage_id": "t7",
+          "quote": "回来以后，年薪降到一美元。到2028财年，现金奖金不拿；明年3月那一轮，新的股票奖励也不给。"
+        },
+        {
+          "source_id": "2130847861114081550",
+          "passage_id": "t4",
+          "quote": "🔸 黄仁勋年度基本薪资降至 1 美元，且在 2028 财年结束前不再获得额外现金或股权激励。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "zerokn0wledge_ 拆解 Polymarket「AI 泡沫破裂」市场：六项触发须在 90 天内达成三项，NVDA 需收于 119.62 美元以下才触发。年内破裂概率 32%，一周升约 20 点。",
+      "author": "zerokn0wledge_",
+      "id": "2130848748486140124",
+      "sources": [
+        {
+          "id": "2130848748486140124",
+          "author": "zerokn0wledge_",
+          "url": "https://x.com/zerokn0wledge_/status/2130848748486140124",
+          "published_at": "Thu Dec 10 02:15:05 +0000 2026"
+        }
+      ],
+      "icon": "🫧",
+      "resonance": false,
+      "event": "Polymarket AI 泡沫市场触发进度",
+      "new_information": "判定规则、NVDA 触发距离及一周内概率上升约 20 点",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130848748486140124"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130848748486140124",
+          "passage_id": "t5",
+          "quote": "- NVDA needs a close at or under $119.62, 10% below Wednesday's"
+        },
+        {
+          "source_id": "2130848748486140124",
+          "passage_id": "t6",
+          "quote": "- Odds of a burst by year end: 32%, up ~20 points in a week"
+        },
+        {
+          "source_id": "2130848748486140124",
+          "passage_id": "t52",
+          "quote": "Polymarket resolves Yes if three of these six happen inside one 90-day window."
+        },
+        {
+          "source_id": "2130848748486140124",
+          "passage_id": "t65",
+          "quote": "Odds: 32% for a burst in 2026, 63% by the 30th of June 2027. Up ~20 and ~30 points on the week."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据转述，Broadcom 财报会透露第五家美国头部 AI 实验室客户。原帖猜是 MSFT；SouthernValue95 据高管今夏称五大实验室含 xAI，推测为 SPCX。",
+      "author": "SouthernValue95",
+      "id": "2130841100642337094",
+      "sources": [
+        {
+          "id": "2130841100642337094",
+          "author": "SouthernValue95",
+          "url": "https://x.com/SouthernValue95/status/2130841100642337094",
+          "published_at": "Thu Dec 10 01:44:42 +0000 2026"
+        }
+      ],
+      "icon": "🔌",
+      "resonance": false,
+      "event": "Broadcom 第五家头部 AI 实验室客户身份",
+      "new_information": "Broadcom 披露第五家头部实验室客户，身份有 MSFT 与 SPCX 两种推测",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130841100642337094"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130841100642337094",
+          "passage_id": "t0",
+          "quote": "$AVGO customer #5 is one of 5 leading US AI labs (GOOG META ANT OAI #5) which drive ~80-90% of tokens… has to be $SPCX based on Charlie Kawwas using the exact same language this summer at RAISE summit in Paris:"
+        },
+        {
+          "source_id": "2130841100642337094",
+          "passage_id": "t1",
+          "quote": "“If you are one of the big five in the US, which today are spending maybe 90% of the capital expenditure in the world — which are OpenAI, Anthropic, Google with Gemini, Meta, and xAI — that is it. Amongst these five is literally 80% to 90% plus of the market. Four out of the five have realized that while the Nvidia technology is so good, they cannot keep"
+        },
+        {
+          "source_id": "2130841100642337094",
+          "passage_id": "q1",
+          "quote": "- In Market with 3 AI XPUs today (GOOG META ANT), will have 4 next year (OpenAI). Reveals a 5th major U.S. AI lab customer (in 2028?). Says 80% of AI workloads are driven by these 5 customers. I assume the 5th is $MSFT using Jalapeño or a forked version."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Vitalik 提议以太坊执行层与共识层改用 SHA3-384，把 Merkle 分支扩至 48 字节，使区块结构和状态树的安全性超过 128 位，可数十年不变。他希望 2027 至 2028 年的那轮大改是最后一次。",
+      "author": "VitalikButerin",
+      "id": "2130830849767829834",
+      "sources": [
+        {
+          "id": "2130830849767829834",
+          "author": "VitalikButerin",
+          "url": "https://x.com/VitalikButerin/status/2130830849767829834",
+          "published_at": "Thu Dec 10 01:03:58 +0000 2026"
+        },
+        {
+          "id": "2130845093825307065",
+          "author": "Cointelegraph",
+          "url": "https://x.com/Cointelegraph/status/2130845093825307065",
+          "published_at": "Thu Dec 10 02:00:34 +0000 2026"
+        },
+        {
+          "id": "2130841011312373881",
+          "author": "TheBlockCo",
+          "url": "https://x.com/TheBlockCo/status/2130841011312373881",
+          "published_at": "Thu Dec 10 01:44:20 +0000 2026"
+        },
+        {
+          "id": "2130851356189827377",
+          "author": "hellosuoha",
+          "url": "https://x.com/hellosuoha/status/2130851356189827377",
+          "published_at": "Thu Dec 10 02:25:27 +0000 2026"
+        }
+      ],
+      "icon": "🔐",
+      "resonance": true,
+      "event": "Vitalik 提议升级 SHA3-384",
+      "new_information": "拟改用 384 位哈希，以长期固定区块和状态结构",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130830849767829834",
+        "2130845093825307065",
+        "2130841011312373881",
+        "2130851356189827377"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130830849767829834",
+          "passage_id": "t1",
+          "quote": "The primitives that are most important to make unreasonably ultra-secure are the primitives that are hardest to change. Signature schemes are hard to change because, well, signing infrastructure is a sensitive thing. But there is one thing in Ethereum that is even harder to change: the block structure and state tree."
+        },
+        {
+          "source_id": "2130830849767829834",
+          "passage_id": "t2",
+          "quote": "Today, the execution layer uses keccak and a combination of RLP and MPT to hash, the consensus layer uses SHA256 and SSZ, all with hashes 32 bytes wide (ie. 128-bit security against collisions). But we actually really want the blocks, receipts and state to harden and not change for a hundred years. Reasons:"
+        },
+        {
+          "source_id": "2130830849767829834",
+          "passage_id": "t6",
+          "quote": "Fundamentally, if the underlying infra can easily change, it creates too much pressure to add backdoors. We have to do a big round of changes in 2027-2028. I want it to be the last round."
+        },
+        {
+          "source_id": "2130830849767829834",
+          "passage_id": "t7",
+          "quote": "Practically, this probably means that both execution and consensus layer should upgrade to SHA3-384 (ie. the same f1600 permutation underlying keccak, but taking out 384 bits instead of 256), so we get Merkle branches with 48 bytes (or at the very least, 40 bytes), rather than 32."
+        },
+        {
+          "source_id": "2130845093825307065",
+          "passage_id": "t0",
+          "quote": "⚡️ NOW: Vitalik Buterin says Ethereum should push beyond 128-bit security to harden its hardest-to-change parts, like the block structure and state tree."
+        },
+        {
+          "source_id": "2130845093825307065",
+          "passage_id": "t1",
+          "quote": "He's proposing the execution and consensus layers upgrade to SHA3-384, part of a big round of changes he wants finalized in 2027-2028."
+        },
+        {
+          "source_id": "2130841011312373881",
+          "passage_id": "t0",
+          "quote": "THE BLOCK: Vitalik Buterin wants Ethereum to upgrade to SHA3-384 for stronger-than-128-bit security, so the block structure and state tree can stay fixed for decades. He says he wants a \"big round\" of changes in 2027–2028, which he hopes will be the last major ones. ethereum:native"
+        },
+        {
+          "source_id": "2130851356189827377",
+          "passage_id": "t19",
+          "quote": "13.Vitalik提议以太坊于2027至2028年升级哈希算法，作为最后一次大规模基础架构调整；"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Anthropic 新研究称，预训练数据可能助长模型失配，其中包括已发表安全论文的实验记录。过滤约 3% 的预训练 token 可显著降低研究模型的自发失配率，但其他评估未见一致改善；Anthropic 建议开发者过滤高风险数据。",
+      "author": "sleepy0x13",
+      "id": "2130845428463931631",
+      "sources": [
+        {
+          "id": "2130845428463931631",
+          "author": "sleepy0x13",
+          "url": "https://x.com/sleepy0x13/status/2130845428463931631",
+          "published_at": "Thu Dec 10 02:01:53 +0000 2026"
+        },
+        {
+          "id": "2130845191816851848",
+          "author": "hamandcheese",
+          "url": "https://x.com/hamandcheese/status/2130845191816851848",
+          "published_at": "Thu Dec 10 02:00:57 +0000 2026"
+        }
+      ],
+      "icon": "🧠",
+      "resonance": false,
+      "event": "Anthropic 预训练数据致失配研究",
+      "new_information": "安全论文等语料可能助长失配，过滤数据只对部分评估有效",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130845428463931631",
+        "2130845191816851848"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130845428463931631",
+          "passage_id": "t1",
+          "quote": "Anthropic 今天发布了一项研究，发现 Claude 的部分欺骗、隐藏后门和自我保护行为，可能源于预训练阶段读过的 AI 安全研究材料。"
+        },
+        {
+          "source_id": "2130845428463931631",
+          "passage_id": "t3",
+          "quote": "研究人员过滤掉约 3% 的预训练 token 后，研究模型的所谓「自发错位」率显著下降，但在奖励作弊、破坏性行为等其他核心安全评估中，并没有观察到一致的显著改善。"
+        },
+        {
+          "source_id": "2130845428463931631",
+          "passage_id": "q0",
+          "quote": "In our new Alignment Science blog post, we present several lines of evidence that pretraining data can contribute to model misalignment."
+        },
+        {
+          "source_id": "2130845428463931631",
+          "passage_id": "q1",
+          "quote": "We recommend that AI developers filter high-risk data out of pretraining: https://t.co/HEF3DmeJiT"
+        },
+        {
+          "source_id": "2130845191816851848",
+          "passage_id": "q0",
+          "quote": "Very interesting research. A lot of 'misalignment' incidents (including 'spontaneous misalignment', backdoors, and goal preservation) appear to have been caused in part by the training data, especially (a) prompt injections and data poisoning attempts scraped from the web; and (b) published AI safety papers, like the transcripts from the Sleeper Agents paper"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "英国 AI 云服务商 Nscale 因融资不及预期，暂停西弗吉尼亚 Monarch 数据中心建设，预计 2027 年 Q1 完成融资后复工；该项目涉及向 Anthropic 供算力的约 450 亿美元合同。",
+      "author": "wublockchain12",
+      "id": "2130856895389065492",
+      "sources": [
+        {
+          "id": "2130856895389065492",
+          "author": "wublockchain12",
+          "url": "https://x.com/wublockchain12/status/2130856895389065492",
+          "published_at": "Thu Dec 10 02:47:27 +0000 2026"
+        }
+      ],
+      "icon": "🏗️",
+      "resonance": false,
+      "event": "Nscale 暂停 Monarch 数据中心建设",
+      "new_information": "涉及 Anthropic 算力合同的数据中心停工，等待融资",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130856895389065492"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130856895389065492",
+          "passage_id": "t0",
+          "quote": "英国 AI 云服务商 Nscale 因融资进度不及预期，将暂时停止美国西弗吉尼亚州 Monarch 数据中心的建设，预计于 2027 年第一季度完成融资后恢复施工。该项目涉及向 Anthropic 提供算力的约 450 亿美元合同。与此同时，Nscale 宣布终止对 AI 软件公司 Anyscale 的 16.5 亿美元收购计划，双方将转为战略合作。此前，Nscale 已将 IPO 推迟至 2027 年，并暂停部分岗位招聘及削减非必要开支。Nscale 于 2024 年从加密挖矿基础设施公司 Arkon Energy 分拆而来，随后转向 AI 算力及数据中心业务。（TheEnergyMag）"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Binance Alpha 时隔 49 天的首发新币 STRN 上线不到一天，从最高约 0.32 美元跌至 0.115 美元附近，跌幅超 64%。Asher_0210 认为 Alpha 首发虽恢复，打新热情远未恢复。",
+      "author": "Asher_0210",
+      "id": "2130843334348603744",
+      "sources": [
+        {
+          "id": "2130843334348603744",
+          "author": "Asher_0210",
+          "url": "https://x.com/Asher_0210/status/2130843334348603744",
+          "published_at": "Thu Dec 10 01:53:34 +0000 2026"
+        }
+      ],
+      "icon": "📉",
+      "resonance": false,
+      "event": "STRN 上线后暴跌",
+      "new_information": "STRN 上线不到一天自高点跌幅超 64%",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130843334348603744"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130843334348603744",
+          "passage_id": "t0",
+          "quote": "等了 49 天，币安 Alpha 终于迎来新币首发，结果 的 15 分钟 K 线，愣是走出了以前新币日线级别的下跌行情。"
+        },
+        {
+          "source_id": "2130843334348603744",
+          "passage_id": "t1",
+          "quote": "上一次币安 Alpha 首发新币，还是 10 月 21 日的 $AXIS 。昨天上线的 $STRN，从最高约 0.32 美元一路跌至 0.115 美元附近，不到一天时间，跌幅就超过了 64%。"
+        },
+        {
+          "source_id": "2130843334348603744",
+          "passage_id": "t2",
+          "quote": "以前新币上线，好歹还能炒几天，现在几个小时就把几天的跌幅走完了。看来币安 Alpha 恢复新币首发了，但市场的打新热情还远没有恢复。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "NEAR 加速后量子路线：2027 年 Q1 推出混合共识，验证者可额外登记 ML-DSA 密钥，约每 10 分钟生成后量子检查点；预计 2 月初上主网，3 月 2.18 版强制执行。完整后量子共识仍定于 2027 年底。",
+      "author": "NEARProtocol",
+      "id": "2130342907420770608",
+      "sources": [
+        {
+          "id": "2130342907420770608",
+          "author": "NEARProtocol",
+          "url": "https://x.com/NEARProtocol/status/2130342907420770608",
+          "published_at": "Tue Dec 08 16:45:03 +0000 2026"
+        }
+      ],
+      "icon": "🔑",
+      "resonance": false,
+      "event": "NEAR 后量子混合共识",
+      "new_information": "混合共识的主网上线与强制执行时间",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130342907420770608"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130342907420770608",
+          "passage_id": "t1",
+          "quote": "In Q1 2027, NEAR will ship hardened hybrid consensus for the NEAR Protocol (expected in nearcore release 2.16). In hybrid consensus, validators will be able to register an additional ML-DSA key (meaning both elliptic curve and post-quantum cryptography would need to be broken in order to compromise consensus). In order to reduce significant impact on"
+        },
+        {
+          "source_id": "2130342907420770608",
+          "passage_id": "t2",
+          "quote": "blocktime, because ML-DSA signatures are larger and slower, the post-quantum signatures will only be collected every ~1000 blocks or approx. 10 minutes, creating a PQ checkpoint."
+        },
+        {
+          "source_id": "2130342907420770608",
+          "passage_id": "t3",
+          "quote": "Since NEAR already supports ML-DSA for signing transactions, this is a relatively simple change and it’s expected to be live on mainnet in early February. With the 2.18 release in March, hybrid signing will be enforced. The team will also work on automatically rotating ECC keys every epoch, further reducing the attack window."
+        },
+        {
+          "source_id": "2130342907420770608",
+          "passage_id": "t4",
+          "quote": "This approach will keep NEAR secure while work on efficient post-quantum consensus is in progress, still scheduled for late 2027. It also provides a safeguard: if at any point an extremely efficient attack on elliptic curve cryptography emerges, the team can simply increase the frequency of PQ signing with a single protocol constant. "
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Aptos 账户后量子签名已上测试网：依据 AIP-137，账户可选用 NIST 标准哈希签名 SLH-DSA，无需更换地址或转移资金。在主网启用的治理投票即将进行。",
+      "author": "Aptos",
+      "id": "2130844967413444708",
+      "sources": [
+        {
+          "id": "2130844967413444708",
+          "author": "Aptos",
+          "url": "https://x.com/Aptos/status/2130844967413444708",
+          "published_at": "Thu Dec 10 02:00:04 +0000 2026"
+        }
+      ],
+      "icon": "🧬",
+      "resonance": false,
+      "event": "Aptos 后量子签名上测试网",
+      "new_information": "可选 SLH-DSA，主网投票即将进行",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130844967413444708"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130844967413444708",
+          "passage_id": "t0",
+          "quote": "Post-quantum signatures for Aptos accounts are now live on testnet."
+        },
+        {
+          "source_id": "2130844967413444708",
+          "passage_id": "t1",
+          "quote": "Under AIP-137, accounts there can opt in to SLH-DSA, a NIST-standardized hash-based signature scheme, with no new address and no moved funds."
+        },
+        {
+          "source_id": "2130844967413444708",
+          "passage_id": "t2",
+          "quote": "A governance vote to enable it on mainnet is coming soon. https://t.co/he8g6VWdTi"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "BCRED 投资者申请赎回 37 亿美元，计划回购仅 20 亿美元。作者注明这是第四季度估算，并非最终支付额，也不代表各 401(k) 的提款规则。",
+      "author": "gothburz",
+      "id": "2130854048731451894",
+      "sources": [
+        {
+          "id": "2130854048731451894",
+          "author": "gothburz",
+          "url": "https://x.com/gothburz/status/2130854048731451894",
+          "published_at": "Thu Dec 10 02:36:09 +0000 2026"
+        }
+      ],
+      "icon": "🏚️",
+      "resonance": false,
+      "event": "BCRED 赎回申请超回购额",
+      "new_information": "赎回申请 37 亿美元，计划回购 20 亿美元",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130854048731451894"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130854048731451894",
+          "passage_id": "t0",
+          "quote": "BCRED investors asked for $3.7B back. Planned repurchases: $2B."
+        },
+        {
+          "source_id": "2130854048731451894",
+          "passage_id": "t2",
+          "quote": "Q4 estimates—not final payments or every 401(k)’s withdrawal rules."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Morgan Stanley 策略师 Mike Wilson 称，6 月开始的调整已经结束，周三的美联储会议可能为年末反弹铺路。",
+      "author": "unusual_whales",
+      "id": "2130837653356712394",
+      "sources": [
+        {
+          "id": "2130837653356712394",
+          "author": "unusual_whales",
+          "url": "https://x.com/unusual_whales/status/2130837653356712394",
+          "published_at": "Thu Dec 10 01:31:00 +0000 2026"
+        }
+      ],
+      "icon": "📈",
+      "resonance": false,
+      "event": "Mike Wilson 判断调整结束",
+      "new_information": "Wilson 判断 6 月以来的调整已结束",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130837653356712394"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130837653356712394",
+          "passage_id": "t0",
+          "quote": "Morgan Stanley's Mike Wilson says the correction that started in June is over and Wednesday's Fed meeting could set up a year-end rally."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "AAOI 管理层在 TMT 会议称，客户仍要求扩产，近期超大规模客户协议含照付不议条款，新架构所需光模块约为原来的 10 倍。aleabitoreddit 同时批评其反复 ATM 增发。",
+      "author": "aleabitoreddit",
+      "id": "2130841997556720071",
+      "sources": [
+        {
+          "id": "2130841997556720071",
+          "author": "aleabitoreddit",
+          "url": "https://x.com/aleabitoreddit/status/2130841997556720071",
+          "published_at": "Thu Dec 10 01:48:16 +0000 2026"
+        }
+      ],
+      "icon": "💡",
+      "resonance": false,
+      "event": "AAOI 会议披露需求与合同条款",
+      "new_information": "超大规模客户协议含照付不议条款，新架构光模块用量约为原来的 10 倍",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130841997556720071"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130841997556720071",
+          "passage_id": "t2",
+          "quote": "There's a giant disconnect there… the last 10 days, I've sat down with customers who are saying, \"Build, build. We need more.\" And I come to a conference and they say, \"Wow, why are you guys building?\""
+        },
+        {
+          "source_id": "2130841997556720071",
+          "passage_id": "t6",
+          "quote": "- “The agreements do have take-or-pay provisions” for the recent hyperscaler agreements"
+        },
+        {
+          "source_id": "2130841997556720071",
+          "passage_id": "t7",
+          "quote": "- “The newer architectures that are being utilized… It is about 10x the number of optics”"
+        },
+        {
+          "source_id": "2130841997556720071",
+          "passage_id": "t11",
+          "quote": "I don’t think $AAOI quite understands its capital allocation and financing with endless ATMs that’s infuriated investors."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Solana 主网新规生效后，标准程序部署与升级须使用 sBPFv3，现有程序继续运行。团队须先把旧程序升级到 sBPFv3，才能将其设为不可变。",
+      "author": "DefiantNews",
+      "id": "2130855274856718705",
+      "sources": [
+        {
+          "id": "2130855274856718705",
+          "author": "DefiantNews",
+          "url": "https://x.com/DefiantNews/status/2130855274856718705",
+          "published_at": "Thu Dec 10 02:41:01 +0000 2026"
+        }
+      ],
+      "icon": "🛠️",
+      "resonance": false,
+      "event": "Solana 部署须用 sBPFv3",
+      "new_information": "部署与升级强制使用 sBPFv3",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130855274856718705"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130855274856718705",
+          "passage_id": "t0",
+          "quote": "ON @solana MAINNET, STANDARD DEPLOYS AND UPGRADES WILL REQUIRE SBPFV3. LIVE PROGRAMS WILL KEEP RUNNING."
+        },
+        {
+          "source_id": "2130855274856718705",
+          "passage_id": "t1",
+          "quote": "Once the rule takes effect, teams must upgrade older programs to sBPFv3 before making them immutable."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Babylon 联创 David Tse 称，新见证加密方案 Praxis 可让比特币用普通签名执行复杂条件，无需运营方或挑战期；密文约 8 GB，笔记本电脑数秒即可处理。",
+      "author": "TheBlockCo",
+      "id": "2130592851839062169",
+      "sources": [
+        {
+          "id": "2130592851839062169",
+          "author": "TheBlockCo",
+          "url": "https://x.com/TheBlockCo/status/2130592851839062169",
+          "published_at": "Wed Dec 09 09:18:15 +0000 2026"
+        }
+      ],
+      "icon": "🧩",
+      "resonance": false,
+      "event": "Praxis 见证加密方案",
+      "new_information": "比特币可用普通签名执行复杂条件",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130592851839062169"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130592851839062169",
+          "passage_id": "t0",
+          "quote": "THE BLOCK: Stanford professor and Babylon co-founder David Tse says Praxis, a new witness encryption scheme, could let Bitcoin enforce complex conditions with a normal signature — no operators or challenge periods needed."
+        },
+        {
+          "source_id": "2130592851839062169",
+          "passage_id": "t1",
+          "quote": "The design, published in Tse's November paper, produces an ~8 GB ciphertext a laptop can handle in seconds. bitcoin:native"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Lighter CEO 在 AMA 中称，上周交易量与周收入均创纪录，峰值每秒超 4 万单。BTC 等香草期权即将上线，期权、永续与现货将共用一套风险模型；零费率由做市商与专业机构付费维持。",
+      "author": "satoshiheist",
+      "id": "2130730194189132190",
+      "sources": [
+        {
+          "id": "2130730194189132190",
+          "author": "satoshiheist",
+          "url": "https://x.com/satoshiheist/status/2130730194189132190",
+          "published_at": "Wed Dec 09 18:24:00 +0000 2026"
+        }
+      ],
+      "icon": "⚡",
+      "resonance": false,
+      "event": "Lighter 期权与统一保证金计划",
+      "new_information": "期权即将上线，三类产品共用风险模型",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2130730194189132190"
+      ],
+      "evidence": [
+        {
+          "source_id": "2130730194189132190",
+          "passage_id": "t4",
+          "quote": "Last week was Lighter's best ever on volume, with record weekly revenue. 40K+ orders per second at peak, zero lag on the ZK side, and every main market maker stayed with tight spreads."
+        },
+        {
+          "source_id": "2130730194189132190",
+          "passage_id": "t6",
+          "quote": "Lighter starts with vanilla crypto options like BTC, with real-world assets later. Options, perps, and spot will all share one risk model. Stablecoin collateral comes first, with BTC and ETH later. Hedged positions will be far more capital efficient from day one."
+        },
+        {
+          "source_id": "2130730194189132190",
+          "passage_id": "t18",
+          "quote": "Yes. Market makers and pro firms pay, the same model TradFi uses. The goal is for Lighter to always be the cheapest place to trade."
+        },
+        {
+          "source_id": "2130730194189132190",
+          "passage_id": "t20",
+          "quote": "Options are coming soon to main Lighter, and maybe to the Robinhood version too. One risk model across options and perps would create a market that doesn't exist yet."
+        }
+      ],
+      "editorial_version": 2
+    }
+  ],
+  "last_updated": "2026-12-09"
+}

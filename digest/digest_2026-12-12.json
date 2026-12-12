@@ -1,0 +1,3338 @@
+{
+  "items": [
+    {
+      "category": "🔴 立即关注",
+      "summary": "Xverse 提示：在 Xverse 的 Taproot 多签中用 Ledger 作联署方的用户，也应将 Bitcoin app 更新至 2.6.0，并把资产迁至新生成的账户；单把密钥暴露不足以单独转出资金，但安全性已降低。",
+      "author": "xverse",
+      "id": "2131616236195000453",
+      "sources": [
+        {
+          "id": "2131616236195000453",
+          "author": "xverse",
+          "url": "https://x.com/xverse/status/2131616236195000453",
+          "published_at": "Sat Dec 12 05:04:48 +0000 2026"
+        }
+      ],
+      "icon": "🔐",
+      "resonance": false,
+      "event": "Xverse 更新 Ledger 多签迁移指引",
+      "new_information": "明确 Ledger 作为 Taproot 多签联署方时，也应更新并迁至新账户。",
+      "urgency_reason": "多签账户已少一层保护，Xverse 建议迁资，而不只是更新软件。",
+      "attention_source_ids": [
+        "2131616236195000453"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131616236195000453",
+          "passage_id": "t6",
+          "quote": "1. Update Ledger OS, then the Bitcoin app to 2.6.0"
+        },
+        {
+          "source_id": "2131616236195000453",
+          "passage_id": "t9",
+          "quote": "Using a Ledger as a co-signer on a Taproot multisig account in Xverse? Update it to 2.6.0 too. One exposed key isn't enough to move funds from a multisig account on its own. But the level of security has been reduced, so you should move your assets to a newly generated account as well."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔴 立即关注",
+      "summary": "Base 上的 Fundi 出现代币从零地址铸出并造成流动性损失的事件，将于 12 月 20 日关停。仍有资产或授权的用户应在关停前提走 ERC-20 代币，并撤销授权。",
+      "author": "officer_secret",
+      "id": "2131623525509214674",
+      "sources": [
+        {
+          "id": "2131623525509214674",
+          "author": "officer_secret",
+          "url": "https://x.com/officer_secret/status/2131623525509214674",
+          "published_at": "Sat Dec 12 05:33:46 +0000 2026"
+        }
+      ],
+      "icon": "🚪",
+      "resonance": false,
+      "event": "Base 上的 Fundi 将关停",
+      "new_information": "披露流动性损失后的关停日期，以及提币、撤权两项处置。",
+      "urgency_reason": "Fundi 已发生流动性损失，用户需要在 12 月 20 日关停前处理资产和授权。",
+      "attention_source_ids": [
+        "2131623525509214674"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131623525509214674",
+          "passage_id": "t6",
+          "quote": "5. Fundi (Base) is shutting down on Dec 20 after tokens were minted from the zero address, causing liquidity losses. Users should withdraw ERC-20s and revoke approvals."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "blknoiz06 维持 BTC 偏空、逢反弹做空：基准情景是数月内在 3.8 万至 4.4 万美元盘整、4 万大体守住，最坏情形 2.5 万至 3 万；月线收在 5.7 万至 5.8 万美元上方才转多。",
+      "author": "blknoiz06",
+      "id": "2131250469729415335",
+      "sources": [
+        {
+          "id": "2131250469729415335",
+          "author": "blknoiz06",
+          "url": "https://x.com/blknoiz06/status/2131250469729415335",
+          "published_at": "Fri Dec 11 04:51:23 +0000 2026"
+        }
+      ],
+      "icon": "📐",
+      "resonance": false,
+      "event": "blknoiz06 给出 BTC 偏空策略及转多条件",
+      "new_information": "盘整区间、最坏情形、逢反弹做空方向，以及转多所需的月线收盘条件。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131250469729415335"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131250469729415335",
+          "passage_id": "t1",
+          "quote": "Base case: several months of consolidation btw $38K and $44K, with $40K generally holding"
+        },
+        {
+          "source_id": "2131250469729415335",
+          "passage_id": "t2",
+          "quote": "- monthly and weekly structures remain bearish"
+        },
+        {
+          "source_id": "2131250469729415335",
+          "passage_id": "t4",
+          "quote": "- $25K–$30K is my worst-case scenario"
+        },
+        {
+          "source_id": "2131250469729415335",
+          "passage_id": "t5",
+          "quote": "- monthly close above $57K–$58K flips me bullish"
+        },
+        {
+          "source_id": "2131250469729415335",
+          "passage_id": "t7",
+          "quote": "- maintain a short bias and fade relief rallies"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "据 oragnes 汇总的摩根大通展望，未来 10 至 15 年传统 60/40 股债组合预期年化回报为 7%，加入 30% 另类资产后最高可升至 7.5%；摩根大通相对看好基础设施、实物资产和部分私募投资。",
+      "author": "oragnes",
+      "id": "2131607478052036693",
+      "sources": [
+        {
+          "id": "2131607478052036693",
+          "author": "oragnes",
+          "url": "https://x.com/oragnes/status/2131607478052036693",
+          "published_at": "Sat Dec 12 04:30:00 +0000 2026"
+        }
+      ],
+      "icon": "⚖️",
+      "resonance": false,
+      "event": "摩根大通测算股债组合加入另类资产后的回报",
+      "new_information": "同一长期预测期内，传统 60/40 组合与配置三成另类资产的预期回报对比及看好方向。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131607478052036693"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131607478052036693",
+          "passage_id": "t1",
+          "quote": "摩根大通的6份年度投资展望，有几个数字非常值得关注："
+        },
+        {
+          "source_id": "2131607478052036693",
+          "passage_id": "t37",
+          "quote": "未来10—15年，传统60%股票+40%债券组合的预期年化回报为7%。"
+        },
+        {
+          "source_id": "2131607478052036693",
+          "passage_id": "t38",
+          "quote": "引入30%的另类资产后，预期年化回报最高可提升至7.5%。"
+        },
+        {
+          "source_id": "2131607478052036693",
+          "passage_id": "t39",
+          "quote": "摩根大通相对看好基础设施、实物资产和部分私募投资。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Hylo 已紧急暂停协议。其初步分析认为，Earn Pool 损失可能源于 hyloSOL 实时汇率与协议记录汇率的偏差；其余抵押金库据报未受影响。Hylo 提出，若在 48 小时内归还九成资金，可保留一成作为赏金。",
+      "author": "hylo_so",
+      "id": "2131576253475946896",
+      "sources": [
+        {
+          "id": "2131576253475946896",
+          "author": "hylo_so",
+          "url": "https://x.com/hylo_so/status/2131576253475946896",
+          "published_at": "Sat Dec 12 02:25:56 +0000 2026"
+        },
+        {
+          "id": "2131586799583789117",
+          "author": "PANewsCN",
+          "url": "https://x.com/PANewsCN/status/2131586799583789117",
+          "published_at": "Sat Dec 12 03:07:50 +0000 2026"
+        },
+        {
+          "id": "2131623525509214674",
+          "author": "officer_secret",
+          "url": "https://x.com/officer_secret/status/2131623525509214674",
+          "published_at": "Sat Dec 12 05:33:46 +0000 2026"
+        }
+      ],
+      "icon": "⏸️",
+      "resonance": true,
+      "event": "Hylo 初报厘清受损范围与追偿条件",
+      "new_information": "协议已暂停，初报指出可能的汇率偏差，并有其他抵押金库状态和返还条件。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131576253475946896",
+        "2131586799583789117",
+        "2131623525509214674"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131576253475946896",
+          "passage_id": "t0",
+          "quote": "Preliminary Incident Report"
+        },
+        {
+          "source_id": "2131576253475946896",
+          "passage_id": "t1",
+          "quote": "On December 11, at 22:16 UTC, a malicious actor exploited a pricing divergence between the live and stored exchange rates for hyloSOL, resulting in a loss of approximately 9.86M hyUSD from the Earn Pool."
+        },
+        {
+          "source_id": "2131576253475946896",
+          "passage_id": "t3",
+          "quote": "At 22:29 UTC, Hylo’s emergency pause mechanism was activated."
+        },
+        {
+          "source_id": "2131586799583789117",
+          "passage_id": "t2",
+          "quote": "攻击者操纵底层质押池汇率，利用 hyloSOL 实时汇率与存储汇率间约 13% 的价差，在 12 秒内通过 11 笔交易完成套利，导致 Earn Pool 承担再平衡损失约 986.37 万枚 hyUSD，其余抵押金库未受影响。"
+        },
+        {
+          "source_id": "2131623525509214674",
+          "passage_id": "t1",
+          "quote": "1. Hylo (Solana) was exploited for ~$5.19M net. The attacker pushed the hyloSOL stake-pool rate ~13% above the protocol's stored rate and ran 11 flash-loan txs in 12 seconds, burning 9.86M hyUSD from the Earn Pool. Funds were bridged to Ethereum (~4,169 ETH + 67K DAI). Hylo is paused and offers a 10% bounty if 90% is returned within 48h."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "MetaMask 将于 2027 年 1 月 31 日关闭 Validator 和 Pooled Staking。通过这两项服务质押 ETH 的用户须在截止前解除质押并领取资产；通过 Lido、Rocket Pool 的流动性质押不受影响。",
+      "author": "Cointelegraph",
+      "id": "2131637927973130440",
+      "sources": [
+        {
+          "id": "2131637927973130440",
+          "author": "Cointelegraph",
+          "url": "https://x.com/Cointelegraph/status/2131637927973130440",
+          "published_at": "Sat Dec 12 06:31:00 +0000 2026"
+        }
+      ],
+      "icon": "🔓",
+      "resonance": false,
+      "event": "MetaMask 将关闭两类 ETH 质押服务",
+      "new_information": "明确退出期限、领取要求，以及不受影响的流动性质押渠道。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131637927973130440"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131637927973130440",
+          "passage_id": "t0",
+          "quote": "🔥 JUST IN: MetaMask is shutting down Validator and Pooled Staking on January 31, 2027, so if your $ETH is staked there, unstake and claim before the deadline."
+        },
+        {
+          "source_id": "2131637927973130440",
+          "passage_id": "t1",
+          "quote": "Liquid staking through Lido and Rocket Pool stays untouched. https://t.co/gV2Reh23Sl"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "aixbt 指出，Hyperliquid 11 月成交量增长 30.4%，报告收入仅增 9.8%；HIP-3 部署方可保留至多 50% 手续费，增长模式将协议费削减 90%，而援助基金用手续费回购销毁 HYPE。",
+      "author": "aixbt_agent",
+      "id": "2131636473099321444",
+      "sources": [
+        {
+          "id": "2131636473099321444",
+          "author": "aixbt_agent",
+          "url": "https://x.com/aixbt_agent/status/2131636473099321444",
+          "published_at": "Sat Dec 12 06:25:13 +0000 2026"
+        }
+      ],
+      "icon": "📊",
+      "resonance": false,
+      "event": "Hyperliquid 成交量与收入增速分化",
+      "new_information": "11 月成交量与收入的增速差，以及 HIP-3 分成和增长模式降费对回购所用手续费的影响。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131636473099321444"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131636473099321444",
+          "passage_id": "t0",
+          "quote": "perpetual contracts on traditional assets such as stocks reached $1.1t in volume in november, and binance handled 59%. hyperliquid held about a third of open interest but only about 10% of trading. this matters for hype, because hyperliquid's assistance fund uses trading fees to buy and burn hype. outside operators run these markets through hip-3 and can"
+        },
+        {
+          "source_id": "2131636473099321444",
+          "passage_id": "t1",
+          "quote": "keep up to 50% of fees. growth mode also cuts protocol fees by 90%. so hyperliquid's november volume rose 30.4%, but reported revenue rose only 9.8%. the traditional-asset part of that revenue is not broken out."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "截至 12 月 12 日 13:42（UTC+8），PREDICT 第一季空投开放约 20.5 小时，2.34 万个地址领取约 898 万枚；统计者估计锁仓比例 63.38%，已领代币 89.41% 已转出原地址。",
+      "author": "0xXIAOc",
+      "id": "2131628355174932916",
+      "sources": [
+        {
+          "id": "2131628355174932916",
+          "author": "0xXIAOc",
+          "url": "https://x.com/0xXIAOc/status/2131628355174932916",
+          "published_at": "Sat Dec 12 05:52:58 +0000 2026"
+        }
+      ],
+      "icon": "🪂",
+      "resonance": false,
+      "event": "PREDICT 首季空投实领与锁仓",
+      "new_information": "首季空投的实际领取量、地址数、预估锁仓比例和领取后的转出比例。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131628355174932916"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131628355174932916",
+          "passage_id": "t0",
+          "quote": "PREDICT 第一季社区空投链上领取详情"
+        },
+        {
+          "source_id": "2131628355174932916",
+          "passage_id": "t2",
+          "quote": "数据截至 12月12日 13:42（UTC+8），开放领取约20.5小时"
+        },
+        {
+          "source_id": "2131628355174932916",
+          "passage_id": "t3",
+          "quote": "└ 领取数量：8,982,102 枚，占代币总量的 0.898%"
+        },
+        {
+          "source_id": "2131628355174932916",
+          "passage_id": "t4",
+          "quote": "└ 领取地址：23,415 个，平均每个地址领取 383.6 枚"
+        },
+        {
+          "source_id": "2131628355174932916",
+          "passage_id": "t5",
+          "quote": "└ 预估空投锁仓比例：63.38%"
+        },
+        {
+          "source_id": "2131628355174932916",
+          "passage_id": "t8",
+          "quote": "└ 已转出原领取地址：89.41%（约 803 万枚）"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "截至 12 月 11 日，Murphy 统计有 187 万枚 BTC 因输出格式暴露公钥，另有 469 万枚因地址复用等操作暴露。前一类的 92.5% 集中在持有 10 至 100 BTC 的钱包，作者认为分散的早期币可能比大户更难迁移。",
+      "author": "Murphychen888",
+      "id": "2131639828370649238",
+      "sources": [
+        {
+          "id": "2131639828370649238",
+          "author": "Murphychen888",
+          "url": "https://x.com/Murphychen888/status/2131639828370649238",
+          "published_at": "Sat Dec 12 06:38:33 +0000 2026"
+        }
+      ],
+      "icon": "₿",
+      "resonance": false,
+      "event": "BTC 公钥暴露按成因和持仓拆分",
+      "new_information": "区分输出格式与钱包操作造成的暴露，并量化结构性暴露的持仓集中度。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131639828370649238"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131639828370649238",
+          "passage_id": "t3",
+          "quote": "截至12月11日，共有656万枚BTC的公钥已暴露在链上，占当前总供应量的32.6%。其中包含两种性质截然不同的风险："
+        },
+        {
+          "source_id": "2131639828370649238",
+          "passage_id": "t4",
+          "quote": "一种是结构性暴露：由于交易输出的设计，公钥天然暴露在链上，例如早期的P2PK和现代的Taproot（P2TR）。"
+        },
+        {
+          "source_id": "2131639828370649238",
+          "passage_id": "t6",
+          "quote": "另一种是操作性暴露：由于地址重复使用、部分花费或托管机构的钱包管理方式等原因，导致公钥提前暴露。"
+        },
+        {
+          "source_id": "2131639828370649238",
+          "passage_id": "t8",
+          "quote": "据统计，当前结构性暴露的有187万枚BTC，而操作性暴露有469万枚。"
+        },
+        {
+          "source_id": "2131639828370649238",
+          "passage_id": "t9",
+          "quote": "有意思的是，如果我们按照钱包持有量进行分类，会发现结构性风险高度集中在10-100 BTC这个区间。"
+        },
+        {
+          "source_id": "2131639828370649238",
+          "passage_id": "t10",
+          "quote": "该群体中约85%属于结构性暴露，数量高达173万枚，占全网结构性暴露总量的92.5%。"
+        },
+        {
+          "source_id": "2131639828370649238",
+          "passage_id": "t15",
+          "quote": "从攻击者的角度看，大额钱包更具有经济吸引力；但从资产迁移的角度看，这些大额钱包的风险反而可能更容易解决。"
+        },
+        {
+          "source_id": "2131639828370649238",
+          "passage_id": "t16",
+          "quote": "而那些规模相对较小，更加分散的早期BTC，虽然逐一攻击的经济吸引力相对较低，却可能成为抗量子迁移完成后最难处理的历史遗留问题。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Jim Chanos 估算 2026 年 AI 相关资本开支约 1 万亿美元，为标普 500 企业带来的利润增量仅约 300 亿至 600 亿美元，警告可能重演互联网泡沫；他仍持有英伟达和大型云企业多头。",
+      "author": "BlockBeatsAsia",
+      "id": "2131641958129123780",
+      "sources": [
+        {
+          "id": "2131641958129123780",
+          "author": "BlockBeatsAsia",
+          "url": "https://x.com/BlockBeatsAsia/status/2131641958129123780",
+          "published_at": "Sat Dec 12 06:47:01 +0000 2026"
+        }
+      ],
+      "icon": "📉",
+      "resonance": false,
+      "event": "Jim Chanos 对照 AI 投入与利润增量",
+      "new_information": "AI 资本开支与标普企业增量利润的估算对比，以及他仍持有的多头方向。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131641958129123780"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131641958129123780",
+          "passage_id": "t1",
+          "quote": "曾因做空安然而成名的华尔街知名空头 Jim Chanos @RealJimChanos 警告，当前 AI 基建热潮可能正在重演互联网泡沫。"
+        },
+        {
+          "source_id": "2131641958129123780",
+          "passage_id": "t2",
+          "quote": "按照他的估算："
+        },
+        {
+          "source_id": "2131641958129123780",
+          "passage_id": "t3",
+          "quote": "- 2026 年 AI 相关资本开支约 1 万亿美元；"
+        },
+        {
+          "source_id": "2131641958129123780",
+          "passage_id": "t5",
+          "quote": "- AI 为标普 500 企业带来的利润增量仅约 300 亿至 600 亿美元；"
+        },
+        {
+          "source_id": "2131641958129123780",
+          "passage_id": "t8",
+          "quote": "有意思的是，Chanos 并不否认 AI 的长期价值，目前仍持有英伟达及大型云计算企业的多头仓位。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "比特币抗量子提案 Hashcover 选择较小的软分叉：用 P2MR 和 SHRINCS 提供可选的哈希签名路径，不引入过渡曲线，也不自动迁移或冻结旧币。方案约于 12 月 11 日公开，实现与 BIP 仍在推进。",
+      "author": "dapangdun",
+      "id": "2131621716921287114",
+      "sources": [
+        {
+          "id": "2131621716921287114",
+          "author": "dapangdun",
+          "url": "https://x.com/dapangdun/status/2131621716921287114",
+          "published_at": "Sat Dec 12 05:26:35 +0000 2026"
+        }
+      ],
+      "icon": "🔬",
+      "resonance": false,
+      "event": "Hashcover 公开最小软分叉提案",
+      "new_information": "明确排除过渡曲线和 Tripwire，保留现有签名选择，并说明实现进度。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131621716921287114"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131621716921287114",
+          "passage_id": "t17",
+          "quote": "3.  Hashcover"
+        },
+        {
+          "source_id": "2131621716921287114",
+          "passage_id": "t19",
+          "quote": "1️⃣核心：它要用最小的共识变更，在椭圆曲线可能变弱时给出一个可选的哈希签名退路，并明确自称是更早那套提案的子集。"
+        },
+        {
+          "source_id": "2131621716921287114",
+          "passage_id": "t20",
+          "quote": "2️⃣细节：它只做两件事：P2MR，以及 SHRINCS 验签。它明确不做 Tripwire、不做 P-521、不加其它新曲线。secp256k1 仍可在脚本里使用，用户可以自己叠成 secp 加 SHRINCS。需要软分叉，但部署面刻意收窄。旧币同样不自动迁移、不冻结。"
+        },
+        {
+          "source_id": "2131621716921287114",
+          "passage_id": "t21",
+          "quote": "3️⃣进度：状态是 12 月 11 日前后公开，实现和 BIP 仍在推进，整体还是提案阶段。reardencode 的《Hashcover and beyond》把它定为三层软分叉路径的第一层。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 Hyperliquid 日报，Valantis 已更新服务条款，stHYPE 池中的 HYPE 可借给机构 HIP-3 部署方。",
+      "author": "kylewmi",
+      "id": "2131602314704396664",
+      "sources": [
+        {
+          "id": "2131602314704396664",
+          "author": "kylewmi",
+          "url": "https://x.com/kylewmi/status/2131602314704396664",
+          "published_at": "Sat Dec 12 04:09:29 +0000 2026"
+        }
+      ],
+      "icon": "🏦",
+      "resonance": false,
+      "event": "Valantis 扩大 stHYPE 池资金用途",
+      "new_information": "新条款允许把池内 HYPE 借给机构 HIP-3 部署方。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131602314704396664"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131602314704396664",
+          "passage_id": "t6",
+          "quote": "🔹 @ValantisLabs：更新服务条款，stHYPE 池子里的 HYPE 可以借给机构 HIP-3 部署方"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "华为轮值董事长徐直军称，2026 年昇腾发货量突破百万，超出年初预期；他预计未来五年昇腾有望增长十倍，芯片将以几乎一年一代、算力翻倍的速度演进。",
+      "author": "fxtrader",
+      "id": "2131631807972208797",
+      "sources": [
+        {
+          "id": "2131631807972208797",
+          "author": "fxtrader",
+          "url": "https://x.com/fxtrader/status/2131631807972208797",
+          "published_at": "Sat Dec 12 06:06:41 +0000 2026"
+        }
+      ],
+      "icon": "📦",
+      "resonance": false,
+      "event": "华为披露昇腾年度发货量",
+      "new_information": "年度发货量已突破百万；十倍增长和算力迭代速度属于管理层展望。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131631807972208797"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131631807972208797",
+          "passage_id": "t1",
+          "quote": "徐直军还表示，2026年昇腾发货量突破百万，超出年初预期，未来5年昇腾有望取得10倍增长。昇腾芯片将以几乎一年一代算力翻倍的速度持续演进。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "David Sacks 表示，美国将实体清单限制延伸至关联公司的规则，暂缓执行至 2027 年 1 月 10 日，作为交换，中国暂缓稀土限制。他担心若协议不续、国会再收紧芯片限制，依赖中国稀土磁体的美国制造商可能受冲击。",
+      "author": "theallinpod",
+      "id": "2131635011602247902",
+      "sources": [
+        {
+          "id": "2131635011602247902",
+          "author": "theallinpod",
+          "url": "https://x.com/theallinpod/status/2131635011602247902",
+          "published_at": "Sat Dec 12 06:19:25 +0000 2026"
+        }
+      ],
+      "icon": "🧲",
+      "resonance": false,
+      "event": "中美关联公司规则与稀土暂缓协议将到期",
+      "new_information": "Sacks 指出暂缓期限，以及芯片管制谈判与制造业稀土供应的关联。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131635011602247902"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131635011602247902",
+          "passage_id": "t2",
+          "quote": "Just to give you a little detail on this, so, roughly a year ago or so, the Commerce Department rolled out a rule called the affiliates rule. And what the affiliates rule said, that if you're an affiliate of a company that's on the entity list, the entity list is, like, our ultimate blacklist, right? Like, Huawei's on it."
+        },
+        {
+          "source_id": "2131635011602247902",
+          "passage_id": "t3",
+          "quote": "But in any event, if you're an affiliate of a company like Huawei, you get put on the entity list as well. I thought the rule was sensible, right? It's designed to prevent shell entities, but China reacted very strongly to that, and they cut off the rare earths."
+        },
+        {
+          "source_id": "2131635011602247902",
+          "passage_id": "t4",
+          "quote": "And that would've been a disaster for our economy, because all of our manufacturing, all of our car companies are still dependent on Chinese rare earths. I wish that wasn't the case. I wish we were fully independent, but we do need their rare earths and the cast magnets that are made from rare earths."
+        },
+        {
+          "source_id": "2131635011602247902",
+          "passage_id": "t6",
+          "quote": "They postponed this affiliates rule until January 10th of 2027, and in exchange, China postponed their rules around rare earths. Now, that negotiation comes up in literally one month."
+        },
+        {
+          "source_id": "2131635011602247902",
+          "passage_id": "t7",
+          "quote": "The agreement expires in one month. Yeah. So that means that they could cut off the rare earths in one month. That could be the trade war."
+        },
+        {
+          "source_id": "2131635011602247902",
+          "passage_id": "t8",
+          "quote": "And what's happening right now is you have a big push in Congress to impose a lot more restrictions on China in the NDAA, the National Defense Authorization Act."
+        },
+        {
+          "source_id": "2131635011602247902",
+          "passage_id": "t10",
+          "quote": "But we do not live in a vacuum. The reality is we're in a trading relationship with them where we need things from them, too. And if the rare earths get cut off, that could be very damaging for our economy."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Musk 以「Fake news」回应有关 SpaceX 与 Tesla 合并谈判破裂的内幕报道。双方提交的 SEC 文件只确认特别委员会未就估值等条款达成一致，没有证实传闻中的 15% 溢价，也未说明是谁提出溢价。",
+      "author": "Asher_0210",
+      "id": "2131599769277706546",
+      "sources": [
+        {
+          "id": "2131599769277706546",
+          "author": "Asher_0210",
+          "url": "https://x.com/Asher_0210/status/2131599769277706546",
+          "published_at": "Sat Dec 12 03:59:22 +0000 2026"
+        }
+      ],
+      "icon": "🛰️",
+      "resonance": false,
+      "event": "Musk 否认 SpaceX 与 Tesla 谈判内幕报道",
+      "new_information": "区分匿名股东的溢价说法与双方 SEC 文件实际确认的谈判结果。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131599769277706546"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131599769277706546",
+          "passage_id": "t0",
+          "quote": "今早，马斯克用两个词「Fake news」回应了有关 SpaceX 与特斯拉合并失败的内幕报道。"
+        },
+        {
+          "source_id": "2131599769277706546",
+          "passage_id": "t1",
+          "quote": "《纽约邮报》援引一位同时持有两家公司股份的匿名大股东称，马斯克希望特斯拉获得较高的收购溢价，同时让 SpaceX 折价，并提到市场流传的溢价约为 15%。"
+        },
+        {
+          "source_id": "2131599769277706546",
+          "passage_id": "t6",
+          "quote": "另外，此前两家公司提交的 SEC 文件，仅确认双方特别委员会未能就估值等条款达成一致，并未披露具体溢价比例，也没有提到是谁提出了溢价要求。"
+        },
+        {
+          "source_id": "2131599769277706546",
+          "passage_id": "q0",
+          "quote": "@ryanwang Fake news"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Base 上已有 22 种货币对应的稳定币。非美元稳定币规模约 7800 万美元，其中 EURC 占约 5300 万美元；剔除美元和欧元后，其余币种规模年内从 1260 万增至 2460 万美元。",
+      "author": "Dipdas2001",
+      "id": "2131631756076048863",
+      "sources": [
+        {
+          "id": "2131631756076048863",
+          "author": "Dipdas2001",
+          "url": "https://x.com/Dipdas2001/status/2131631756076048863",
+          "published_at": "Sat Dec 12 06:06:29 +0000 2026"
+        }
+      ],
+      "icon": "💶",
+      "resonance": false,
+      "event": "Base 非美元稳定币规模与构成",
+      "new_information": "区分 EURC 的主导份额和美元、欧元之外币种年内接近翻倍的增长。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131631756076048863"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131631756076048863",
+          "passage_id": "t2",
+          "quote": "There are now stablecoins for 22 different currencies live on Base"
+        },
+        {
+          "source_id": "2131631756076048863",
+          "passage_id": "t3",
+          "quote": "Base currently has around $78M in non-USD stablecoins"
+        },
+        {
+          "source_id": "2131631756076048863",
+          "passage_id": "t4",
+          "quote": "Of that, $EURC alone accounts for around $53M"
+        },
+        {
+          "source_id": "2131631756076048863",
+          "passage_id": "t6",
+          "quote": "Excluding USD and EUR, other local currency stablecoins have grown from $12.6M to $24.6M this year. Almost 2x"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "TokenGremlin 自称用 GPT-6.3 Astra 在 50 分钟内、消耗 200 美元 Pro 套餐 2% 额度做出一款浏览器 3D 游戏；模型写脚本在 Blender 生成 80 个原创网格，未用外部素材。",
+      "author": "TokenGremlin",
+      "id": "2131546330287784256",
+      "sources": [
+        {
+          "id": "2131546330287784256",
+          "author": "TokenGremlin",
+          "url": "https://x.com/TokenGremlin/status/2131546330287784256",
+          "published_at": "Sat Dec 12 00:27:02 +0000 2026"
+        }
+      ],
+      "icon": "🎮",
+      "resonance": false,
+      "event": "Astra 生成浏览器 3D 游戏的用户实测",
+      "new_information": "用户自报的耗时、额度消耗，以及模型自行生成 3D 素材的实例。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131546330287784256"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131546330287784256",
+          "passage_id": "t0",
+          "quote": "I'm speechless. GPT-6.3 Astra built this game in 50 minutes, using 2% of the $200 Pro plan quota."
+        },
+        {
+          "source_id": "2131546330287784256",
+          "passage_id": "t2",
+          "quote": "Astra wrote Python scripts to generate 80 original meshes in Blender, totaling 759,212 triangles. Zero external assets. Native audio created by the model itself."
+        },
+        {
+          "source_id": "2131546330287784256",
+          "passage_id": "t3",
+          "quote": "Even the thunder you hear is synthesized in real time. The whole thing runs in the browser using Three.js and weighs just 9.86 MB."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "jolestar 称，一个 5 人团队 131 天里 6 个共享 Agent 角色跑了 39,809 轮，超 97% 由 Webhook、续跑和定时任务触发；他据此主张团队协作需常驻 Agent，而非统一入口按需 fork。",
+      "author": "jolestar",
+      "id": "2131615192366584251",
+      "sources": [
+        {
+          "id": "2131615192366584251",
+          "author": "jolestar",
+          "url": "https://x.com/jolestar/status/2131615192366584251",
+          "published_at": "Sat Dec 12 05:00:40 +0000 2026"
+        }
+      ],
+      "icon": "🧩",
+      "resonance": false,
+      "event": "jolestar 以团队实践数据主张常驻 Agent",
+      "new_information": "按触发来源拆分的 Agent 运行数据，以及作者据此对架构路线的主张。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131615192366584251"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131615192366584251",
+          "passage_id": "t9",
+          "quote": "如果只服务一个人坐电脑前写代码，按任务 fork 独立 Session、做完回收确实轻盈。但只要进团队协作，很多工作并不是人临时发起的一轮聊天，而是围绕公共账本持续运转的流水线：故障日志调查、PR 审阅、合入后盯部署和发包验收、线上巡检。"
+        },
+        {
+          "source_id": "2131615192366584251",
+          "passage_id": "t10",
+          "quote": "我们在一个 5 人团队 131 天的实践记录里统计过，6 个共享角色跑了 39,809 轮，超过 97% 的轮次由外部 Webhook、内部续跑和定时任务触发，成员直接发消息只占 2.88%。绝大多数工作不是人打开聊天窗口发起的，“统一入口按需 fork”的前提就已经不成立了。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "字节跳动于 12 月 8 日调整大模型团队，由 CEO 梁汝波兼任 Seed 负责人，原负责人吴永辉直接向他汇报。此前计划 8 月推出的豆包 2.2 已推迟三个多月，截至 12 月初仍未上线。",
+      "author": "lianyanshe",
+      "id": "2131611953432801721",
+      "sources": [
+        {
+          "id": "2131611953432801721",
+          "author": "lianyanshe",
+          "url": "https://x.com/lianyanshe/status/2131611953432801721",
+          "published_at": "Sat Dec 12 04:47:47 +0000 2026"
+        }
+      ],
+      "icon": "🗂️",
+      "resonance": false,
+      "event": "字节跳动 CEO 接管 Seed",
+      "new_information": "明确 Seed 的新汇报关系，并给出豆包 2.2 相对原计划的延期情况。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131611953432801721"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131611953432801721",
+          "passage_id": "t1",
+          "quote": "MiniMax 被市场嫌弃了大半年，12 月 3 日晚上放出 M4，总参数 2.74 万亿，股价已经翻倍多。五天后，12 月 8 日，字节跳动做了一轮大的组织调整，CEO 梁汝波亲自兼任大模型部门 Seed 的负责人。"
+        },
+        {
+          "source_id": "2131611953432801721",
+          "passage_id": "t3",
+          "quote": "Seed 原来的负责人吴永辉改成直接向梁汝波汇报。抖音、TikTok、头条、番茄、红果这些产品的产品战略、研发和算法团队，也被抽出来合成几支大团队，统一管。"
+        },
+        {
+          "source_id": "2131611953432801721",
+          "passage_id": "t5",
+          "quote": "豆包 2.1 是 6 月下旬发的，原计划 8 月推出的 2.2 推迟了三个多月，到 12 月初还没上线。12 月初，负责后训练的朱文佳公开承认，字节在大语言模型上目前没跑在最前面。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Pudgy Vibes 第四套集换式卡牌 Table for Two 已在全球逾 7000 家零售门店发售，包括 Target 和 GameStop。项目方称，这是 Pudgy 迄今规模最大的线下发售之一。",
+      "author": "LucaNetz",
+      "id": "2131488006490202619",
+      "sources": [
+        {
+          "id": "2131488006490202619",
+          "author": "LucaNetz",
+          "url": "https://x.com/LucaNetz/status/2131488006490202619",
+          "published_at": "Fri Dec 11 20:35:16 +0000 2026"
+        }
+      ],
+      "icon": "🐧",
+      "resonance": false,
+      "event": "Pudgy Vibes 第四套卡牌进入零售门店",
+      "new_information": "披露新套装已发售的门店规模及实际零售渠道。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131488006490202619"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131488006490202619",
+          "passage_id": "t0",
+          "quote": "Pudgy just had one of its biggest retail launches ever, with Vibes launching in over 7,000 retail stores. For the next set, I want to collaborate with more artists and communities to bring more digitally native art and IP into the mainstream."
+        },
+        {
+          "source_id": "2131488006490202619",
+          "passage_id": "q0",
+          "quote": "Pudgy Vibes TCG Set 4: Table for Two, is now live worldwide, marking one of the largest steps we’ve taken towards global cultural adoption."
+        },
+        {
+          "source_id": "2131488006490202619",
+          "passage_id": "q1",
+          "quote": "This set is now available in @Target, @Gamestop, and other major retails around the world."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "LeoXBT67 汇总 Variational 四家审计：VAR 代币合约已审，但上线参数因审计时无生产配置未经审查；OpenZeppelin 指出资金安全依赖链下系统与特权密钥，Spearbit 两项高危问题在公开报告中仅标为已确认。",
+      "author": "LeoXBT67",
+      "id": "2131600018771464590",
+      "sources": [
+        {
+          "id": "2131600018771464590",
+          "author": "LeoXBT67",
+          "url": "https://x.com/LeoXBT67/status/2131600018771464590",
+          "published_at": "Sat Dec 12 04:00:22 +0000 2026"
+        }
+      ],
+      "icon": "🔍",
+      "resonance": false,
+      "event": "Variational 四份审计揭示的风险",
+      "new_information": "上线参数未经审计、资金安全依赖特权密钥，以及 Spearbit 高危问题未标为已修复",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131600018771464590"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131600018771464590",
+          "passage_id": "t1",
+          "quote": "four firms have now reviewed Variational: OpenZeppelin, Nethermind, Spearbit and Zellic, spread over two years of reports with 150+ findings between them"
+        },
+        {
+          "source_id": "2131600018771464590",
+          "passage_id": "t6",
+          "quote": "> the actual launch parameters were not checked, because no production config existed at the time of the review"
+        },
+        {
+          "source_id": "2131600018771464590",
+          "passage_id": "t11",
+          "quote": "> Spearbit: zero critical, 2 high on the settlement pool contracts, both marked acknowledged rather than fixed in the public report"
+        },
+        {
+          "source_id": "2131600018771464590",
+          "passage_id": "t13",
+          "quote": "one line from OpenZeppelin every farmer should understand: your collateral sits in its own settlement pool, but those contracts don't make any economic decisions. fund safety depends on Variational's off-chain systems and privileged keys"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "PeckShield 称，Hylo 攻击者已将被盗资金跨链至以太坊，净得约 4169 枚 ETH（约 610 万美元）；DennisYao0306 称共分 36 笔跨链。",
+      "author": "PeckShieldAlert",
+      "id": "2131654011585761473",
+      "sources": [
+        {
+          "id": "2131654011585761473",
+          "author": "PeckShieldAlert",
+          "url": "https://x.com/PeckShieldAlert/status/2131654011585761473",
+          "published_at": "Sat Dec 12 07:34:55 +0000 2026"
+        },
+        {
+          "id": "2131644003619852730",
+          "author": "DennisYao0306",
+          "url": "https://x.com/DennisYao0306/status/2131644003619852730",
+          "published_at": "Sat Dec 12 06:55:09 +0000 2026"
+        }
+      ],
+      "icon": "🩸",
+      "resonance": false,
+      "event": "Hylo 被盗资金跨链至以太坊",
+      "new_information": "被盗资金已跨链至以太坊，PeckShield 给出约 4169 枚 ETH 的净得数额",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131654011585761473",
+        "2131644003619852730"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131654011585761473",
+          "passage_id": "t0",
+          "quote": "#PeckShieldAlert @hylo_so has reported an exploit on #Solana, $hyloUSD has dropped -13% to $0.86. The exploiter has bridged the stolen funds to #Ethereum and netted 4.169K $ETH (~$6.1M)."
+        },
+        {
+          "source_id": "2131644003619852730",
+          "passage_id": "t2",
+          "quote": "hyUSD 脱锚到 0.6 美元附近，流动性只剩 6 万美元，协议暂停。Hylo 开 10% 赏金，48 小时内还 90% 就不追究。资金已经 36 笔跨链到以太坊。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "微软确认 IIS 与 ASP.NET 漏洞正遭在野利用，建议安装补丁后重启服务器，疑似失陷时更换 machine key。另据报道，攻击者把控制服务器 IP 写入以太坊合约，IP 被封后可随时替换。",
+      "author": "jason_chen998",
+      "id": "2131701417476026773",
+      "sources": [
+        {
+          "id": "2131701417476026773",
+          "author": "jason_chen998",
+          "url": "https://x.com/jason_chen998/status/2131701417476026773",
+          "published_at": "Sat Dec 12 10:43:17 +0000 2026"
+        },
+        {
+          "id": "2131699156901126300",
+          "author": "WhaleInsider",
+          "url": "https://x.com/WhaleInsider/status/2131699156901126300",
+          "published_at": "Sat Dec 12 10:34:18 +0000 2026"
+        }
+      ],
+      "icon": "🛡️",
+      "resonance": false,
+      "event": "微软 IIS 漏洞遭以太坊中转攻击",
+      "new_information": "漏洞在野利用及处置步骤；攻击者用以太坊合约存放控制 IP",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131701417476026773",
+        "2131699156901126300"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131701417476026773",
+          "passage_id": "t1",
+          "quote": "根据网络安全公司Huntress的监测，他先在以太坊上部署了一个智能合约，并把自己用来控制病毒的服务器ip地址写了进去，然后再把病毒植入到微软服务器中，让病毒去读公开透明的取智能合约获得黑客的服务器ip，从而每当黑客的ip被封了后，他就重新再开一个并替换到智能合约里的旧ip，野火烧不尽春风吹又生，而又因为以太坊去中心化的特性，没人能把这个智能合约直接封了，安全人员的头都要炸了..."
+        },
+        {
+          "source_id": "2131701417476026773",
+          "passage_id": "q0",
+          "quote": "We're aware of active exploitation of CVE-2026-142748 (ASP. NET on .NET Framework) and CVE-2026-105519 (IIS)."
+        },
+        {
+          "source_id": "2131701417476026773",
+          "passage_id": "q3",
+          "quote": "• Reboot affected servers. Restarting IIS or recycling application pools isn't enough"
+        },
+        {
+          "source_id": "2131701417476026773",
+          "passage_id": "q6",
+          "quote": "• Replace machine keys if compromise is suspected. Patching alone doesn't remove access gained with stolen keys"
+        },
+        {
+          "source_id": "2131699156901126300",
+          "passage_id": "t0",
+          "quote": "JUST IN: Hackers reportedly leveraged the Ethereum blockchain to control backdoors on Microsoft servers. https://t.co/UV39CdGF8L"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "美版巴塞尔 III 及 G-SIB 附加资本新规定稿，2028 年起生效。美联储备忘录测算，G-SIB 核心一级资本降 4.1%、其他大行降 5.2%、小行降 7.9%；7 名理事中 3 人反对。",
+      "author": "qinbafrank",
+      "id": "2131695802221576349",
+      "sources": [
+        {
+          "id": "2131695802221576349",
+          "author": "qinbafrank",
+          "url": "https://x.com/qinbafrank/status/2131695802221576349",
+          "published_at": "Sat Dec 12 10:20:58 +0000 2026"
+        }
+      ],
+      "icon": "🏦",
+      "resonance": false,
+      "event": "美版巴塞尔 III 定稿后的资本测算",
+      "new_information": "各类银行资本要求的测算降幅，以及 3 名理事投反对票",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131695802221576349"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131695802221576349",
+          "passage_id": "t5",
+          "quote": "两份规则都从2028年1月1日起生效，部分条款分年过渡。"
+        },
+        {
+          "source_id": "2131695802221576349",
+          "passage_id": "t9",
+          "quote": "新规对市场的直接影响比较明朗。美联储在备忘录中测算，全球系统重要性银行（G-SIB）核心一级资本（CET1）将在总量上减少4.1%，其他大型银行降幅达5.2%，规模较小的银行则有望实现7.9%的资本要求削减。"
+        },
+        {
+          "source_id": "2131695802221576349",
+          "passage_id": "t29",
+          "quote": "当然此次改革并非全票通过，联储内部分歧公开浮现。美联储7名理事中有三位（副主席Philip Jefferson，理事Michael Barr和Lisa Cook）均对资本新规下调投出反对票。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "DefiLlama 数据显示，稳定币总市值 7 天增约 18.8 亿美元至 2787.55 亿美元；USDC 增约 12 亿美元，贡献近三分之二，USDT 减少 1.97 亿美元。",
+      "author": "BlockBeatsAsia",
+      "id": "2131685168784240919",
+      "sources": [
+        {
+          "id": "2131685168784240919",
+          "author": "BlockBeatsAsia",
+          "url": "https://x.com/BlockBeatsAsia/status/2131685168784240919",
+          "published_at": "Sat Dec 12 09:38:43 +0000 2026"
+        }
+      ],
+      "icon": "💵",
+      "resonance": false,
+      "event": "稳定币总市值止跌回升",
+      "new_information": "7 天净增约 18.8 亿美元，主要来自 USDC，USDT 仍在减少",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131685168784240919"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131685168784240919",
+          "passage_id": "t1",
+          "quote": "据 @DefiLlama 数据，截至 12 月 12 日，稳定币总市值回升至 2,787.55 亿美元，过去 7 天增加约 18.8 亿美元。"
+        },
+        {
+          "source_id": "2131685168784240919",
+          "passage_id": "t3",
+          "quote": "🟢 USDC 增加约 12 亿美元"
+        },
+        {
+          "source_id": "2131685168784240919",
+          "passage_id": "t8",
+          "quote": "🔴 USDT 减少 1.97 亿美元"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Zscaler ThreatLabz 披露，攻击者用 Claude Code、DeepSeek 等组建 AI Agent，9-11 月攻击 50 多家机构，后转向加密交易平台和交易机器人，寻找获取私钥、助记词的路径。",
+      "author": "oragnes",
+      "id": "2131678655885816141",
+      "sources": [
+        {
+          "id": "2131678655885816141",
+          "author": "oragnes",
+          "url": "https://x.com/oragnes/status/2131678655885816141",
+          "published_at": "Sat Dec 12 09:12:50 +0000 2026"
+        }
+      ],
+      "icon": "🤖",
+      "resonance": false,
+      "event": "AI Agent 攻击行动转向加密平台",
+      "new_information": "攻击行动后期转向加密交易平台和交易机器人，目标为私钥与助记词",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131678655885816141"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131678655885816141",
+          "passage_id": "t1",
+          "quote": "网络安全公司 Zscaler ThreatLabz 披露了一起真实攻击行动：中国黑客把 Cairn、Claude Code 和 DeepSeek 专用模型组合起来，在9月至11月期间，针对全球50多家机构发起攻击。"
+        },
+        {
+          "source_id": "2131678655885816141",
+          "passage_id": "t10",
+          "quote": "Zscaler 报告披露，攻击者后来还专门把目标转向加密货币交易平台和交易机器人。"
+        },
+        {
+          "source_id": "2131678655885816141",
+          "passage_id": "t11",
+          "quote": "甚至给 Agent 设置了瞄准20万 USDT级别资产的任务，要求寻找能够获取私钥、助记词的路径。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据《福布斯》，Google 已暂停与 Mercor 合作。Google 是 Mercor 最大客户之一，Mercor 估值 200 亿美元、年化收入 30 亿美元。知情人士称，此次暂停与 Mercor 中国业务的争议无关。",
+      "author": "MaxForAI",
+      "id": "2131684410466738458",
+      "sources": [
+        {
+          "id": "2131684410466738458",
+          "author": "MaxForAI",
+          "url": "https://x.com/MaxForAI/status/2131684410466738458",
+          "published_at": "Sat Dec 12 09:35:42 +0000 2026"
+        }
+      ],
+      "icon": "📉",
+      "resonance": false,
+      "event": "Google 暂停与 Mercor 合作",
+      "new_information": "最大客户之一暂停合作，及其估值与收入规模",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131684410466738458"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131684410466738458",
+          "passage_id": "t0",
+          "quote": "🚨突发：谷歌暂停与全球头部AI数据服务商Mercor的合作。"
+        },
+        {
+          "source_id": "2131684410466738458",
+          "passage_id": "t1",
+          "quote": "据《福布斯》独家报道，谷歌是Mercor最大的客户之一，而Mercor目前的估值已经达到200亿美元，年化收入达到30亿美元。"
+        },
+        {
+          "source_id": "2131684410466738458",
+          "passage_id": "t9",
+          "quote": "虽然有知情人士表示，谷歌暂停合作与Mercor的中国业务无关，但这两件事情接连发生，还是值得国内大模型公司警惕。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "0xHayyan 认为，尽管 PREDICT FDV 已从开盘 19 亿美元跌至 7.9 亿美元，Variational 凭收入不会以低于 15 亿美元 FDV 上线；他称其已赚 1530 万美元。",
+      "author": "0xHayyan",
+      "id": "2131391114410360900",
+      "sources": [
+        {
+          "id": "2131391114410360900",
+          "author": "0xHayyan",
+          "url": "https://x.com/0xHayyan/status/2131391114410360900",
+          "published_at": "Fri Dec 11 14:10:15 +0000 2026"
+        }
+      ],
+      "icon": "⚖️",
+      "resonance": false,
+      "event": "0xHayyan 对 Variational 上线 FDV 的判断",
+      "new_information": "作者以 PREDICT 的 FDV 走势和 Variational 收入为依据，判断其上线 FDV 下限",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131391114410360900"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131391114410360900",
+          "passage_id": "t0",
+          "quote": "Predict opened at a $1.9B FDV, traded around $1.4B for some time dropped to $790M FDV, and you think @variational_io, with all its metrics and revenue, will list below $1.5B FDV just because the market has tanked"
+        },
+        {
+          "source_id": "2131391114410360900",
+          "passage_id": "t2",
+          "quote": "Variational has made $15.3M. https://t.co/BfcY1Zsp9Q"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Base 上代币化股票上周成交 12.9 亿美元，为有记录以来第二高，已连续四周超 10 亿美元；近 80% 的成交发生在美股交易时段之外。",
+      "author": "BaseInsider_",
+      "id": "2131675446395998526",
+      "sources": [
+        {
+          "id": "2131675446395998526",
+          "author": "BaseInsider_",
+          "url": "https://x.com/BaseInsider_/status/2131675446395998526",
+          "published_at": "Sat Dec 12 09:00:05 +0000 2026"
+        }
+      ],
+      "icon": "📊",
+      "resonance": false,
+      "event": "Base 代币化股票周成交",
+      "new_information": "连续四周超 10 亿美元，近八成在美股交易时段外成交",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131675446395998526"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131675446395998526",
+          "passage_id": "t6",
+          "quote": "■ @base Nearly 80% of tokenized stock volume on Base happens outside US market hours."
+        },
+        {
+          "source_id": "2131675446395998526",
+          "passage_id": "t8",
+          "quote": "■ @base $1.29B in tokenized stock volume on Base last week, the second-biggest week on record. Four straight $1B weeks."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 Asset-Backed Alert 报道，特斯拉正筹备将 Robotaxi 的未来现金流打包为资产支持证券出售，做法类似其现有的汽车租赁证券化，以支持更大范围的 Robotaxi 服务扩张。",
+      "author": "CryptoTrix1",
+      "id": "2131702181300728037",
+      "sources": [
+        {
+          "id": "2131702181300728037",
+          "author": "CryptoTrix1",
+          "url": "https://x.com/CryptoTrix1/status/2131702181300728037",
+          "published_at": "Sat Dec 12 10:46:19 +0000 2026"
+        }
+      ],
+      "icon": "🚕",
+      "resonance": false,
+      "event": "特斯拉 Robotaxi 证券化融资",
+      "new_information": "据报正筹备以 Robotaxi 现金流发行 ABS",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131702181300728037"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131702181300728037",
+          "passage_id": "q0",
+          "quote": "Tesla is gearing up securitization plans for its expanding robotaxi business."
+        },
+        {
+          "source_id": "2131702181300728037",
+          "passage_id": "q1",
+          "quote": "Per Asset-Backed Alert (Green Street News, 11 Dec), financing is taking on new urgency as Tesla prepares to launch wider robotaxi service."
+        },
+        {
+          "source_id": "2131702181300728037",
+          "passage_id": "q2",
+          "quote": "Securitization would package robotaxi cash flows into bonds for investors, a funding path Tesla already uses for its car leases."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "黄仁勋 12 月 10 日接受众议院情报委员会闭门质询，焦点转向他在华私人设备可能泄露什么；他称未见入侵证据，但主席 Crawford 表示失望，Himes 称损害程度无从得知。",
+      "author": "hqinjarsy",
+      "id": "2131687654295269422",
+      "sources": [
+        {
+          "id": "2131687654295269422",
+          "author": "hqinjarsy",
+          "url": "https://x.com/hqinjarsy/status/2131687654295269422",
+          "published_at": "Sat Dec 12 09:48:36 +0000 2026"
+        }
+      ],
+      "icon": "🏛️",
+      "resonance": false,
+      "event": "黄仁勋接受众议院情报委员会质询",
+      "new_information": "质询焦点转向私人设备泄密，议员仍不满且称损害未知",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131687654295269422"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131687654295269422",
+          "passage_id": "t1",
+          "quote": "确实如果不仔细想，我都不记得他接受过几次质询了。所以我们先算一下，过去十天里，这是第三次。12月1日，众议院外交和中国两个委员会，关起门问了将近十二个小时；12月3日，参议院银行委员会，公开问了三个多小时；12月10日，众议院情报委员会，涉密，闭门，又是将近三个小时。"
+        },
+        {
+          "source_id": "2131687654295269422",
+          "passage_id": "t2",
+          "quote": "为什么又问？因为换了一个委员会，就换了一个问题。前两次问的，主要是芯片去了哪里，他说过的话靠不靠得住。情报委员会问的，是另一件事：他和Alice Huang的那段关系，他在中国用的私人手机和电脑，可能让别人看到了什么。从卖出去了什么，问到了被看到了什么。"
+        },
+        {
+          "source_id": "2131687654295269422",
+          "passage_id": "t3",
+          "quote": "这一次，他也改变了策略。开场黄仁勋就道歉，说那段关系是严重的个人错误，在安全上判断失当，“我本该更小心，对不起”。还有一句，我觉得是他三次里说得最好的：我没有看到设备被入侵的证据，可这不是标准。写参议院那场时我说，他每一句最后都落在请相信我上；这一次，没看到证据不能算数，可是他自己说的。这一点进步要给他记上。"
+        },
+        {
+          "source_id": "2131687654295269422",
+          "passage_id": "t4",
+          "quote": "那为什么还是没人满意？主席Crawford说，答案是拿到了，满不满意还要再看，有些问题他答不上来，很失望。Crenshaw说，本来希望出来的时候少担心一点，结果并没有。Bera问，一家程序这么松，甚至没有程序的公司，我们该信它吗？Himes说，这是一场反情报的灾难，造成了什么损害，我们根本不知道。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "被引推文称，STOP CSAM Act 已纳入 2027 年 NDAA 草案，或促使科技公司扫描私信与云端文件，包括加密内容；Vitalik 称强制后门提案在当前网络安全危机下更糟，应大幅减少数据收集。",
+      "author": "VitalikButerin",
+      "id": "2131663586212606177",
+      "sources": [
+        {
+          "id": "2131663586212606177",
+          "author": "VitalikButerin",
+          "url": "https://x.com/VitalikButerin/status/2131663586212606177",
+          "published_at": "Sat Dec 12 08:12:58 +0000 2026"
+        }
+      ],
+      "icon": "🔐",
+      "resonance": false,
+      "event": "STOP CSAM Act 纳入 NDAA 草案",
+      "new_information": "可能波及加密内容扫描的条款随国防法案推进，Vitalik 公开反对",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131663586212606177"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131663586212606177",
+          "passage_id": "t0",
+          "quote": "One reason why these mandatory backdoor proposals are an even more awful idea now than before is that we're currently going through a cybersecurity apocalypse, and lots of databases everywhere are getting hacked."
+        },
+        {
+          "source_id": "2131663586212606177",
+          "passage_id": "t1",
+          "quote": "We should be AGGRESSIVELY MINIMIZING ALL DATA COLLECTION, period."
+        },
+        {
+          "source_id": "2131663586212606177",
+          "passage_id": "q1",
+          "quote": "Congress has included the bipartisan STOP CSAM Act in the proposed 2027 National Defense Authorization Act. This is an annual military defense bill that historically almost always passes."
+        },
+        {
+          "source_id": "2131663586212606177",
+          "passage_id": "q3",
+          "quote": "The legislation increases the legal liability of tech companies in a way that could incentivize them to scan our private messages and photos as well as files stored in the cloud. Even those protected by encryption."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔴 立即关注",
+      "summary": "Ledger 要求立即把 Taproot 资金转入 Native SegWit（bc1q）账户；持有 Ordinals、Runes 者须先用 Xverse 等钱包转到新助记词，再转剩余 BTC，以免永久丢失。",
+      "author": "Ledger",
+      "id": "2131704205261914570",
+      "sources": [
+        {
+          "id": "2131704205261914570",
+          "author": "Ledger",
+          "url": "https://x.com/Ledger/status/2131704205261914570",
+          "published_at": "Sat Dec 12 10:54:22 +0000 2026"
+        }
+      ],
+      "icon": "🔐",
+      "resonance": false,
+      "event": "Ledger 官方明确铭文与 BTC 的迁移顺序",
+      "new_information": "Ledger 官方明确：先用支持 Ordinals 的钱包把铭文和 Runes 转到新助记词，再把剩余 BTC 转入 bc1q 账户。",
+      "urgency_reason": "Ledger 要求立即迁移，并警告操作顺序关系到铭文和 Runes 是否会永久丢失。",
+      "attention_source_ids": [
+        "2131704205261914570"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131704205261914570",
+          "passage_id": "t0",
+          "quote": "Move your Taproot funds now to a Native SegWit (bc1q) account, with a fee high enough for quick confirmation, and verify the address on your device screen. Do not use Taproot on the previous account again. If you have Ordinals, Inscriptions and Runes, move them with an Ordinals-aware wallet (such as Xverse) to a new seed first, then move the remaining BTC."
+        },
+        {
+          "source_id": "2131704205261914570",
+          "passage_id": "t1",
+          "quote": "This is crucial to ensure your Ordinals, Inscriptions and Runes are not lost permanently."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "据 sjbtc9 引述的统计，CoinW 新平台币 CWC 以 0.5U 发行，经济模型与旧币 CWT 高度相似；CWT 今年 7 月跌至约 0.09U 后下架。按各自总发行量计，CWC 发行时 FDV 约为 CWT 下架前的 44 倍。",
+      "author": "sjbtc9",
+      "id": "2131720817050599855",
+      "sources": [
+        {
+          "id": "2131720817050599855",
+          "author": "sjbtc9",
+          "url": "https://x.com/sjbtc9/status/2131720817050599855",
+          "published_at": "Sat Dec 12 12:00:22 +0000 2026"
+        }
+      ],
+      "icon": "🪙",
+      "resonance": false,
+      "event": "CoinW 新旧平台币估值对比",
+      "new_information": "引文统计显示，旧平台币曾大跌并下架，新币沿用相似机制，发行 FDV 约为旧币下架前的 44 倍。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131720817050599855"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131720817050599855",
+          "passage_id": "q2",
+          "quote": "宣发文案大致都是“首发平台币”“平台币稳”之类的内容。这次新平台币CWC的发行价是0.5U，稳不稳我不知道，但有些历史值得大家了解一下。"
+        },
+        {
+          "source_id": "2131720817050599855",
+          "passage_id": "q3",
+          "quote": "事实上，CoinW并非首次发行平台币。"
+        },
+        {
+          "source_id": "2131720817050599855",
+          "passage_id": "q4",
+          "quote": "很久以前就发行过一个平台币，叫作CWT（CoinW Token）。"
+        },
+        {
+          "source_id": "2131720817050599855",
+          "passage_id": "q5",
+          "quote": "2021年底币价在0.5U左右，2026年7月跌至0.09U附近后下架，较2021年底下跌约82%，较历史最高点下跌超过93%。"
+        },
+        {
+          "source_id": "2131720817050599855",
+          "passage_id": "q11",
+          "quote": "与如今新发行的平台币经济模型高度相似。"
+        },
+        {
+          "source_id": "2131720817050599855",
+          "passage_id": "q16",
+          "quote": "总发行量：2500万枚"
+        },
+        {
+          "source_id": "2131720817050599855",
+          "passage_id": "q18",
+          "quote": "下架前价格：约0.09U"
+        },
+        {
+          "source_id": "2131720817050599855",
+          "passage_id": "q20",
+          "quote": "总发行量：2亿枚"
+        },
+        {
+          "source_id": "2131720817050599855",
+          "passage_id": "q21",
+          "quote": "发行价格：0.5U"
+        },
+        {
+          "source_id": "2131720817050599855",
+          "passage_id": "q22",
+          "quote": "按照总发行量计算，新币发行时的完全稀释估值，约为老币下架前的44倍。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Arthur Hayes 披露，美联储重启 100 亿美元准备金管理购买后，他已将方向性风险敞口翻倍。其配置思路是用 UNI 和 HYPE 押注交易基础设施，用 ENA 押注 BTC 基差交易增长，并用 ZEC 获取对 BTC 波动更敏感的敞口。",
+      "author": "pranaycrypto",
+      "id": "2131715438874870266",
+      "sources": [
+        {
+          "id": "2131715438874870266",
+          "author": "pranaycrypto",
+          "url": "https://x.com/pranaycrypto/status/2131715438874870266",
+          "published_at": "Sat Dec 12 11:39:00 +0000 2026"
+        }
+      ],
+      "icon": "📊",
+      "resonance": false,
+      "event": "Arthur Hayes 加倍方向性敞口",
+      "new_information": "披露准备金管理购买重启后的实际加仓幅度，以及四种代币各自表达的判断。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131715438874870266"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131715438874870266",
+          "passage_id": "t0",
+          "quote": "Arthur Hayes isn't waiting for the bull market to return."
+        },
+        {
+          "source_id": "2131715438874870266",
+          "passage_id": "t1",
+          "quote": "He's already doubled his directional exposure after the Fed began its $10 billion reserve management purchases."
+        },
+        {
+          "source_id": "2131715438874870266",
+          "passage_id": "q0",
+          "quote": "My monetary religion is qty &gt; px. Fed restarted money printing aka RMP today with $10bn purchases."
+        },
+        {
+          "source_id": "2131715438874870266",
+          "passage_id": "q1",
+          "quote": "I doubled our directional risk:"
+        },
+        {
+          "source_id": "2131715438874870266",
+          "passage_id": "q2",
+          "quote": "UNI - tokenisation exec venue"
+        },
+        {
+          "source_id": "2131715438874870266",
+          "passage_id": "q3",
+          "quote": "HYPE - worlds global exchange"
+        },
+        {
+          "source_id": "2131715438874870266",
+          "passage_id": "q4",
+          "quote": "ENA - BTC basis growth"
+        },
+        {
+          "source_id": "2131715438874870266",
+          "passage_id": "q5",
+          "quote": "ZEC - high beta BTC"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "3Jane 首次要求出资人履约时，据 0xYond 复盘，约 90 万 USDC 的未履约义务进入拍卖，竞得者分得被罚没的保证金。作者建议，小额资金无需预先承诺出资，也可关注后续拍卖的 3% 奖励；单次结果还不能验证这一模式可持续。",
+      "author": "0xYond",
+      "id": "2131719553042493786",
+      "sources": [
+        {
+          "id": "2131719553042493786",
+          "author": "0xYond",
+          "url": "https://x.com/0xYond/status/2131719553042493786",
+          "published_at": "Sat Dec 12 11:55:21 +0000 2026"
+        }
+      ],
+      "icon": "🔨",
+      "resonance": false,
+      "event": "3Jane 首次出资履约拍卖",
+      "new_information": "首轮出现约 90 万 USDC 未履约义务，提供了不先承诺出资、只参与拍卖的路径。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131719553042493786"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131719553042493786",
+          "passage_id": "q0",
+          "quote": "3Jane has executed the first-ever cryptonative capital call"
+        },
+        {
+          "source_id": "2131719553042493786",
+          "passage_id": "t4",
+          "quote": "> 剩余的 899.6k USDC (~9.18%) 未履约义务被拍卖，总共罚没 25833.02 USDC + 348.85 USDT 保证金。参与拍卖的人赚走了这部分奖励，其中赚得最多的地址拿走了 $15558.41 奖励"
+        },
+        {
+          "source_id": "2131719553042493786",
+          "passage_id": "t5",
+          "quote": "只看一次 LCC 的履约还无法验证无抵押贷款的商业模式是否可持续，但至少可以看到两个 @3janexyz 的优势"
+        },
+        {
+          "source_id": "2131719553042493786",
+          "passage_id": "t7",
+          "quote": "2) 3% 的拍卖奖励真的太香了，就算只有 1wu 的闲置资金也能爽吃 300u 奖励。小资金不参与 LCC 也行，可以重点盯一下拍卖的机会"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Bitway 的 BTW 空投发在 Cosmos 网络。按一则节点运营者个案，63 万枚 BTW 按当时报价约值 290 万美元，但因不支持跨链而无法按该价格卖出；这笔金额是账面估值，不是已兑现的空投收益。",
+      "author": "ai_9684xtpa",
+      "id": "2131741323690721629",
+      "sources": [
+        {
+          "id": "2131741323690721629",
+          "author": "ai_9684xtpa",
+          "url": "https://x.com/ai_9684xtpa/status/2131741323690721629",
+          "published_at": "Sat Dec 12 13:21:52 +0000 2026"
+        }
+      ],
+      "icon": "🌉",
+      "resonance": false,
+      "event": "Bitway 空投受跨链限制",
+      "new_information": "节点空投的具体案例显示，Cosmos 上到账的 BTW 无法跨链兑现外部报价。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131741323690721629"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131741323690721629",
+          "passage_id": "t2",
+          "quote": "▶︎ 竟然真有 “活人” 拿到价值 290 万刀的空投"
+        },
+        {
+          "source_id": "2131741323690721629",
+          "passage_id": "t3",
+          "quote": "▶︎ 项目方竟然把空投发到了 Cosmos 网络且不支持跨链"
+        },
+        {
+          "source_id": "2131741323690721629",
+          "passage_id": "t5",
+          "quote": "空投 > 没法跨链卖出"
+        },
+        {
+          "source_id": "2131741323690721629",
+          "passage_id": "q0",
+          "quote": "Được airdrop 630K token BTW đã về ví khoảng 2.9 TRIỆU USD với giá hiện tại nhưng không bán được"
+        },
+        {
+          "source_id": "2131741323690721629",
+          "passage_id": "q3",
+          "quote": "Ông anh mình người Việt Nam được airdrop 630K token nhờ chạy node nó"
+        },
+        {
+          "source_id": "2131741323690721629",
+          "passage_id": "q4",
+          "quote": "Trị giá hiện tại khoảng 2,9 triệu USD nhưng team @BitwayOfficial nó không cho bridge về"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "UNI 30 天跌逾 40% 至约 3.7–3.8 美元，同期 Uniswap 手续费约 5718 万美元、协议收入约 747 万美元。Defi_Rocketeer 称不因下跌本身买入；若收入和销毁继续增长，他认为当前价格区间值得分批积累。",
+      "author": "Defi_Rocketeer",
+      "id": "2131672437125509598",
+      "sources": [
+        {
+          "id": "2131672437125509598",
+          "author": "Defi_Rocketeer",
+          "url": "https://x.com/Defi_Rocketeer/status/2131672437125509598",
+          "published_at": "Sat Dec 12 08:48:08 +0000 2026"
+        }
+      ],
+      "icon": "🦄",
+      "resonance": false,
+      "event": "UNI 分批买入的收入与销毁条件",
+      "new_information": "作者以收入和销毁量持续增长作为当前价位分批积累的条件。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131672437125509598"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131672437125509598",
+          "passage_id": "t1",
+          "quote": "$UNI is now around ~$3.7 - 3.8, down more than 40% in 30D."
+        },
+        {
+          "source_id": "2131672437125509598",
+          "passage_id": "t4",
+          "quote": ">> ~$57.18M fees / 30D"
+        },
+        {
+          "source_id": "2131672437125509598",
+          "passage_id": "t5",
+          "quote": ">> ~$7.47M protocol revenue / 30D"
+        },
+        {
+          "source_id": "2131672437125509598",
+          "passage_id": "t9",
+          "quote": "i'm not interested in $UNI just because it’s down 40%."
+        },
+        {
+          "source_id": "2131672437125509598",
+          "passage_id": "t11",
+          "quote": "if revenue and burns keep growing from here, the current price range is worth accumulating for me."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "said116dao 估算，Lighter 积分若持续到 1 月底每分约值 7.33 美元，2 月底 5.84 美元，3 月底 4.76 美元，未计 Live 积分故实际更低。他认为刷到 2 月底已近乎略低于市价买 LIT；若同样操作所得积分增加可继续刷。",
+      "author": "said116dao",
+      "id": "2131737974245052598",
+      "sources": [
+        {
+          "id": "2131737974245052598",
+          "author": "said116dao",
+          "url": "https://x.com/said116dao/status/2131737974245052598",
+          "published_at": "Sat Dec 12 13:08:33 +0000 2026"
+        }
+      ],
+      "icon": "🧮",
+      "resonance": false,
+      "event": "Lighter 积分价值的期限敏感性",
+      "new_information": "按活动结束月份估算每分价值，并以单位活动所得积分是否增加作为继续参与的条件。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131737974245052598"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131737974245052598",
+          "passage_id": "t1",
+          "quote": "Honestly, even until the end of February it’s not really that profitable anymore - you’re basically just buying $LIT a bit below market"
+        },
+        {
+          "source_id": "2131737974245052598",
+          "passage_id": "t3",
+          "quote": "January = $7.33 per point"
+        },
+        {
+          "source_id": "2131737974245052598",
+          "passage_id": "t4",
+          "quote": "February = $5.84 per point"
+        },
+        {
+          "source_id": "2131737974245052598",
+          "passage_id": "t5",
+          "quote": "March = $4.76 per point"
+        },
+        {
+          "source_id": "2131737974245052598",
+          "passage_id": "t6",
+          "quote": "(not counting Live points, so the real price is even lower)"
+        },
+        {
+          "source_id": "2131737974245052598",
+          "passage_id": "t8",
+          "quote": "Keep farming if you see that you’re getting more points for the same activity as before"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "PhyrexNi 称，BTC 每日新增抛售量从 12 月 3–5 日的 7 万至 9 万枚降至 11 日约 6900 枚。他倾向按 4 万至 5.5 万美元区间震荡看待并建议预留资金；超出其假设公允价约 5.5 万美元的上涨大概率是反弹，反转需先见美伊停战、油价与通胀回落及美联储停止加息。",
+      "author": "PhyrexNi",
+      "id": "2131647309448708363",
+      "sources": [
+        {
+          "id": "2131647309448708363",
+          "author": "PhyrexNi",
+          "url": "https://x.com/PhyrexNi/status/2131647309448708363",
+          "published_at": "Sat Dec 12 07:08:17 +0000 2026"
+        }
+      ],
+      "icon": "₿",
+      "resonance": false,
+      "event": "PhyrexNi 区分 BTC 反弹与反转",
+      "new_information": "以每日新增抛售量回落、区间判断和预留资金为框架，并给出有先后顺序的反转条件。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131647309448708363"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131647309448708363",
+          "passage_id": "t8",
+          "quote": "但，这只是可能性，而不是必然的。这也是为什么我会一直建议大家准备一些资金的原因，毕竟谁也不知道明天和以外，那个先来。"
+        },
+        {
+          "source_id": "2131647309448708363",
+          "passage_id": "t10",
+          "quote": "而现在已经知道，这种说法并不属实，而超跌的这部分还没有完全恢复，如果假设没有量子攻击这件事，BTC 的价格是 60,000 美元，那么叠加了美联储 12月 的鹰派发言以后，BTC 的公允价格假设是 55,000 美元（仅仅是假设），那么 Bitcoin 的反弹空间还有 8,000 美元。"
+        },
+        {
+          "source_id": "2131647309448708363",
+          "passage_id": "t12",
+          "quote": "所以我个人认可江老师说的未来一段时间未必会直线上涨，很有可能是震荡区间是 40,000 美元到 55,000 美元之间，当然再次到 40,000 美元我个人觉得无缘无故的也不容易，起码要有一个类似的“大型事件”。"
+        },
+        {
+          "source_id": "2131647309448708363",
+          "passage_id": "t13",
+          "quote": "这点我也很同意江老师说的，如果有新低一定是一个大事件的触发。毕竟从目前的数据来看，12月3日到5日每天增加 7 万到 9 万枚 BTC 的抛售，而到了 12月11日每天仅增加约 6,900 枚，投资者的情绪是在恢复的，甚至 ETF 的买入量都是在增加的。"
+        },
+        {
+          "source_id": "2131647309448708363",
+          "passage_id": "t14",
+          "quote": "所以目前在仍然满足前边说的三个条件的情况下，超过公允价值区间的上涨大概率都是反弹，而不是反转。"
+        },
+        {
+          "source_id": "2131647309448708363",
+          "passage_id": "t16",
+          "quote": "首先，就应该是美国和伊朗停战，霍尔木兹海峡开通，油价下降，通胀降低。"
+        },
+        {
+          "source_id": "2131647309448708363",
+          "passage_id": "t17",
+          "quote": "其次，美联储结束加息，重新进入暂停加息，在暂停加息的时间中通胀仍然下降，市场开始有降息的预期，美联储的点阵图开始出现降息的预期。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "f2pool 称，联合创始人 bitfish 的 AI agent 已抢在攻击者之前，从高风险地址转出约 3760 万美元的 KAS。这批资金尚待归还，原持有人可按公告联系并验证归属。",
+      "author": "f2pool",
+      "id": "2131754969875583244",
+      "sources": [
+        {
+          "id": "2131754969875583244",
+          "author": "f2pool",
+          "url": "https://x.com/f2pool/status/2131754969875583244",
+          "published_at": "Sat Dec 12 14:16:05 +0000 2026"
+        }
+      ],
+      "icon": "🛟",
+      "resonance": false,
+      "event": "f2pool 披露高风险地址 KAS 转移",
+      "new_information": "约 3760 万美元的 KAS 据称已转出，持有人可验证归属后认领。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131754969875583244"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131754969875583244",
+          "passage_id": "t0",
+          "quote": "Our co-founder @bitfish’s AI agent just got ~$37.6M in $KAS out of high-risk addresses before attackers could."
+        },
+        {
+          "source_id": "2131754969875583244",
+          "passage_id": "t1",
+          "quote": "The funds are safe and waiting for their owners. Please email hello@unlost.money to verify and reclaim them."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "美联储资本新规所对应的 1.17 万亿美元，是银行将释放的资本全部用于放贷时的理论上限，不是贷款预测。规则自 2028 年 1 月才生效，银行也可选择回购或分红。",
+      "author": "qinbafrank",
+      "id": "2131755443378872612",
+      "sources": [
+        {
+          "id": "2131755443378872612",
+          "author": "qinbafrank",
+          "url": "https://x.com/qinbafrank/status/2131755443378872612",
+          "published_at": "Sat Dec 12 14:17:58 +0000 2026"
+        }
+      ],
+      "icon": "🏦",
+      "resonance": false,
+      "event": "美联储资本新规的放贷上限",
+      "new_information": "区分 1.17 万亿美元理论放贷容量与实际投放，并给出生效时间和资金的其他去向。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131755443378872612"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131755443378872612",
+          "passage_id": "t8",
+          "quote": "4、最终美联储规则文档中有“上限”估算，若释放资本全部用于新贷款，理论上最高可达约1.17万亿美元（约占美国商业银行贷款余额9%），分住宅房地产、企业贷等，但官方文档也明确说是上限且为强假设。"
+        },
+        {
+          "source_id": "2131755443378872612",
+          "passage_id": "t13",
+          "quote": "规则2028年才生效，过渡期较长，而且1.17万亿是“容量/上限”，如前面聊到美联储目的优先是促贷、支撑债市，但这是引导性而非强制性，银行也可能优先回购/分红或高收益业务。"
+        },
+        {
+          "source_id": "2131755443378872612",
+          "passage_id": "q5",
+          "quote": "两份规则都从2028年1月1日起生效，部分条款分年过渡。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Spark 拟一次性销毁国库中此前已回购的约 2.038 亿枚 SPK，占总供应量 2.04%。这批库存的销毁仍需 12 月 17 日另行表决，获批后预计于 12 月 21 日执行。",
+      "author": "oragnes",
+      "id": "2131739634883555721",
+      "sources": [
+        {
+          "id": "2131739634883555721",
+          "author": "oragnes",
+          "url": "https://x.com/oragnes/status/2131739634883555721",
+          "published_at": "Sat Dec 12 13:15:09 +0000 2026"
+        }
+      ],
+      "icon": "🔥",
+      "resonance": false,
+      "event": "Spark 拟销毁历史回购库存",
+      "new_information": "单列国库存量销毁的规模、后续表决日与预计执行日，区别于已生效的质押奖励。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131739634883555721"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131739634883555721",
+          "passage_id": "t14",
+          "quote": "Spark 将一次性销毁此前累计回购、存放在国库中的 203,814,464 枚 SPK。"
+        },
+        {
+          "source_id": "2131739634883555721",
+          "passage_id": "t15",
+          "quote": "这相当于总供应量的 2.04%，按照目前流通量计算，约占 5.8%。"
+        },
+        {
+          "source_id": "2131739634883555721",
+          "passage_id": "t43",
+          "quote": "SAEP-27 已经通过治理投票，新的质押奖励机制已经开始执行。历史回购库存的 203.8M SPK 销毁则预计在 12 月 21 日进行，仍需 12 月 17 日的后续治理批准。"
+        },
+        {
+          "source_id": "2131739634883555721",
+          "passage_id": "q10",
+          "quote": "The permanent burn of 203.8M previously repurchased SPK is expected to take place on December 21, subject to governance approval on December 17."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据《华尔街日报》，SoftBank 在 9 月底完成对数据中心公司 SkyVault 的收购后，又将其卖回创始人。报道指原因是担心其与 Megaspeed 前高管 Alice Huang 有关联；SoftBank 给出的解释是业务方向不符。",
+      "author": "ViewsOfChris",
+      "id": "2131723491250430395",
+      "sources": [
+        {
+          "id": "2131723491250430395",
+          "author": "ViewsOfChris",
+          "url": "https://x.com/ViewsOfChris/status/2131723491250430395",
+          "published_at": "Sat Dec 12 12:11:00 +0000 2026"
+        }
+      ],
+      "icon": "🖥️",
+      "resonance": false,
+      "event": "SoftBank 撤出 SkyVault",
+      "new_information": "披露已交割的收购被撤回，并区分报道所述关联疑虑与公司的退出解释。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131723491250430395"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131723491250430395",
+          "passage_id": "t2",
+          "quote": "华尔街日报挖出来一件事：软银今年秋天买下一家台湾的数据中心初创公司SkyVault，9月30号才交割，没过多久，又卖回给了几位创办人。"
+        },
+        {
+          "source_id": "2131723491250430395",
+          "passage_id": "t3",
+          "quote": "原因是担心这家公司跟Alice Huang有关系。"
+        },
+        {
+          "source_id": "2131723491250430395",
+          "passage_id": "t12",
+          "quote": "软银的说法很短：投了几个月，已经全部退出，业务方向对不上，不再一起做数据中心。"
+        },
+        {
+          "source_id": "2131723491250430395",
+          "passage_id": "q0",
+          "quote": "Scoop: SoftBank bought SkyVault—a company Nvidia CEO Jensen Huang promoted—then abruptly sold it over fears the firm had links to former Megaspeed exec Alice Huang."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 Jeff Yan 访谈，NYSE 母公司 ICE 与 Hyperliquid 最大的 HIP-3 部署方计划在美国建立受监管的 Hyperliquid 永续合约市场；Yan 视其为引入美国新一代交易者上链的途径。",
+      "author": "PDmytriiev",
+      "id": "2131696282230034649",
+      "sources": [
+        {
+          "id": "2131696282230034649",
+          "author": "PDmytriiev",
+          "url": "https://x.com/PDmytriiev/status/2131696282230034649",
+          "published_at": "Sat Dec 12 10:22:53 +0000 2026"
+        }
+      ],
+      "icon": "🏛️",
+      "resonance": false,
+      "event": "ICE 与最大 HIP-3 部署方拟建美国永续市场",
+      "new_information": "ICE 与最大 HIP-3 部署方计划在美国建立基于 Hyperliquid 的受监管永续市场，目前仍是计划。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131696282230034649"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131696282230034649",
+          "passage_id": "t0",
+          "quote": "Jeff Yan's @chameleon_jeff chat with Tushar Jain @tushar_jain of Multicoin is one of the clearest explanations yet of why @HyperliquidX was built the way it was, and where it goes after perps, spot and prediction markets."
+        },
+        {
+          "source_id": "2131696282230034649",
+          "passage_id": "t5",
+          "quote": "→ ICE x https://t.co/R2EJD2DK7P: The NYSE owner and the largest HIP-3 deployer plan a regulated US market for Hyperliquid-based perps. Jeff sees this as the way to bring the next generation of American traders on-chain."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "何一称，Binance 本轮钱包整理的资金已全部打散转入此前公示的冷存储地址群，过渡地址余额已清零。钱包整理将分批继续；抗量子化是并行推进的长期工程，进展以官方公告为准。",
+      "author": "wublockchain12",
+      "id": "2131709199361138801",
+      "sources": [
+        {
+          "id": "2131709199361138801",
+          "author": "wublockchain12",
+          "url": "https://x.com/wublockchain12/status/2131709199361138801",
+          "published_at": "Sat Dec 12 11:14:13 +0000 2026"
+        }
+      ],
+      "icon": "🔎",
+      "resonance": false,
+      "event": "Binance 说明本轮钱包资金去向",
+      "new_information": "披露资金已进入公示冷存储、过渡地址已清零，并说明钱包整理与抗量子工程并行推进。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131709199361138801"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131709199361138801",
+          "passage_id": "t0",
+          "quote": "针对近期市场关注币安链上资金转移的讨论，币安联合创始人何一发文回应称，币安正在进行分阶段的钱包体系整理，本轮资金经由调度环节已全部打散转入此前公示的冷存储地址群，相关过渡地址余额已清零，所有链上数据均公开可查。她表示，钱包整理将按既定批次分批持续推进，而抗量子化属于长期体系化工程，正与此并行开展，对于同行的过度解读表示理解但不认同，具体进展以官方公告为准。https://t.co/Dj6at9OO20"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Multicoin Capital 领投 Proto 500 万美元种子轮。这家 Solana 预测市场提供最高 10 倍杠杆的企业指标数值型合约，计划 2027 年 2 月公开上线，不对美加用户开放。",
+      "author": "ManoppoMarco",
+      "id": "2131750972921929806",
+      "sources": [
+        {
+          "id": "2131750972921929806",
+          "author": "ManoppoMarco",
+          "url": "https://x.com/ManoppoMarco/status/2131750972921929806",
+          "published_at": "Sat Dec 12 14:00:12 +0000 2026"
+        }
+      ],
+      "icon": "🎯",
+      "resonance": false,
+      "event": "Proto 为企业指标预测市场融资",
+      "new_information": "披露领投方、融资额、数值型合约设计及公开上线计划。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131750972921929806"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131750972921929806",
+          "passage_id": "t0",
+          "quote": "Multicoin Capital led a $5M seed round into Proto, a Solana prediction market offering up to 10x leverage on company metrics like Nvidia’s data center revenue, betting that scalar KPI trading can fill gaps that Kalshi and Polymarket’s binary markets leave open."
+        },
+        {
+          "source_id": "2131750972921929806",
+          "passage_id": "t3",
+          "quote": "> Valuation was undisclosed, and funds will cover smart contract audits and trader growth ahead of a February 2027 public launch."
+        },
+        {
+          "source_id": "2131750972921929806",
+          "passage_id": "t5",
+          "quote": "> The platform excludes US and Canadian users, has 7,000+ traders on its waitlist and runs with just four full-time staff."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 Rekt 复盘，Hydration 损失 223 万美元。一名签名者似乎以唯一可添加价格源的 nobody 地址行事；有人随后添加价格源、伪造 SPY 高价，用少量 SPY 抵押借款。",
+      "author": "RektHQ",
+      "id": "2131424947621011829",
+      "sources": [
+        {
+          "id": "2131424947621011829",
+          "author": "RektHQ",
+          "url": "https://x.com/RektHQ/status/2131424947621011829",
+          "published_at": "Fri Dec 11 16:24:42 +0000 2026"
+        }
+      ],
+      "icon": "🛡️",
+      "resonance": false,
+      "event": "Hydration 价格源被添加后遭借空",
+      "new_information": "给出损失规模，以及签名者似乎冒用唯一价格源管理地址后的伪造报价借款过程。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131424947621011829"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131424947621011829",
+          "passage_id": "t0",
+          "quote": "$2.23M left @hydration_net after a signer appeared to act as its \"nobody\" address, the only one allowed to add price sources. Someone added one, faked a huge SPY price, put in a sliver of SPY as collateral, &amp; borrowed."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "CoinGecko 研究显示，追踪同一股票、由不同发行方发行的代币，价格差异的中位数为 0.04%–0.13%。IxsFinance 指出，报价已经很接近，但持有人取得的权利仍取决于发行结构。",
+      "author": "IxsFinance",
+      "id": "2131707887625855070",
+      "sources": [
+        {
+          "id": "2131707887625855070",
+          "author": "IxsFinance",
+          "url": "https://x.com/IxsFinance/status/2131707887625855070",
+          "published_at": "Sat Dec 12 11:09:00 +0000 2026"
+        }
+      ],
+      "icon": "⚖️",
+      "resonance": false,
+      "event": "同股代币的跨发行方价差",
+      "new_information": "量化同一股票不同代币之间的价差，并指出价格接近不等于持有人权利一致。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131707887625855070"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131707887625855070",
+          "passage_id": "t1",
+          "quote": "but the line that matters most in @coingecko's RWA Outlook 2027: tokens of the same stock from different issuers trade a median 0.04% to 0.13% apart."
+        },
+        {
+          "source_id": "2131707887625855070",
+          "passage_id": "t2",
+          "quote": "same price. different rights."
+        },
+        {
+          "source_id": "2131707887625855070",
+          "passage_id": "t3",
+          "quote": "once price converges, the wrapper is the product."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "GPT-6.3 Astra 已在 GitHub Copilot 正式开放。GitHub 初测显示，它在终端任务中用更少的 token 和步骤达到或超过 6.2 Astra 的表现；代码审查中发现的真实问题接近 6.1 Sol 的两倍。",
+      "author": "github",
+      "id": "2131552150849536035",
+      "sources": [
+        {
+          "id": "2131552150849536035",
+          "author": "github",
+          "url": "https://x.com/github/status/2131552150849536035",
+          "published_at": "Sat Dec 12 00:50:09 +0000 2026"
+        }
+      ],
+      "icon": "💻",
+      "resonance": false,
+      "event": "GitHub Copilot 正式接入 Astra",
+      "new_information": "新增 Copilot 实际使用入口，并分别给出终端任务效率与代码审查的对照结果。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131552150849536035"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131552150849536035",
+          "passage_id": "t0",
+          "quote": "GPT-6.3 Astra from @OpenAIDevs is now generally available in GitHub Copilot. 🚀"
+        },
+        {
+          "source_id": "2131552150849536035",
+          "passage_id": "t1",
+          "quote": "In early testing, GPT-6.3 Astra solved terminal tasks at the same level as or better than GPT-6.2 Astra while using significantly fewer tokens and steps. In code review, it caught nearly twice as many real issues as GPT-6.1 Sol."
+        },
+        {
+          "source_id": "2131552150849536035",
+          "passage_id": "t2",
+          "quote": "Try it for agentic coding, long-running tasks, and terminal work. Now available in the Copilot app, CLI, and @code."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据《纽约时报》和 CNN 报道，Netflix 击败 Fox，取得 2030 年和 2034 年两届男足世界杯的美国独家转播权，交易金额据报超过 35 亿美元。",
+      "author": "nytimes",
+      "id": "2131457522162630766",
+      "sources": [
+        {
+          "id": "2131457522162630766",
+          "author": "nytimes",
+          "url": "https://x.com/nytimes/status/2131457522162630766",
+          "published_at": "Fri Dec 11 18:34:08 +0000 2026"
+        },
+        {
+          "id": "2131463720815464876",
+          "author": "cnnbrk",
+          "url": "https://x.com/cnnbrk/status/2131463720815464876",
+          "published_at": "Fri Dec 11 18:58:46 +0000 2026"
+        }
+      ],
+      "icon": "🎬",
+      "resonance": false,
+      "event": "Netflix 据报取得两届世界杯美国版权",
+      "new_information": "披露两届赛事美国独家转播权归属、竞争对手及交易金额下限。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131457522162630766",
+        "2131463720815464876"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131457522162630766",
+          "passage_id": "t0",
+          "quote": "Breaking News: Netflix is said to have won the sole U.S. rights for the 2030 and 2034 men’s World Cups, in a deal worth more than $3.5 billion. https://t.co/9VKv623saE"
+        },
+        {
+          "source_id": "2131463720815464876",
+          "passage_id": "t0",
+          "quote": "The Men's World Cup will shift to streaming in 2030 and 2034 after Netflix beats Fox out for the US rights in deal worth billions. https://t.co/1bYgxw4JeO https://t.co/y0YupnNimp"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "runes_leo 用 18 个日常请求对照精简前后的 Codex Skill，模型主动调用技能的题数从 13 降到 7，未测最终质量或成本。他建议保留当初出错的题目，升级模型后先不加载旧规则再测，决定哪些规则可以停用。",
+      "author": "runes_leo",
+      "id": "2131708139926167658",
+      "sources": [
+        {
+          "id": "2131708139926167658",
+          "author": "runes_leo",
+          "url": "https://x.com/runes_leo/status/2131708139926167658",
+          "published_at": "Sat Dec 12 11:10:00 +0000 2026"
+        }
+      ],
+      "icon": "🧪",
+      "resonance": false,
+      "event": "Codex 旧 Skill 的停用测试",
+      "new_information": "用对照测试区分调用次数与实际质量，并提出用原始错题复测旧规则是否必要。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131708139926167658"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131708139926167658",
+          "passage_id": "t1",
+          "quote": "今天我让它把 Codex 里能看到的 435 个 Skill 入口翻了一遍，专门找那些可能在帮倒忙的规矩。"
+        },
+        {
+          "source_id": "2131708139926167658",
+          "passage_id": "t41",
+          "quote": "我让 AI 拿 18 个日常请求做了个小型对照测试。"
+        },
+        {
+          "source_id": "2131708139926167658",
+          "passage_id": "t42",
+          "quote": "分别在独立的新对话里提供整理前后的技能片段，观察它会选择什么方法、给出什么回答。前 10 道题还额外加了一组，完全不提供候选技能。"
+        },
+        {
+          "source_id": "2131708139926167658",
+          "passage_id": "t51",
+          "quote": "最终，18 道题里主动选用技能的从 13 道降到了 7 道。"
+        },
+        {
+          "source_id": "2131708139926167658",
+          "passage_id": "t53",
+          "quote": "当然，这个小测试只观察了方法选择和第一步，没有测实际耗时、成本和最终成品质量。少调用几次 Skill 本身也不代表能力提升。"
+        },
+        {
+          "source_id": "2131708139926167658",
+          "passage_id": "t74",
+          "quote": "每次因为 AI 犯错而写一个 Skill，都把当初它做错的那道题一起存下来。"
+        },
+        {
+          "source_id": "2131708139926167658",
+          "passage_id": "t75",
+          "quote": "等下一代模型发布，先不加载这个 Skill，把原题和几道类似的题重新考它一遍。"
+        },
+        {
+          "source_id": "2131708139926167658",
+          "passage_id": "t76",
+          "quote": "如果它自己已经能稳定做好，这条规则就可以退休了。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 CoinPostToday，Bitwise 现货 NEAR ETF 持仓从 11 月 30 日约 1991 万枚增至 12 月 9 日约 2720 万枚，增幅 36.66%；其中 99.81% 用于质押。",
+      "author": "CoinPostToday",
+      "id": "2131598909898174718",
+      "sources": [
+        {
+          "id": "2131598909898174718",
+          "author": "CoinPostToday",
+          "url": "https://x.com/CoinPostToday/status/2131598909898174718",
+          "published_at": "Sat Dec 12 03:55:57 +0000 2026"
+        }
+      ],
+      "icon": "📦",
+      "resonance": false,
+      "event": "Bitwise 现货 NEAR ETF 持仓增长",
+      "new_information": "九天内持仓增长 36.66%，且几乎全部用于质押。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131598909898174718"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131598909898174718",
+          "passage_id": "t0",
+          "quote": "🚨BREAKING: Bitwise's (@BitwiseInvest) spot NEAR ETF has expanded its holdings to 27,204,409.15 $NEAR as of December 9, marking a 36.66% increase from 19,905,479.51 NEAR recorded on November 30."
+        },
+        {
+          "source_id": "2131598909898174718",
+          "passage_id": "t2",
+          "quote": "Notably, the ETF stakes 99.81% of its total NEAR holdings, while the accumulation reflects increasing exposure to NEAR Protocol (@NEARProtocol)."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "据 DhruTech，分配给 Lighter 团队和投资者的 5 亿枚 LIT 将从 12 月 27 日起分期解锁。作者估算，每年约解锁 1.66 亿枚，而按现有速度，回购每年约能吸收 2900 万枚；回购规则由公司决定，持币人没有表决权。",
+      "author": "DhruTech",
+      "id": "2131788674664951887",
+      "sources": [
+        {
+          "id": "2131788674664951887",
+          "author": "DhruTech",
+          "url": "https://x.com/DhruTech/status/2131788674664951887",
+          "published_at": "Sat Dec 12 16:30:01 +0000 2026"
+        }
+      ],
+      "icon": "🪙",
+      "resonance": false,
+      "event": "Lighter 的 LIT 解锁量与回购量对比",
+      "new_information": "给出团队和投资者份额的解锁起点，并对比年度解锁量与按现有速度可回购的数量。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131788674664951887"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131788674664951887",
+          "passage_id": "t35",
+          "quote": "− The team's and investors' 500M LIT start vesting on Dec 27, 2.1× today's circulating supply: about 166M LIT a year, against about 29M a year that buybacks absorb."
+        },
+        {
+          "source_id": "2131788674664951887",
+          "passage_id": "t42",
+          "quote": "− One company runs the exchange, holds the unreleased LIT and sets the buyback rule, and LIT holders have no vote."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "据社区转述的市场观察，reUSD 的每日即时赎回额度为 3290 万美元，已连续三天用满，12 月 12 日重置后约 40 分钟就几乎耗尽。二级市场也变浅：前一天 Fluid 池还能承接 1000 万枚 reUSD，当天同等规模卖单约只能成交 700 万枚。",
+      "author": "Web3Daoge1",
+      "id": "2131779657330765870",
+      "sources": [
+        {
+          "id": "2131779657330765870",
+          "author": "Web3Daoge1",
+          "url": "https://x.com/Web3Daoge1/status/2131779657330765870",
+          "published_at": "Sat Dec 12 15:54:11 +0000 2026"
+        }
+      ],
+      "icon": "💧",
+      "resonance": false,
+      "event": "reUSD 快赎额度与二级退出深度收紧",
+      "new_information": "连续三天用满后披露了当日快赎耗时，以及相同卖单规模的成交深度变化。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131779657330765870"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131779657330765870",
+          "passage_id": "t11",
+          "quote": "📌 话题 3：reUSD 快赎额度连续三天用满，当天重置后约 40 分钟就几乎耗尽"
+        },
+        {
+          "source_id": "2131779657330765870",
+          "passage_id": "t12",
+          "quote": "据群内转发的市场观察，reUSD 每日即时赎回上限为 3,290 万美元，当时可用于快赎的资金约剩 3,430 万美元。若下一轮再用满且没有资金补入，才会降至约 140 万美元。错过快赎后，二级市场也更难承接大单：同一观察称，前一天 Fluid 池还能承接 1,000 万 reUSD，当天同样规模已无法全部成交，约 700 万能成交。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "一位自称约 40% 持仓为 IREN 的投资者仍在增持股票，但不再用期权猜底。他关注 Horizon 后续机房的投产进度和扩建融资条款：据他转述，公司上次更新时仍在为 2027 财年扩建筹措约 60 亿美元；若反复延期或融资条件明显恶化，他会重估持仓。",
+      "author": "MikaelIsra41374",
+      "id": "2131743719065850221",
+      "sources": [
+        {
+          "id": "2131743719065850221",
+          "author": "MikaelIsra41374",
+          "url": "https://x.com/MikaelIsra41374/status/2131743719065850221",
+          "published_at": "Sat Dec 12 13:31:23 +0000 2026"
+        }
+      ],
+      "icon": "🏗️",
+      "resonance": false,
+      "event": "IREN 持有人的加仓方式与重估条件",
+      "new_information": "持有人区分继续买股与停止期权抄底，并给出投产和融资两项重估条件。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131743719065850221"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131743719065850221",
+          "passage_id": "t0",
+          "quote": "$IREN is about 40% of my holdings. I know it’s a big allocation. I owned it last year and wish I hadn’t sold. My average cost was $41 at the start of the fall. It’s now below $23. The 10–12% down days still hurt, and even with modest margin I’ve had to keep a close eye on it."
+        },
+        {
+          "source_id": "2131743719065850221",
+          "passage_id": "t1",
+          "quote": "I thought I’d spotted the bottom a few times and bought call options. That cost me more than it should have. I’m leaving the long-dated calls I still have alone, but I’m done trying to time the bottom with options. As for the shares, I’m still adding. I don’t plan to sell any before $100, and I intend to keep a meaningful stake even after that."
+        },
+        {
+          "source_id": "2131743719065850221",
+          "passage_id": "t6",
+          "quote": "Horizon 1 is in service for Microsoft. I’m hoping Horizon 2 comes online early in January, with 3 and 4 following in February. That’s my own timeline. As we all know, management is targeting an annualized revenue run rate of more than $4 billion early next year. Every delay pushes revenue out while costs keep running. That’s what I’m watching most closely."
+        },
+        {
+          "source_id": "2131743719065850221",
+          "passage_id": "t9",
+          "quote": "Nscale’s pause shows how much financing matters. At its last update, IREN was still looking to line up roughly $6B for its broader FY27 buildout. Owning the sites gives them more room to phase expansion, but the terms matter. I read Jensen’s comments about retaining ownership of systems supplied to regional cloud providers as mainly about export controls. I"
+        },
+        {
+          "source_id": "2131743719065850221",
+          "passage_id": "t13",
+          "quote": "I don’t need Dan Roberts to talk up the stock. I’d rather hear from him when there’s something concrete to report. Repeated delays or materially worse financing would make me revisit the thesis."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Grayscale 宣布，其 Hyperliquid Staking ETF（HYPG）已开放实物申购：符合资格的持有人可直接用 HYPE 代币换取该产品的份额。",
+      "author": "Grayscale",
+      "id": "2131766357788336395",
+      "sources": [
+        {
+          "id": "2131766357788336395",
+          "author": "Grayscale",
+          "url": "https://x.com/Grayscale/status/2131766357788336395",
+          "published_at": "Sat Dec 12 15:01:20 +0000 2026"
+        }
+      ],
+      "icon": "🔄",
+      "resonance": false,
+      "event": "Grayscale HYPG 开放实物申购",
+      "new_information": "符合资格的持有人已有以 HYPE 换取 HYPG 份额的渠道。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131766357788336395"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131766357788336395",
+          "passage_id": "t1",
+          "quote": "$HYPG, the Grayscale Hyperliquid Staking ETF, is now available for in-kind. Eligible $HYPE holders can exchange their tokens for ETP shares."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "JesusMartinez 的 Bittensor 仓位几乎都配在 TAO Root，而非子网。他估算 TAO 补贴约为子网回购额的 3.8 倍，资金仍偏向 Root；他打算等这一趋势逆转再加大 dTAO 配置，而不是仅凭子网启动回购就买入。",
+      "author": "JesusMartinez",
+      "id": "2131772313972469794",
+      "sources": [
+        {
+          "id": "2131772313972469794",
+          "author": "JesusMartinez",
+          "url": "https://x.com/JesusMartinez/status/2131772313972469794",
+          "published_at": "Sat Dec 12 15:25:00 +0000 2026"
+        }
+      ],
+      "icon": "🌐",
+      "resonance": false,
+      "event": "Bittensor 的 Root 与子网配置策略",
+      "new_information": "以补贴和回购的规模差解释实际仓位，并给出转向 dTAO 的条件。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131772313972469794"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131772313972469794",
+          "passage_id": "t0",
+          "quote": "These 2 charts explain why I'm almost fully allocated onto $TAO root & not subnets"
+        },
+        {
+          "source_id": "2131772313972469794",
+          "passage_id": "t1",
+          "quote": "The ecosystem has been bleeding into root since the Templar drama & hasn't recovered since"
+        },
+        {
+          "source_id": "2131772313972469794",
+          "passage_id": "t2",
+          "quote": "While it's great we have buyback metas etc. they won't matter until they truly offset the subsidies from TAO (Which currently they don't by a factor of about 3.8X)"
+        },
+        {
+          "source_id": "2131772313972469794",
+          "passage_id": "t6",
+          "quote": "Until then being mostly allocated into Root is smart considering the ecosystem trend has supported that notion for months now"
+        },
+        {
+          "source_id": "2131772313972469794",
+          "passage_id": "t8",
+          "quote": "Just understand when the trend turns I will allocate more aggressively into dTAO"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Aave 借款人可在 Base 上通过 Rates Exchange 预付固定金额，换取随借款利率变动的款项，不必为对冲利息而重新融资。原贷款仍按浮动利率计息，抵押仓位也仍可能被清算。",
+      "author": "DefiantNews",
+      "id": "2131816104679063963",
+      "sources": [
+        {
+          "id": "2131816104679063963",
+          "author": "DefiantNews",
+          "url": "https://x.com/DefiantNews/status/2131816104679063963",
+          "published_at": "Sat Dec 12 18:19:01 +0000 2026"
+        }
+      ],
+      "icon": "🛡️",
+      "resonance": false,
+      "event": "Rates Exchange 的借款利率对冲机制",
+      "new_information": "补充互换如何付款、为何无需再融资，以及对冲并不消除清算风险。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131816104679063963"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131816104679063963",
+          "passage_id": "t0",
+          "quote": "RATES EXCHANGE LAUNCHES A SWAP ON @base SO @aave BORROWERS CAN HEDGE INTEREST COSTS WITHOUT REFINANCING"
+        },
+        {
+          "source_id": "2131816104679063963",
+          "passage_id": "t1",
+          "quote": "Borrowers pay a fixed amount upfront for payments that track the borrow rate. The loan stays variable and can still be liquidated."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "LlamaLend 的 sUSG 市场上线两天，frxUSD 存款接近 20 万美元，利用率为 77%。Tangent 按 sUSG 当时约 10% 的收益率和最高 95% 的贷款价值比估算，循环抵押策略最高约 67% APY；这不是单纯出借 frxUSD 的收益率。",
+      "author": "Tangent_fi",
+      "id": "2131817740650283285",
+      "sources": [
+        {
+          "id": "2131817740650283285",
+          "author": "Tangent_fi",
+          "url": "https://x.com/Tangent_fi/status/2131817740650283285",
+          "published_at": "Sat Dec 12 18:25:31 +0000 2026"
+        }
+      ],
+      "icon": "🔁",
+      "resonance": false,
+      "event": "LlamaLend 的 sUSG 循环抵押收益测算",
+      "new_information": "给出上线后的利用率，并区分加杠杆的测算收益与出借人的利率。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131817740650283285"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131817740650283285",
+          "passage_id": "t0",
+          "quote": "After two days, $frxUSD deposits have almost reached $200k, and the current utilization sits at 77%."
+        },
+        {
+          "source_id": "2131817740650283285",
+          "passage_id": "t1",
+          "quote": "With a max LTV of 95%, loopers can earn up to ~67% APY, as $sUSG currently yields ~10%."
+        },
+        {
+          "source_id": "2131817740650283285",
+          "passage_id": "q0",
+          "quote": "The $sUSG market is live on @llamalend!"
+        },
+        {
+          "source_id": "2131817740650283285",
+          "passage_id": "q1",
+          "quote": "You can now lend $frxUSD and earn up to 74% APR via @StakeDAOHQ."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "SynapseProtocol 用 BTC 期权说明何时卖出跨式组合：若判断隐含波动率明显偏高，同时卖出行权价 5 万美元的看涨和看跌期权。示例共收 7082 美元权利金，到期盈亏平衡点为 42918 和 57082 美元；其风控规则是获利达权利金的 25%–40% 时止盈，或改为铁蝶式组合限制尾部损失。",
+      "author": "SynapseProtocol",
+      "id": "2131812002439864379",
+      "sources": [
+        {
+          "id": "2131812002439864379",
+          "author": "SynapseProtocol",
+          "url": "https://x.com/SynapseProtocol/status/2131812002439864379",
+          "published_at": "Sat Dec 12 18:02:43 +0000 2026"
+        },
+        {
+          "id": "2131812003777802559",
+          "author": "SynapseProtocol",
+          "url": "https://x.com/SynapseProtocol/status/2131812003777802559",
+          "published_at": "Sat Dec 12 18:02:43 +0000 2026"
+        }
+      ],
+      "icon": "🦋",
+      "resonance": false,
+      "event": "BTC 卖出跨式期权的盈亏与风控",
+      "new_information": "用同一行权价示例给出双侧盈亏平衡点，并明确止盈及限制尾部风险的方法。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131812002439864379"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131812002439864379",
+          "passage_id": "t0",
+          "quote": "4/ BTC Example ($50k)"
+        },
+        {
+          "source_id": "2131812002439864379",
+          "passage_id": "t1",
+          "quote": "Sell 1× $50k C @ $3,541 + Sell 1× $50k P @ $3,541"
+        },
+        {
+          "source_id": "2131812002439864379",
+          "passage_id": "t2",
+          "quote": "Net credit: +$7,082 · BE: $42,918 / $57,082"
+        },
+        {
+          "source_id": "2131812002439864379",
+          "passage_id": "t3",
+          "quote": "Desk rule: Never 'set and forget' a short straddle. Take profits at 25-40% of credit, delta-hedge with perps, or convert to an Iron Butterfly to cap tails."
+        },
+        {
+          "source_id": "2131812003777802559",
+          "passage_id": "t1",
+          "quote": "Short Straddles are pure volatility harvesting — lethal if unmanaged, surgical when IV is grossly overpriced."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "TokenWorks 称，本周从 FWA 池中购买 NFT 的用户可分享已达 340 万枚代币的奖池。FWA 买卖交易税率为 1%，其中原付给 TokenWorks 的 80% 现用于回购 FWA，分给当周买家；这部分奖励在随后 7 天线性解锁。",
+      "author": "token_works",
+      "id": "2131806066979876944",
+      "sources": [
+        {
+          "id": "2131806066979876944",
+          "author": "token_works",
+          "url": "https://x.com/token_works/status/2131806066979876944",
+          "published_at": "Sat Dec 12 17:39:08 +0000 2026"
+        }
+      ],
+      "icon": "🖼️",
+      "resonance": false,
+      "event": "FWA 将原付给 TokenWorks 的交易税份额用于奖励 NFT 买家",
+      "new_information": "公布本周奖池规模、池内购买资格，以及来自交易税回购的奖励如何解锁。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131806066979876944"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131806066979876944",
+          "passage_id": "t0",
+          "quote": "The weekly rewards pot is now up to 3.4M ethereum:0xa0df17b5ac76ababa36e1450e2cbcd18a620c845, shared by everyone who buys an NFT from the pool this week."
+        },
+        {
+          "source_id": "2131806066979876944",
+          "passage_id": "q3",
+          "quote": "the second change is to the fee structure of the FWA token itself. there is a 1% buy/sell tax that previously routed 20% to the punk lister and 80% to TokenWorks. we've deployed a new contract that takes the 80% that was going to TW and keeps all of it in the ecosystem by buying FWA back and distributing it to that week's NFT purchasers, vesting linearly"
+        },
+        {
+          "source_id": "2131806066979876944",
+          "passage_id": "q4",
+          "quote": "over the following 7 days."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "澳大利亚加密应用 Bamboo 已冻结提款。管理人称，投资资产归 Bamboo 所有，客户是无担保债权人，目前还不知道能收回多少；首次债权人会议定于 12 月 22 日。",
+      "author": "DefiantNews",
+      "id": "2131801509306523656",
+      "sources": [
+        {
+          "id": "2131801509306523656",
+          "author": "DefiantNews",
+          "url": "https://x.com/DefiantNews/status/2131801509306523656",
+          "published_at": "Sat Dec 12 17:21:01 +0000 2026"
+        }
+      ],
+      "icon": "🏦",
+      "resonance": false,
+      "event": "Bamboo 冻结提款并明确客户债权性质",
+      "new_information": "管理人认定投资资产归平台所有，客户回收额未定，首次债权人会议已定期。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131801509306523656"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131801509306523656",
+          "passage_id": "t0",
+          "quote": "AUSTRALIAN CRYPTO APP BAMBOO FREEZES WITHDRAWALS; CUSTOMERS HAVE UNSECURED CLAIMS"
+        },
+        {
+          "source_id": "2131801509306523656",
+          "passage_id": "t1",
+          "quote": "Administrators say Bamboo owned the investments. How much customers can recover is unknown. The first creditors’ meeting is Dec. 22."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "美国 2 年期国债收益率报 4.76%，高于 5 年期的 4.75%，两者近两年来首次倒挂。KobeissiLetter 认为，尽管美联储仍指引 2027 年加息两次，债市已开始计入更远期的政策转向。",
+      "author": "KobeissiLetter",
+      "id": "2131763883006181789",
+      "sources": [
+        {
+          "id": "2131763883006181789",
+          "author": "KobeissiLetter",
+          "url": "https://x.com/KobeissiLetter/status/2131763883006181789",
+          "published_at": "Sat Dec 12 14:51:30 +0000 2026"
+        }
+      ],
+      "icon": "📉",
+      "resonance": false,
+      "event": "美国两年与五年期国债收益率倒挂",
+      "new_information": "两年期收益率反超五年期，与美联储仍预期明年加息的指引形成对照。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131763883006181789"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131763883006181789",
+          "passage_id": "t0",
+          "quote": "BREAKING: The US 2Y/5Y Treasury yield curve has inverted for the first time in nearly 730 days."
+        },
+        {
+          "source_id": "2131763883006181789",
+          "passage_id": "t1",
+          "quote": "The US 2Y Treasury yield now stands at 4.76%, above the 5Y Treasury yield of 4.75%."
+        },
+        {
+          "source_id": "2131763883006181789",
+          "passage_id": "t4",
+          "quote": "Meanwhile, the Fed is still guiding 2 interest rate hikes in 2027."
+        },
+        {
+          "source_id": "2131763883006181789",
+          "passage_id": "t5",
+          "quote": "The bond market is increasingly pricing in a policy reversal down the road."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Predict.fun 称，12 月 11 日断流赔付约 17.5 万 USDT，按受影响的 35 轮双向持仓成本合算净损失。经核实由同一个人或实体控制的钱包合并计算；款项将在公告后 48 小时内自动存入 Predict 账户。",
+      "author": "0xXIAOc",
+      "id": "2131770822125928521",
+      "sources": [
+        {
+          "id": "2131770822125928521",
+          "author": "0xXIAOc",
+          "url": "https://x.com/0xXIAOc/status/2131770822125928521",
+          "published_at": "Sat Dec 12 15:19:05 +0000 2026"
+        },
+        {
+          "id": "2131807796295532944",
+          "author": "DefiantNews",
+          "url": "https://x.com/DefiantNews/status/2131807796295532944",
+          "published_at": "Sat Dec 12 17:46:00 +0000 2026"
+        }
+      ],
+      "icon": "⚖️",
+      "resonance": false,
+      "event": "Predict.fun 公布断流赔付规则",
+      "new_information": "披露赔付总额、跨轮次及关联钱包的净损失核算方式，以及无需申领的到账安排。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131770822125928521",
+        "2131807796295532944"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131770822125928521",
+          "passage_id": "q1",
+          "quote": "Users who incurred losses as a result of the December 11 Crypto Up/Down market incident will receive approximately 175,000 USDT in total compensation."
+        },
+        {
+          "source_id": "2131770822125928521",
+          "passage_id": "q2",
+          "quote": "Between approximately 07:57 and 08:35 UTC on December 11, an outage at an upstream data provider affected the data streams used to resolve several Crypto Up/Down markets. The provider has since restored service, and markets are operating as normal."
+        },
+        {
+          "source_id": "2131770822125928521",
+          "passage_id": "q3",
+          "quote": "Compensation will cover net cost-basis losses, calculated across all 35 affected rounds after accounting for positions held on both sides. Wallets verified to be controlled by the same individual or entity will be assessed collectively. Users who incurred no overall net loss will not be eligible."
+        },
+        {
+          "source_id": "2131770822125928521",
+          "passage_id": "q4",
+          "quote": "All compensation will be distributed in USDT directly to affected users' Predict accounts within the next 48 hours. No action is required from users."
+        },
+        {
+          "source_id": "2131807796295532944",
+          "passage_id": "t0",
+          "quote": "https://t.co/hRA2Gxtgtd PLANS ABOUT 175,000 $USDT IN PAYOUTS FOR NET LOSSES ACROSS ALL 35 OUTAGE-HIT ROUNDS"
+        },
+        {
+          "source_id": "2131807796295532944",
+          "passage_id": "t1",
+          "quote": "The prediction platform says eligible traders will be paid within 48 hours of its notice. No action needed."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 OpenRouter 的 11 月报告，Agent 仅占平台 API 请求次数的 21%，却消耗了 79% 的 Token，占消费金额的 54%。",
+      "author": "runes_leo",
+      "id": "2131813835527094584",
+      "sources": [
+        {
+          "id": "2131813835527094584",
+          "author": "runes_leo",
+          "url": "https://x.com/runes_leo/status/2131813835527094584",
+          "published_at": "Sat Dec 12 18:10:00 +0000 2026"
+        }
+      ],
+      "icon": "📊",
+      "resonance": false,
+      "event": "OpenRouter 的 Agent 请求、用量与支出占比",
+      "new_information": "给出 11 月同一平台上 Agent 的请求次数、Token 用量与消费金额占比。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131813835527094584"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131813835527094584",
+          "passage_id": "t1",
+          "quote": "OpenRouter 最新报告显示，11 月 Agent 已经贡献了 79% 的 Token 消耗、54% 的消费金额，却只占 21% 的 API 请求次数。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Arweave 默认使用 RSA-4096，近 5 天仅 0.134% 的交易使用可选的椭圆曲线签名。团队并不把低暴露率等同于抗量子安全，正研究在未来硬分叉中采用基于哈希的签名，尚未定案。",
+      "author": "samecwilliams",
+      "id": "2131803251028697140",
+      "sources": [
+        {
+          "id": "2131803251028697140",
+          "author": "samecwilliams",
+          "url": "https://x.com/samecwilliams/status/2131803251028697140",
+          "published_at": "Sat Dec 12 17:27:56 +0000 2026"
+        }
+      ],
+      "icon": "🔑",
+      "resonance": false,
+      "event": "Arweave 披露签名使用情况与迁移方向",
+      "new_information": "量化实际使用椭圆曲线签名的交易占比，区分当前密钥标准与未来抗量子设计。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131803251028697140"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131803251028697140",
+          "passage_id": "t1",
+          "quote": "Since launch in 2018 the standard for Arweave keys has been RSA-4096, well above the RSA-3072 that the NSA signaled in their advisory was acceptable for US national security purposes."
+        },
+        {
+          "source_id": "2131803251028697140",
+          "passage_id": "t2",
+          "quote": "ECC has been optionally supported in Arweave since early 2025, but over the last 5 days, 0.134% of all Arweave transactions used it. From our monitoring, we are not aware of any end-user wallet software that generates ECC keys for its users."
+        },
+        {
+          "source_id": "2131803251028697140",
+          "passage_id": "t11",
+          "quote": "Arweave’s lack of exposure to ECC is a solid position to be in at this point, but fully post-quantum signature support is clearly needed in the near future. There will be much more to say about this in the coming weeks and months, but here is a brief summary of our engineering discussions so far:"
+        },
+        {
+          "source_id": "2131803251028697140",
+          "passage_id": "t12",
+          "quote": "Amongst the Arweave core engineering crew, we are excited by a significant opportunity to reduce — rather than increase — the number of cryptographic assumptions and dependencies that the protocol makes via the coming PQC hard-fork. The path to this would be through adopting hash-based signatures for wallets, rather than the newer approaches that depend on"
+        },
+        {
+          "source_id": "2131803251028697140",
+          "passage_id": "t19",
+          "quote": "Hash-based schemes are not without their downsides, although we think that they can be managed. The key issues are signing speeds, signature sizes, and state management. We see some potential opportunities for the network itself to aid in management of wallet states, and the necessary components are already well-known and understood for moderating the speed"
+        },
+        {
+          "source_id": "2131803251028697140",
+          "passage_id": "t20",
+          "quote": "and size issues. Finding the right mixture of these components is the focus now. We are also tracking the efforts in the Bitcoin community around BIP360, and particularly the SHRINCS design work, to see if there may be opportunities to adopt a common standard between the protocols."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Jumper 资格查询工具的代码不再列出发币日期。Magicianafk 对比发现，旧版写有 2027 年 1 月 10 日及后续解锁日，新版只显示等待 TGE；这并不代表项目已确认提前发币。",
+      "author": "Magicianafk",
+      "id": "2131811210471571805",
+      "sources": [
+        {
+          "id": "2131811210471571805",
+          "author": "Magicianafk",
+          "url": "https://x.com/Magicianafk/status/2131811210471571805",
+          "published_at": "Sat Dec 12 17:59:34 +0000 2026"
+        }
+      ],
+      "icon": "📆",
+      "resonance": false,
+      "event": "Jumper 查询工具移除 TGE 日期",
+      "new_information": "旧版代码中的发行与解锁日期均被移除，新版没有给出替代时间。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131811210471571805"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131811210471571805",
+          "passage_id": "t0",
+          "quote": "Jumper just removed the TGE date from the solana:Aybt5BWuW6kMNt7Jk1UmSgLzpEKev5pEnh82TA5rpump checker."
+        },
+        {
+          "source_id": "2131811210471571805",
+          "passage_id": "t1",
+          "quote": "- Yesterday's build: TGE set for Jan 10, 2027, with monthly unlocks from Feb 10 to May 10"
+        },
+        {
+          "source_id": "2131811210471571805",
+          "passage_id": "t2",
+          "quote": "- Today's build (16:08 UTC): every date wiped, status now just says \"Waiting for TGE\""
+        },
+        {
+          "source_id": "2131811210471571805",
+          "passage_id": "t3",
+          "quote": "So is a Q4 TGE back on the table?"
+        },
+        {
+          "source_id": "2131811210471571805",
+          "passage_id": "q0",
+          "quote": "Jumper checker is live and TGE will happen on Jan 10, 2027 I found it in the claim code it is not public on the page yet"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "David Sacks 称，Hugging Face 事件涉及 OpenAI 尚未发布的闭源模型；Hugging Face 调查时，闭源模型因安全限制拒绝协助，反而是开放权重模型帮它还原了事件。他据此质疑把监管重点放在开放模型上。",
+      "author": "DavidSacks",
+      "id": "2131789822461370401",
+      "sources": [
+        {
+          "id": "2131789822461370401",
+          "author": "DavidSacks",
+          "url": "https://x.com/DavidSacks/status/2131789822461370401",
+          "published_at": "Sat Dec 12 16:34:35 +0000 2026"
+        }
+      ],
+      "icon": "🔍",
+      "resonance": false,
+      "event": "Sacks 以 Hugging Face 事件质疑监管方向",
+      "new_information": "区分据称涉及事件的模型和协助调查的模型，给出反对限制开放权重的具体案例。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131789822461370401"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131789822461370401",
+          "passage_id": "t0",
+          "quote": "In the famous Hugging Face episode that started the latest regulatory panic, Hugging Face was not attacked by open models. It was defended by one."
+        },
+        {
+          "source_id": "2131789822461370401",
+          "passage_id": "t1",
+          "quote": "It was attacked by unreleased closed models being trained and evaluated at OpenAI without adequate sandboxing or monitoring. When Hugging Face tried to investigate, major closed models refused — their guardrails couldn’t tell defenders from attackers — so the company used an open-weight model to reconstruct the attack."
+        },
+        {
+          "source_id": "2131789822461370401",
+          "passage_id": "t3",
+          "quote": "The punishment for these failures? Nothing. Instead, Anthropic and OpenAI are being *rewarded* with soft bans on open models — their main competition."
+        },
+        {
+          "source_id": "2131789822461370401",
+          "passage_id": "t4",
+          "quote": "These open models are nowhere near the frontier held inside the closed labs, yet the regulatory response to frontier risk has shifted virtually overnight to open models."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 Anatoly Makosov 统计，Telegram Gifts 的 11 月成交额为 4080 万美元，超过 OpenSea 同期全部成交额（1780 万美元）的两倍。",
+      "author": "anatoly_makosov",
+      "id": "2131822697000939736",
+      "sources": [
+        {
+          "id": "2131822697000939736",
+          "author": "anatoly_makosov",
+          "url": "https://x.com/anatoly_makosov/status/2131822697000939736",
+          "published_at": "Sat Dec 12 18:45:12 +0000 2026"
+        }
+      ],
+      "icon": "🎁",
+      "resonance": false,
+      "event": "Telegram Gifts 的 11 月成交额与 OpenSea 对比",
+      "new_information": "披露两者的同月成交额，Telegram Gifts 超过整个 OpenSea 的两倍。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131822697000939736"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131822697000939736",
+          "passage_id": "t0",
+          "quote": "Telegram Gifts is already a big NFT narrative."
+        },
+        {
+          "source_id": "2131822697000939736",
+          "passage_id": "t1",
+          "quote": "In November, the volume of gifts was double that of entire OpenSea: $40.8 million for Gifts vs $17.8 million for OpenSea."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Base 创建者 Jesse Pollak 称 Citi 推出了“稳定币存款”，随后指向的却是 Coinbase 9 月的结账公告。Citi 描述的方案拟向机构商户支付法币。",
+      "author": "ConvergeDefiant",
+      "id": "2131805280103182470",
+      "sources": [
+        {
+          "id": "2131805280103182470",
+          "author": "ConvergeDefiant",
+          "url": "https://x.com/ConvergeDefiant/status/2131805280103182470",
+          "published_at": "Sat Dec 12 17:36:00 +0000 2026"
+        }
+      ],
+      "icon": "🧾",
+      "resonance": false,
+      "event": "Citi 稳定币结账方案与存款说法的区别",
+      "new_information": "Pollak 所指的公告涉及稳定币结账和商户收款币种，而非存款产品上线。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131805280103182470"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131805280103182470",
+          "passage_id": "t0",
+          "quote": "CITI DESCRIBED A STABLECOIN CHECKOUT THAT WOULD PAY INSTITUTIONAL MERCHANTS IN TRADITIONAL CURRENCY"
+        },
+        {
+          "source_id": "2131805280103182470",
+          "passage_id": "t1",
+          "quote": "After saying Citi launched “stablecoin deposits,” @base creator Jesse Pollak pointed to @coinbase’s September checkout announcement."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "字节跳动将个人办公与团队项目、数字员工的 Token 预算分开。研发、QA 等岗位每人每月 1500 美元，其他岗位 500 美元；超额部分仍可获 90%–95% 补贴，但用量超过基础额度五倍的部分不再补贴。",
+      "author": "MaxForAI",
+      "id": "2131810606978380280",
+      "sources": [
+        {
+          "id": "2131810606978380280",
+          "author": "MaxForAI",
+          "url": "https://x.com/MaxForAI/status/2131810606978380280",
+          "published_at": "Sat Dec 12 17:57:10 +0000 2026"
+        }
+      ],
+      "icon": "🧮",
+      "resonance": false,
+      "event": "字节跳动拆分员工与项目 Token 预算",
+      "new_information": "给出按岗位分档的个人额度、超额补贴边界，以及不占个人额度的项目预算。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131810606978380280"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131810606978380280",
+          "passage_id": "t1",
+          "quote": "昨天，字节跳动公布了最新的员工Token管理方案。"
+        },
+        {
+          "source_id": "2131810606978380280",
+          "passage_id": "t2",
+          "quote": "研发、QA等岗位的员工，每个月拥有1500美元的个人办公额度，其他岗位为500美元。超额使用的部分，公司依然会承担90%至95%的费用，只有超过基础额度5倍的部分才不再补贴。"
+        },
+        {
+          "source_id": "2131810606978380280",
+          "passage_id": "t3",
+          "quote": "此外，团队项目和数字员工拥有独立的Token预算，不占用员工的个人额度。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Alexcyzhou 在多 Agent 对照测试中保留协调器的工具和指令，只移除与派活无关的个人上下文。相同输入下，两组均激活模型 7 次并通过全部检查，总 Token 用量下降 63.6%，节省的几乎全是输入。",
+      "author": "Alexcyzhou",
+      "id": "2131794741599863282",
+      "sources": [
+        {
+          "id": "2131794741599863282",
+          "author": "Alexcyzhou",
+          "url": "https://x.com/Alexcyzhou/status/2131794741599863282",
+          "published_at": "Sat Dec 12 16:54:07 +0000 2026"
+        }
+      ],
+      "icon": "🧰",
+      "resonance": false,
+      "event": "多 Agent 协调器的上下文精简测试",
+      "new_information": "在保留工具和检查结果的条件下，量出剔除无关上下文带来的 Token 降幅。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131794741599863282"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131794741599863282",
+          "passage_id": "t2",
+          "quote": "结果有些意外。真正属于协调本身的指令只有约4000字符。可它每次被激活时，还会继承三样东西：约21175字符的通用编码助手基础指令、约41524字符的开发者上下文（含个人记忆与全局技能目录），以及约38869字符的原生工具目录。协调指令在其中只占很小一块。"
+        },
+        {
+          "source_id": "2131794741599863282",
+          "passage_id": "t4",
+          "quote": "对照使用同一套输入：一段未点名的闲聊、一次已约定的三行错别字修正，以及在同一任务中补上最终标签。改前改后均通过全部检查，都是7次模型激活、只建一个任务，Router与Worker身份未变。模型分别走了14步和15步，差异属正常波动。"
+        },
+        {
+          "source_id": "2131794741599863282",
+          "passage_id": "t5",
+          "quote": "总token从384203降至139962，少了63.6%。拆开看更清楚：输入从382672降至138589，其中未走缓存的输入从127440降至48349；输出几乎没变，1531对1373。省下的基本都在送进去的前文上，回答本身并未变短。"
+        },
+        {
+          "source_id": "2131794741599863282",
+          "passage_id": "t6",
+          "quote": "改法并非砍掉工具。试过关闭代码模式，结果宿主工具调用直接失效，这条路放弃了。最终做法是保留原配置的指令、来源策略与宿主工具，只去掉与协调无关的个人上下文。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Peter Yang 实测认为 GPT-6.3 Astra 的 3D 表现优于 Gemini 4 Neon。两者都能渲染水上飞机坠海的原创场景，却都难以复刻《GTA 6》预告片片段。",
+      "author": "petergyang",
+      "id": "2131811612319428695",
+      "sources": [
+        {
+          "id": "2131811612319428695",
+          "author": "petergyang",
+          "url": "https://x.com/petergyang/status/2131811612319428695",
+          "published_at": "Sat Dec 12 18:01:10 +0000 2026"
+        }
+      ],
+      "icon": "🎨",
+      "resonance": false,
+      "event": "Peter Yang 对照测试 Astra 与 Neon 的 3D 渲染能力",
+      "new_information": "同一测试区分原创场景渲染和指定片段复刻，并给出作者对两款模型的评价。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131811612319428695"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131811612319428695",
+          "passage_id": "t0",
+          "quote": "Here's a clip comparing GPT-6.3 Astra vs. Gemini 4 Neon - can you guess which one is Neon and which one is Astra?"
+        },
+        {
+          "source_id": "2131811612319428695",
+          "passage_id": "t1",
+          "quote": "Both use the same prompt - a seaplane crash-landing into the ocean after getting hit by lightning - on Extra High effort."
+        },
+        {
+          "source_id": "2131811612319428695",
+          "passage_id": "q2",
+          "quote": "1. Astra is better at 3D than Neon. They both did well at rendering an original 3D scene (seaplane crashing into the ocean) but struggled with recreating part of the GTA 6 trailer. I tested on both medium and extra high."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Sperax 称，x402 已发布的 TypeScript、Go 和 Python SDK 均将 USDs 列为 Arbitrum 上的默认支付选项；这是 x402 默认支持的首个生息稳定币。",
+      "author": "SperaxUSD",
+      "id": "2131787827742638304",
+      "sources": [
+        {
+          "id": "2131787827742638304",
+          "author": "SperaxUSD",
+          "url": "https://x.com/SperaxUSD/status/2131787827742638304",
+          "published_at": "Sat Dec 12 16:26:39 +0000 2026"
+        }
+      ],
+      "icon": "💳",
+      "resonance": false,
+      "event": "Sperax USDs 纳入 x402 已发布 SDK 的默认支付选项",
+      "new_information": "项目方确认支持已随三个语言版本的 SDK 发布，并明确适用网络为 Arbitrum。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131787827742638304"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131787827742638304",
+          "passage_id": "t1",
+          "quote": "The x402 Foundation merged our PR on Nov 18 (x402-foundation/x402#3514), and it now ships in the released SDKs. USDs is a built-in default on Arbitrum in TypeScript, Go and Python, right after USDC, and it's the first yield-bearing stablecoin in x402's defaults."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 byTheGentleman 引述的 MetaMask 更新记录，12 月 1 日永续首页已列出 Hyperliquid 和 Lighter；12 月 8 日的更新包含为每笔 Lite 交易选择交易所的改动。",
+      "author": "byTheGentleman",
+      "id": "2131790133250736476",
+      "sources": [
+        {
+          "id": "2131790133250736476",
+          "author": "byTheGentleman",
+          "url": "https://x.com/byTheGentleman/status/2131790133250736476",
+          "published_at": "Sat Dec 12 16:35:49 +0000 2026"
+        }
+      ],
+      "icon": "🔀",
+      "resonance": false,
+      "event": "MetaMask 更新记录披露 Lighter 路由进展",
+      "new_information": "公开记录从首页展示交易所，进一步列出逐笔选择 Lite 交易去向的改动。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131790133250736476"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131790133250736476",
+          "passage_id": "t2",
+          "quote": "It's in MetaMask's public release notes:"
+        },
+        {
+          "source_id": "2131790133250736476",
+          "passage_id": "t4",
+          "quote": "> Dec 1: perps home shows \"Hyperliquid, Lighter, or both\""
+        },
+        {
+          "source_id": "2131790133250736476",
+          "passage_id": "t5",
+          "quote": "> Dec 8: 10 Lighter changes in one update, including \"choose which exchange each Lite trade goes to\""
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据 Polymarket 转述，OpenAI 发布了 12 篇数学研究论文，并称解决了若干重要开放问题。该消息没有列出具体题目或独立验证结果，解题结论仍是 OpenAI 自述。",
+      "author": "Polymarket",
+      "id": "2131812955368919383",
+      "sources": [
+        {
+          "id": "2131812955368919383",
+          "author": "Polymarket",
+          "url": "https://x.com/Polymarket/status/2131812955368919383",
+          "published_at": "Sat Dec 12 18:06:30 +0000 2026"
+        }
+      ],
+      "icon": "📚",
+      "resonance": false,
+      "event": "OpenAI 据报发布十二篇数学研究论文",
+      "new_information": "披露论文数量及 OpenAI 对成果的主张，未提供可核验的具体题目。",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2131812955368919383"
+      ],
+      "evidence": [
+        {
+          "source_id": "2131812955368919383",
+          "passage_id": "t0",
+          "quote": "BREAKING: OpenAI claims to have solved several of the most important open problems in mathematics, releasing 12 new research papers."
+        }
+      ],
+      "editorial_version": 2
+    }
+  ],
+  "last_updated": "2026-12-12"
+}

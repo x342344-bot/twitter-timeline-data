@@ -1,0 +1,2032 @@
+{
+  "items": [
+    {
+      "category": "🔴 立即关注",
+      "summary": "PlatON主网发生安全事件，跨链桥已暂停，部分交易所暂停LAT充值。团队正与安全团队、交易所及验证者限制涉事资金转移并评估影响，提醒在官方发布恢复公告前，暂勿进行LAT转账、交易、跨链及充提。",
+      "author": "wublockchain12",
+      "id": "2133801722552459313",
+      "sources": [
+        {
+          "id": "2133801722552459313",
+          "author": "wublockchain12",
+          "url": "https://x.com/wublockchain12/status/2133801722552459313",
+          "published_at": "Fri Dec 18 05:49:09 +0000 2026"
+        }
+      ],
+      "icon": "🚨",
+      "resonance": false,
+      "event": "PlatON主网安全事件",
+      "new_information": "跨链桥暂停，交易所停LAT充值，官方要求暂停操作",
+      "urgency_reason": "调查仍在进行，官方要求恢复公告前暂停LAT转账、交易及充提",
+      "attention_source_ids": [
+        "2133801722552459313"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133801722552459313",
+          "passage_id": "t0",
+          "quote": "吴说获悉，PlatON 发布安全事件公告称，其主网发生安全事件，目前已采取保护措施，暂停跨链桥服务，部分交易所已暂停 LAT 充值。团队正与区块链安全团队、交易所及验证者合作，限制涉事资金转移并评估影响范围。PlatON 提醒用户，在官方发布恢复公告前，暂勿进行 LAT 转账、交易、跨链及充提操作。目前调查仍在进行中。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔴 立即关注",
+      "summary": "Chrome桌面及安卓端低于159.0.8154.112的版本有5个高危漏洞，Google已紧急修复。GoPlus称访问恶意网页或安装恶意扩展可能致沙箱逃逸和加密资产被盗，建议尽快更新Chrome及安卓WebView。",
+      "author": "GoPlusSecurity",
+      "id": "2133812235013374108",
+      "sources": [
+        {
+          "id": "2133812235013374108",
+          "author": "GoPlusSecurity",
+          "url": "https://x.com/GoPlusSecurity/status/2133812235013374108",
+          "published_at": "Fri Dec 18 06:30:55 +0000 2026"
+        },
+        {
+          "id": "2133816001024102800",
+          "author": "wublockchain12",
+          "url": "https://x.com/wublockchain12/status/2133816001024102800",
+          "published_at": "Fri Dec 18 06:45:53 +0000 2026"
+        }
+      ],
+      "icon": "🛡️",
+      "resonance": false,
+      "event": "Chrome五个高危漏洞修复",
+      "new_information": "低于159.0.8154.112版本存在可致沙箱逃逸的高危漏洞，需尽快更新",
+      "urgency_reason": "修复已发布，未更新的设备访问恶意网页或安装恶意扩展可能导致加密资产被盗，需尽快更新",
+      "attention_source_ids": [
+        "2133812235013374108",
+        "2133816001024102800"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133812235013374108",
+          "passage_id": "t1",
+          "quote": "Google recently released an urgent fix for five high-severity vulnerabilities affecting Chrome versions earlier than 159.0.8154.112 on desktop and Android."
+        },
+        {
+          "source_id": "2133812235013374108",
+          "passage_id": "t2",
+          "quote": "Visiting a malicious webpage or installing a malicious browser extension or app could trigger a sandbox escape, potentially exposing private data or leading to crypto theft."
+        },
+        {
+          "source_id": "2133812235013374108",
+          "passage_id": "t4",
+          "quote": "1. Update and relaunch Chrome. Open Chrome and go to Settings → About Chrome. Update to version 159.0.8154.112 or later, enable automatic updates, and relaunch Chrome to apply the update."
+        },
+        {
+          "source_id": "2133812235013374108",
+          "passage_id": "t5",
+          "quote": "2. Update Chrome and WebView on Android. Android users should also update Chrome and Android System WebView."
+        },
+        {
+          "source_id": "2133816001024102800",
+          "passage_id": "t0",
+          "quote": "吴说获悉，GoPlus Security 发布安全警报称，谷歌近日紧急修复了 Chrome 桌面端及安卓端低于 159.0.8154.112 版本的 5 个高危漏洞。访问恶意网页或安装恶意浏览器扩展及应用可能触发沙箱逃逸，导致隐私数据泄露或加密资产被盗。GoPlus 建议用户尽快将 Chrome 更新至 159.0.8154.112 或更高版本，安卓用户还需更新 Android System WebView，避免安装来源不明的扩展及应用，并勿在手机或电脑中存储私钥、助记词等敏感信息。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "日本央行12月18日加息25个基点至约1.50%，表决7票赞成、2票反对。作者建议不要据此直接判断美股或BTC走向。应先看美元兑日元能否在记者会后延续方向，以及日美两年期利差是否同步收窄；两者同时变动，才值得追踪套息平仓。",
+      "author": "R_binance",
+      "id": "2133795707555656176",
+      "sources": [
+        {
+          "id": "2133795707555656176",
+          "author": "R_binance",
+          "url": "https://x.com/R_binance/status/2133795707555656176",
+          "published_at": "Fri Dec 18 05:25:15 +0000 2026"
+        }
+      ],
+      "icon": "💴",
+      "resonance": false,
+      "event": "日本央行加息至1.50%",
+      "new_information": "加息落地，并给出以汇率和利差判断套息平仓的框架",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133795707555656176"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133795707555656176",
+          "passage_id": "t0",
+          "quote": "日本央行 12 月 18 日加息 25 个基点，把无担保隔夜拆借利率目标从约 1.25% 调到约 1.50%，表决是 7 票赞成、2 票反对。今天更值得观察的是，加息落地后，美元兑日元和短端利差怎么走。"
+        },
+        {
+          "source_id": "2133795707555656176",
+          "passage_id": "t2",
+          "quote": "所以别拿一次加息直接判断美股或 BTC 会怎么走。先看美元兑日元能否在记者会后延续同一方向，再对照日美两年期国债利差是否同步收窄。如果汇率和利差都在动，才更值得追踪融资交易是否在平仓。单看币价同步波动，很难分辨是日元融资变化，还是美元、仓位等别的因素。"
+        },
+        {
+          "source_id": "2133795707555656176",
+          "passage_id": "t3",
+          "quote": "下一个观察节点是日本央行总裁的表态。重点听他怎样描述工资、通胀和下一次行动的条件，再回头看市场是否调整后续加息预期。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "据Kairos Research，一个自2018年5月未动的钱包于12月17日转出全部15,745.56枚BTC（约7.08亿美元），其中1000枚归集至标注为Paxos相关的钱包。该持有者自2025年4月起已累计向同一接收地址存入约2.27万枚BTC，疑似经受监管渠道分批出售。",
+      "author": "Foresight_News",
+      "id": "2133802416030269505",
+      "sources": [
+        {
+          "id": "2133802416030269505",
+          "author": "Foresight_News",
+          "url": "https://x.com/Foresight_News/status/2133802416030269505",
+          "published_at": "Fri Dec 18 05:51:54 +0000 2026"
+        }
+      ],
+      "icon": "🐋",
+      "resonance": false,
+      "event": "休眠8年钱包转出1.57万枚BTC",
+      "new_information": "1000枚转入Paxos相关地址，疑似长期分批卖出",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133802416030269505"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133802416030269505",
+          "passage_id": "t1",
+          "quote": "Kairos Research @Kairos_Res  发推表示，某自 2018 年 5 月 17 日以来未动的钱包于 12 月 17 日晚转移全部 15,745.56 枚 BTC（约 7.08 亿美元），该钱包中的比特币最早于 2015 年 4 月归集。"
+        },
+        {
+          "source_id": "2133802416030269505",
+          "passage_id": "t2",
+          "quote": "其中 1000 枚 BTC 被发送至一个重复接收地址，随后归集至一个公开地址审计网站标注为 Paxos 相关的钱包；其余 14,745.56 枚 BTC 留在新地址。"
+        },
+        {
+          "source_id": "2133802416030269505",
+          "passage_id": "t3",
+          "quote": "该持有者自 2025 年 4 月起已多次向该接收地址存入整数批次 BTC，累计约 2.27 万枚，疑似长期持有者通过受监管渠道分批出售。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Bittensor V508的池子税按约18%年化从子网池抽取TAO。若无新资金补入，一年后池深约剩82%；SN51池每天约被抽96 TAO。作者认为这本质上是对无外部收入的大池子网征税。Const回应称池深本由链铸造，SN43、SN14已提前卖出。",
+      "author": "travelbai",
+      "id": "2133811372723228952",
+      "sources": [
+        {
+          "id": "2133811372723228952",
+          "author": "travelbai",
+          "url": "https://x.com/travelbai/status/2133811372723228952",
+          "published_at": "Fri Dec 18 06:27:30 +0000 2026"
+        },
+        {
+          "id": "2133811729025139142",
+          "author": "travelbai",
+          "url": "https://x.com/travelbai/status/2133811729025139142",
+          "published_at": "Fri Dec 18 06:28:55 +0000 2026"
+        }
+      ],
+      "icon": "🧪",
+      "resonance": false,
+      "event": "Bittensor池子税争议",
+      "new_information": "约18%年化抽池，无收入大池子网深度与滑点受压",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133811372723228952",
+        "2133811729025139142"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133811372723228952",
+          "passage_id": "t3",
+          "quote": "池子越大，每天被拿走的 TAO 越多；池子越浅，同样一笔卖单砸出的滑点越大。按 18% 年化算，如果没有新资金补进来，一年后池子深度大约只剩原来的 82%。"
+        },
+        {
+          "source_id": "2133811372723228952",
+          "passage_id": "t4",
+          "quote": "对于有收入、持续回购的子网，TAO 还能回到池子里；对于没有收入的大池子，只能靠排放慢慢补，池子会被越抽越浅，卖出时的滑点也会越来越大。"
+        },
+        {
+          "source_id": "2133811372723228952",
+          "passage_id": "t5",
+          "quote": "所以这在本质上，是对无外部收入的大池子网征税。"
+        },
+        {
+          "source_id": "2133811372723228952",
+          "passage_id": "t7",
+          "quote": "· SN51  池子 176,493 TAO，每天约 96 TAO"
+        },
+        {
+          "source_id": "2133811729025139142",
+          "passage_id": "t2",
+          "quote": "2、池子深度本来就属于链，绝大部分深度是链自己铸出来的，不是用户存进去的 LP。"
+        },
+        {
+          "source_id": "2133811729025139142",
+          "passage_id": "t4",
+          "quote": "4、以前有些团队造假、自己做市，骗 TAO Flow 继续emission。现在有池子税，拖得越久池子越薄。按 Const 的说法，SN43 看到 V508 就清仓走了，SN14 也因为做空要来提前卖了，他觉得这是在清掉寄生虫。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Pendle列出假期挂机策略：PT-sUSDS锁定5.3%固定APY，高于Sky储蓄利率3.8%；PT-USDat以放弃积分为代价锁定7.51%；另称经Boros做跨所资金费delta中性套利可锁定24–40% APR。",
+      "author": "pendle_fi",
+      "id": "2133788865991487525",
+      "sources": [
+        {
+          "id": "2133788865991487525",
+          "author": "pendle_fi",
+          "url": "https://x.com/pendle_fi/status/2133788865991487525",
+          "published_at": "Fri Dec 18 04:58:04 +0000 2026"
+        }
+      ],
+      "icon": "🐢",
+      "resonance": false,
+      "event": "Pendle假期固定收益策略",
+      "new_information": "PT-sUSDS与PT-USDat的固定收益，以及Boros资金费套利的收益区间",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133788865991487525"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133788865991487525",
+          "passage_id": "t5",
+          "quote": "Think Sky Savings Rate (3.8%), but locked in at a higher 5.3% fixed APY. Similar underlying risk exposure, just more yield."
+        },
+        {
+          "source_id": "2133788865991487525",
+          "passage_id": "t7",
+          "quote": "T-Bill-backed exposure at 7.51% fixed APY. By foregoing points and potential rewards, you get to lock in a sizeable premium over traditional Treasury yields."
+        },
+        {
+          "source_id": "2133788865991487525",
+          "passage_id": "t9",
+          "quote": "Structural and recurring funding rate gaps across exchanges create opportunities to lock in 24–40% APR through delta-neutral arbitrage."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "作者称Aero代币化股票池24小时成交1.57亿美元，TVL仅1670万美元；其抽取20分钟链上成交显示，NVDAc等三池约83–85%成交来自5个钱包，头号为Wintermute。他认为0.05%费率池未质押LP的LVR超过200–400%名义APR，质押则靠AERO排放弥补；1–2%费率池较难被逐跳套利。",
+      "author": "Jack18vXv",
+      "id": "2133572821632561242",
+      "sources": [
+        {
+          "id": "2133572821632561242",
+          "author": "Jack18vXv",
+          "url": "https://x.com/Jack18vXv/status/2133572821632561242",
+          "published_at": "Thu Dec 17 14:39:35 +0000 2026"
+        }
+      ],
+      "icon": "🤖",
+      "resonance": false,
+      "event": "Aero股票池成交集中",
+      "new_information": "成交集中于Wintermute等套利钱包，低费率池LP承受LVR",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133572821632561242"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133572821632561242",
+          "passage_id": "t1",
+          "quote": "Tokenized stocks on Aero (Base) are doing $157M in 24h volume on just $16.7M TVL."
+        },
+        {
+          "source_id": "2133572821632561242",
+          "passage_id": "t9",
+          "quote": "20 minutes of live data:"
+        },
+        {
+          "source_id": "2133572821632561242",
+          "passage_id": "t10",
+          "quote": "- NVDAc/USDC ($25M 24h vol): 84.9% from 5 wallets"
+        },
+        {
+          "source_id": "2133572821632561242",
+          "passage_id": "t13",
+          "quote": "The #1 wallet on all three pools (31% to 37% of total volume alone) is 0x51C7...2a7F."
+        },
+        {
+          "source_id": "2133572821632561242",
+          "passage_id": "t14",
+          "quote": "That's Wintermute."
+        },
+        {
+          "source_id": "2133572821632561242",
+          "passage_id": "t22",
+          "quote": "If you LP unstaked, LVR eats more than that 200% to 400% headline APR."
+        },
+        {
+          "source_id": "2133572821632561242",
+          "passage_id": "t23",
+          "quote": "If you stake, you don't keep swap fees anyway, you're just betting AERO emissions pay more than what Wintermute takes from your range."
+        },
+        {
+          "source_id": "2133572821632561242",
+          "passage_id": "t24",
+          "quote": "On volatile tokenized stocks, 1% to 2% fee pools look way smaller on volume, because bots can't farm you on every 0.06% tick."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Lyskey认为STRK的声誉落后于基本面。依据包括：36次投资人与早期贡献者月度解锁已过33次，最后一次在2027年3月；Starknet抗量子L1目标2027年Q1上线；拟为STRK设总量上限；原生隐私已上线。作者以ZEC屏蔽池增长先于行情作类比。",
+      "author": "Lyskey",
+      "id": "2133495926237073766",
+      "sources": [
+        {
+          "id": "2133495926237073766",
+          "author": "Lyskey",
+          "url": "https://x.com/Lyskey/status/2133495926237073766",
+          "published_at": "Thu Dec 17 09:34:01 +0000 2026"
+        }
+      ],
+      "icon": "🔄",
+      "resonance": false,
+      "event": "STRK基本面重估论",
+      "new_information": "解锁近尾声，抗量子L1计划2027年Q1上线",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133495926237073766"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133495926237073766",
+          "passage_id": "t6",
+          "quote": "During the first half of 2025, the amount of ZEC held in shielded pools had already increased from 1.74M to 2.97M."
+        },
+        {
+          "source_id": "2133495926237073766",
+          "passage_id": "t7",
+          "quote": "A 71% increase, months before the rally."
+        },
+        {
+          "source_id": "2133495926237073766",
+          "passage_id": "t13",
+          "quote": "- 33 of the 36 monthly investor and early contributor unlocks are already behind us, with the last one scheduled for March 2027."
+        },
+        {
+          "source_id": "2133495926237073766",
+          "passage_id": "t14",
+          "quote": "- Starknet is building its own post-quantum & AI-ready L1, with mainnet targeted for Q1 2027."
+        },
+        {
+          "source_id": "2133495926237073766",
+          "passage_id": "t15",
+          "quote": "- $STRK is set to become its native asset, with a proposed hard cap on its total supply and a new Proof-of-Work consensus mechanism."
+        },
+        {
+          "source_id": "2133495926237073766",
+          "passage_id": "t16",
+          "quote": "- Native privacy is already live on mainnet, enabling shielded balances and private transfers for any ERC-20 token, alongside programmable privacy for virtually any use case: private trading, private staking, private lending and borrowing, and more."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Polymarket约50%的交易经API完成。SuhailKakar整理了实盘要点：AWS都柏林PrivateLink可把p99延迟从50–240ms降至约12–14ms，Beta期无KYC与成交量门槛；订单ID可由EIP-712哈希预先算出，避免超时后重复下单；GTD订单实际提前59秒到期。",
+      "author": "SuhailKakar",
+      "id": "2133597072880255341",
+      "sources": [
+        {
+          "id": "2133597072880255341",
+          "author": "SuhailKakar",
+          "url": "https://x.com/SuhailKakar/status/2133597072880255341",
+          "published_at": "Thu Dec 17 16:15:57 +0000 2026"
+        }
+      ],
+      "icon": "📡",
+      "resonance": false,
+      "event": "Polymarket API交易要点",
+      "new_information": "PrivateLink降延迟，及订单ID与GTD到期等执行细节",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133597072880255341"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133597072880255341",
+          "passage_id": "t0",
+          "quote": "50% of trading on polymarket happens via the api"
+        },
+        {
+          "source_id": "2133597072880255341",
+          "passage_id": "t2",
+          "quote": "1/ if you're trading seriously, set up privatelink from aws dublin. your p99 drops from 50–240ms over the cloudflare path to around 12–14ms, so up to ~17x faster at the tail. during the beta any eligible user with an aws vpc in dublin can request access, with no kyc and no volume minimum."
+        },
+        {
+          "source_id": "2133597072880255341",
+          "passage_id": "t3",
+          "quote": "2/ your order id is just the eip-712 hash of the signed order, so you can work it out before you even post. that way, if a request times out, you can look the order up or cancel it instead of guessing and posting it twice."
+        },
+        {
+          "source_id": "2133597072880255341",
+          "passage_id": "t4",
+          "quote": "3/ only gtd orders can carry an expiration. gtc, fok and fak must send 0 or they get rejected. a gtd needs to be at least ~3 minutes out, and it actually expires 59 seconds before the time you set, so add a minute on top of the lifetime you want."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "作者在美光/海力士股价比超过6.2时做多海力士、做空美光，称回测中该比值三次超过6.2（极值6.5），约3–10天回归均值；目前仅开头仓。主要风险是回购错期：海力士回购已结束，美光已回购190亿美元、尚余520亿美元额度，买盘强。",
+      "author": "timotimo007",
+      "id": "2133781783837823124",
+      "sources": [
+        {
+          "id": "2133781783837823124",
+          "author": "timotimo007",
+          "url": "https://x.com/timotimo007/status/2133781783837823124",
+          "published_at": "Fri Dec 18 04:29:55 +0000 2026"
+        }
+      ],
+      "icon": "⚖️",
+      "resonance": false,
+      "event": "海力士/美光配对交易",
+      "new_information": "美光/海力士股价比超6.2的均值回归交易及回购错期风险",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133781783837823124"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133781783837823124",
+          "passage_id": "t0",
+          "quote": "前两天在 mu/skhy 比超过 6.2 的时候做多了 skhy 同时做空了 mu，回测股价比超过 6.2 历史上有三次，极值是 6.5，回归均值大概分别花了 3-10 天左右。目前只开了头仓，原因是担心昨晚美光财报出来电话会可能会有一些独特的利好（目前看最值得重视的是回购扩大至 700多亿美金，大概相当于股份 7%-8%，已经回购 190亿，还有 520亿美金的额度）。"
+        },
+        {
+          "source_id": "2133781783837823124",
+          "passage_id": "t1",
+          "quote": "目前做这个交易对回归主要的风险还是两家公司的回购错期，sk海力士的回购结束了，美光的刚开始，买盘力度很强。所以我准备等今天开盘之后看一下走势再考虑是否加仓。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "美光电话会后股价由涨7%转跌。作者列出看空依据：管理层改口称本财年毛利率将停在87%左右；DRAM环比涨幅由近20%放缓至约10%；12月9日后7个交易日自购190亿美元，拉升股价29%。作者认为利好已被回购提前买进价格。",
+      "author": "KKaWSB",
+      "id": "2133803158199787989",
+      "sources": [
+        {
+          "id": "2133803158199787989",
+          "author": "KKaWSB",
+          "url": "https://x.com/KKaWSB/status/2133803158199787989",
+          "published_at": "Fri Dec 18 05:54:51 +0000 2026"
+        }
+      ],
+      "icon": "📉",
+      "resonance": false,
+      "event": "美光财报后看空依据",
+      "new_information": "毛利率见顶指引、DRAM涨价放缓，回购提前推高股价",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133803158199787989"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133803158199787989",
+          "passage_id": "t0",
+          "quote": "美光今天盘后交出了单季 636 亿美元的营收，同比涨了 366%，毛利率冲到 87%，还把股票回购额度一下子加了 360 亿美元，结果股价在电话会后把当天 7% 的涨幅全吐了回去，直接翻绿。"
+        },
+        {
+          "source_id": "2133803158199787989",
+          "passage_id": "t1",
+          "quote": "我看跌的账其实很清楚。管理层 9 月还说毛利率会继续往上涨，今天改口说本财年剩下时间就停在 87% 左右了；同时 DRAM 环比涨价幅度从接近 20% 放缓到约 10%，现货市场的服务器内存条过去 6 周已经跌了 37%。"
+        },
+        {
+          "source_id": "2133803158199787989",
+          "passage_id": "t2",
+          "quote": "还有一笔很多人没注意的账：12 月 9 日芯片法案限制一到期，美光短短 7 个交易日就自己砸了 190 亿美元回购股票，买走了同期 8% 的成交量，把股价提前拉高了 29%。利好早就被自己买进价格里了，财报再好看也没人接盘。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "roger9949认为Claude Conjectures是Anthropic在生命科学上游的卡位。纯AI制药（RXRX、SDGR）的估值锚可能被击穿；测序耗材（TMO、ILMN）、大药企及私有临床数据方（TEM）受益。作者建议盯首批验证命中率，以及FRIDGE专利能否达成首笔大额授权。",
+      "author": "roger9949",
+      "id": "2133812168328159729",
+      "sources": [
+        {
+          "id": "2133812168328159729",
+          "author": "roger9949",
+          "url": "https://x.com/roger9949/status/2133812168328159729",
+          "published_at": "Fri Dec 18 06:30:39 +0000 2026"
+        }
+      ],
+      "icon": "🧬",
+      "resonance": false,
+      "event": "Claude Conjectures产业链影响",
+      "new_information": "按受损与受益划分医药链标的，并给出两项观察指标",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133812168328159729"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133812168328159729",
+          "passage_id": "t0",
+          "quote": ". $ANT 昨天发了 Claude Conjectures 和 1 亿美元科研验证资助池，表面看是做开源科学慈善，拆开账本其实是一次极其精明的生命科学上游卡位。"
+        },
+        {
+          "source_id": "2133812168328159729",
+          "passage_id": "t12",
+          "quote": "- 最受伤的是纯 AI 制药和早期计算生物平台（ $RXRX 、 $SDGR 等），靠专用算法挖靶点讲故事的估值锚会被击穿，市场以后只认临床管线和自有湿实验闭环。"
+        },
+        {
+          "source_id": "2133812168328159729",
+          "passage_id": "t14",
+          "quote": "- 卖水人和大药企反而是赢家：猜想供给爆发直接拉动上游测序、试剂耗材与自动化湿实验需求（ $TMO、 $ILMN 等）；早期分子变成买方市场，大药企（ $LLY 等）压低 BD 成本，继续靠三期临床和商业化渠道吃走最大块利润。"
+        },
+        {
+          "source_id": "2133812168328159729",
+          "passage_id": "t15",
+          "quote": "- 公域基因组数据被通用 Agent 扫干净之后，握着合规私有临床结局与多模态诊疗数据的公司（ $TEM 等）议价权会跟着提价。"
+        },
+        {
+          "source_id": "2133812168328159729",
+          "passage_id": "t17",
+          "quote": "一是明年下半年首批公开验证的真实命中率，"
+        },
+        {
+          "source_id": "2133812168328159729",
+          "passage_id": "t18",
+          "quote": "二是 FRIDGE 这类自研专利会不会跑出第一笔大额对外授权。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Hyperliquid L2 Elysium上线五周，Montra、Ascend等应用已回购约130万美元KNTQ，作者按年化估算约1380万美元。期间链上累计1.41亿笔交易、DEX成交39亿美元，一半排序器收入用于回购。",
+      "author": "PDmytriiev",
+      "id": "2133691161504252405",
+      "sources": [
+        {
+          "id": "2133691161504252405",
+          "author": "PDmytriiev",
+          "url": "https://x.com/PDmytriiev/status/2133691161504252405",
+          "published_at": "Thu Dec 17 22:29:49 +0000 2026"
+        }
+      ],
+      "icon": "🔥",
+      "resonance": false,
+      "event": "Elysium回购KNTQ",
+      "new_information": "五周回购约130万美元，作者估算年化约1380万美元",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133691161504252405"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133691161504252405",
+          "passage_id": "t4",
+          "quote": "→ 141M transactions and 2.35M addresses since the November 9 launch, with 14.9M transactions on December 2 alone."
+        },
+        {
+          "source_id": "2133691161504252405",
+          "passage_id": "t5",
+          "quote": "→ $3.9B in DEX volume so far."
+        },
+        {
+          "source_id": "2133691161504252405",
+          "passage_id": "t8",
+          "quote": "→ Elysium earned 8,990 $HYPE in fees (about $561K), and half of the sequencer revenue goes to kinetiq:native  buybacks."
+        },
+        {
+          "source_id": "2133691161504252405",
+          "passage_id": "t9",
+          "quote": "→ Including @MontraXYZ, @AscendLaunch and @Markets_xyz Elysium activity has bought about $1.3M of kinetiq:native in five weeks. Over a full year, that's about $13.8M."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Circle等要求以太坊抗量子升级原生支持NIST标准ML-DSA-65，以太坊倾向leanSPHINCS。ML-DSA-65合约验签约120万Gas，原生仅1.7万；Circle称支持leanSPHINCS的HSM或需3–5年。",
+      "author": "Bitwux",
+      "id": "2133813504381509993",
+      "sources": [
+        {
+          "id": "2133813504381509993",
+          "author": "Bitwux",
+          "url": "https://x.com/Bitwux/status/2133813504381509993",
+          "published_at": "Fri Dec 18 06:35:58 +0000 2026"
+        },
+        {
+          "id": "2133793190025007604",
+          "author": "Cointelegraph",
+          "url": "https://x.com/Cointelegraph/status/2133793190025007604",
+          "published_at": "Fri Dec 18 05:15:15 +0000 2026"
+        }
+      ],
+      "icon": "🔐",
+      "resonance": false,
+      "event": "Circle与以太坊抗量子签名分歧",
+      "new_information": "Circle要求原生支持ML-DSA-65，合约验签与原生验签Gas约为120万对1.7万",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133813504381509993",
+        "2133793190025007604"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133813504381509993",
+          "passage_id": "t2",
+          "quote": "以太坊希望采用安全假设更加保守的 leanSPHINCS，Circle 却希望以太坊原生支持符合美国 NIST 标准的 ML-DSA-65。"
+        },
+        {
+          "source_id": "2133813504381509993",
+          "passage_id": "t3",
+          "quote": "Circle 旗下有钱包每天需要签署7万笔交易，而按照他们的估计，生产支持以太坊倾向采用的新算法的硬件安全模块，可能还需要3—5年时间。"
+        },
+        {
+          "source_id": "2133813504381509993",
+          "passage_id": "t5",
+          "quote": "目前通过智能合约验证一次 ML-DSA-65 签名，需要约120万 Gas，如果按照提案提供原生支持，只需要1.7万 Gas，单项验签成本相差约70倍。"
+        },
+        {
+          "source_id": "2133793190025007604",
+          "passage_id": "t0",
+          "quote": "⚡️ LATEST: Crypto firms, led by Circle, are pressing Ethereum developers to support NIST-standardized quantum-resistant signatures in the upcoming upgrade, citing compliance and cost."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据WSJ，美国多家大银行近期遭AI提速的网络攻击，部分大行内部评估相当一部分来自中国等国家行为体。多起入侵涉及开源工具ARTEX，微软案例中从锁定目标到获高权限不到3小时；中国驻美使馆称不支持黑客活动。",
+      "author": "fxtrader",
+      "id": "2133807959281164690",
+      "sources": [
+        {
+          "id": "2133807959281164690",
+          "author": "fxtrader",
+          "url": "https://x.com/fxtrader/status/2133807959281164690",
+          "published_at": "Fri Dec 18 06:13:56 +0000 2026"
+        },
+        {
+          "id": "2133720188315148339",
+          "author": "WatcherGuru",
+          "url": "https://x.com/WatcherGuru/status/2133720188315148339",
+          "published_at": "Fri Dec 18 00:25:10 +0000 2026"
+        },
+        {
+          "id": "2133764705668014164",
+          "author": "DougAMacgregor",
+          "url": "https://x.com/DougAMacgregor/status/2133764705668014164",
+          "published_at": "Fri Dec 18 03:22:03 +0000 2026"
+        }
+      ],
+      "icon": "🏦",
+      "resonance": true,
+      "event": "美国银行遭AI网络攻击",
+      "new_information": "多起入侵涉ARTEX工具，提权不到3小时，部分大行评估归因国家行为体",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133807959281164690",
+        "2133720188315148339",
+        "2133764705668014164"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133807959281164690",
+          "passage_id": "t1",
+          "quote": "知情人士向WSJ透露，负责守护数万亿美元资产和海量客户数据的美国大型银行，近期连续遭遇速度和复杂程度前所未见的AI辅助网络攻击。多家大行内部高概率评估认为，其中相当一部分攻击来自中国及其他国家行为体（另有知情人士提到部分攻击似乎源自俄罗斯和朝鲜）。在银行方面看来，攻击者试图渗透银行底层基础设施，核心目的可能不只是窃财，而是搜集美国金融体系情报，或在潜在地缘冲突中具备扰乱金融系统的能力。"
+        },
+        {
+          "source_id": "2133807959281164690",
+          "passage_id": "t2",
+          "quote": "让银行高管真正坐不住的，是攻击工具的“工业化提速”。知情人士指出，近期针对银行和企业的多起入侵涉及一款名为ARTEX的开源工具——它在2026年7月由一名GitHub用户发布，能把多个AI代理串联起来，几乎无需人工干预就以机器速度反复试探漏洞。FBI已将其定性为被威胁行为体武器化的“代理平台”；微软追踪的多起案例显示，攻击者借助这类工具，从锁定目标到拿到高权限甚至不到3小时。"
+        },
+        {
+          "source_id": "2133807959281164690",
+          "passage_id": "t4",
+          "quote": "对于WSJ报道中的归因指控，中国驻美使馆发言人回应称不了解具体攻击情况，强调中方不鼓励、不支持、不纵容黑客活动，并指出网络攻击溯源是复杂技术问题，有关方面应基于确凿证据，而不是猜测或无端指责。"
+        },
+        {
+          "source_id": "2133720188315148339",
+          "passage_id": "t0",
+          "quote": "JUST IN: 🇺🇸🇨🇳 US banks face major wave of AI-powered cyberattacks suspected to originate from China, WSJ reports."
+        },
+        {
+          "source_id": "2133764705668014164",
+          "passage_id": "t0",
+          "quote": "BREAKING: Multiple US banks hit with large scale AI-powered cyber attack."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "“日落看板”截至11月16日已追踪37条下架或关停的网络，2026年四季度出现密集出清，覆盖各主流技术栈。Blast停链前至少2708.6万美元资产滞留，各链恢复方案多依赖团队名单或排除部分资产。",
+      "author": "Foresight_News",
+      "id": "2133797586767429853",
+      "sources": [
+        {
+          "id": "2133797586767429853",
+          "author": "Foresight_News",
+          "url": "https://x.com/Foresight_News/status/2133797586767429853",
+          "published_at": "Fri Dec 18 05:32:43 +0000 2026"
+        }
+      ],
+      "icon": "🌅",
+      "resonance": false,
+      "event": "L2集中关停与资产滞留",
+      "new_information": "37条网络关停，Blast至少2708.6万美元滞留",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133797586767429853"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133797586767429853",
+          "passage_id": "t1",
+          "quote": "透过神鱼团队 @bitfish  维护的「日落看板」，截至 2026 年 11 月 16 日的数据源更新，这份清单已追踪了 37 条处于下架、收尾或已结束状态的网络。"
+        },
+        {
+          "source_id": "2133797586767429853",
+          "passage_id": "t2",
+          "quote": "从时间分布不难看出，2026 年下半年尤其是第四季度出现了明显的密集出清，且横跨 OP Stack、ZK Stack、Arbitrum Orbit、Polygon CDK 乃至比特币生态，没有任何一种技术栈能够免疫。"
+        },
+        {
+          "source_id": "2133797586767429853",
+          "passage_id": "t9",
+          "quote": "即便是开放了 12 个月主网恢复通道的 Blast，善后过程同样充满中心化妥协与信息摩擦。根据 https://t.co/gbc0oveA0L 在 2026 年 10 月 28 日（停链前夕）做的链上扫描下限统计，剔除协议合约后，仅原生 ETH、USDB 和 WETH 三项资产，单地址持仓不少于 100 美元的仍有至少 9564 个地址、合计滞留至少 2708.6 万美元；其中单地址持仓在 1 万美元以上的大户至少有 329 个，合计滞留 1776 万美元，且超过一半存放在从未在以太坊主网交互过的地址或 Blast 专属合约里。"
+        },
+        {
+          "source_id": "2133797586767429853",
+          "passage_id": "t10",
+          "quote": "11 月 3 日旧桥暂停后，用户只能前往官方恢复站通过新合约申领（支持至 2027 年 11 月 4 日），而每个地址究竟能领回多少，由项目方维护的链下名单决定。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Hyperliquid 24小时手续费378万美元，超过Polymarket的365万美元。其手续费驱动的回购累计投入逾16.2亿美元，已回购5223万枚HYPE。",
+      "author": "TTT_News_",
+      "id": "2133789101061034416",
+      "sources": [
+        {
+          "id": "2133789101061034416",
+          "author": "TTT_News_",
+          "url": "https://x.com/TTT_News_/status/2133789101061034416",
+          "published_at": "Fri Dec 18 04:59:00 +0000 2026"
+        }
+      ],
+      "icon": "💧",
+      "resonance": false,
+      "event": "Hyperliquid日手续费超Polymarket",
+      "new_information": "378万对365万美元，累计回购5223万枚HYPE",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133789101061034416"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133789101061034416",
+          "passage_id": "t1",
+          "quote": "• Hyperliquid: $3.78M. • Polymarket: $3.65M."
+        },
+        {
+          "source_id": "2133789101061034416",
+          "passage_id": "t3",
+          "quote": "• Cumulative buyback funding: $1.62B+. • Total HYPE repurchased: 52.23M tokens. • Estimated value: $3.3B."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "RootData数据显示，截至12月17日，股票衍生品未平仓量达107.12亿美元。Binance 34.22亿、trade.xyz 17.46亿、Gate 12.90亿美元居前三，合计占60.31%。",
+      "author": "Jesse_GateLive",
+      "id": "2133797159829184978",
+      "sources": [
+        {
+          "id": "2133797159829184978",
+          "author": "Jesse_GateLive",
+          "url": "https://x.com/Jesse_GateLive/status/2133797159829184978",
+          "published_at": "Fri Dec 18 05:31:01 +0000 2026"
+        }
+      ],
+      "icon": "📊",
+      "resonance": false,
+      "event": "股票衍生品未平仓量",
+      "new_information": "总量107.12亿美元，前三平台占60.31%",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133797159829184978"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133797159829184978",
+          "passage_id": "q1",
+          "quote": "据 RootData 股票衍生品榜单数据 ，截至 12 月 17 日 13:40（UTC+8），股票衍生品未平仓量总规模达 107.12 亿美元。其中，Binance、https://t.co/6zpJpeOiCV 和 Gate 位列前三，合计未平仓量达 64.58 亿美元，占比为 60.31%。"
+        },
+        {
+          "source_id": "2133797159829184978",
+          "passage_id": "q2",
+          "quote": "具体来看，Binance 以 34.22 亿美元位居首位，占比为 31.95%；https://t.co/6zpJpeOiCV 以 17.46 亿美元位居第二，占比为 16.31%；Gate 以 12.90 亿美元位居第三，占比为 12.05%。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Venice收购Fabro背后的团队Lithos Computer，Chad Fowler出任CTO。Venice称以小团队实现年化收入逾2亿美元，Erik Voorhees称此次收购是为了2027年把开发速度提升百倍。",
+      "author": "ErikVoorhees",
+      "id": "2133735159514181679",
+      "sources": [
+        {
+          "id": "2133735159514181679",
+          "author": "ErikVoorhees",
+          "url": "https://x.com/ErikVoorhees/status/2133735159514181679",
+          "published_at": "Fri Dec 18 01:24:39 +0000 2026"
+        }
+      ],
+      "icon": "🏛️",
+      "resonance": false,
+      "event": "Venice收购Lithos",
+      "new_information": "年化收入逾2亿美元，收购团队并新任CTO",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133735159514181679"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133735159514181679",
+          "passage_id": "t0",
+          "quote": "We acquired Lithos to build 100x faster in 2027"
+        },
+        {
+          "source_id": "2133735159514181679",
+          "passage_id": "q1",
+          "quote": "Venice has acquired Lithos Computer, @brynary's team behind Fabro. And @chadfowler is joining as our CTO."
+        },
+        {
+          "source_id": "2133735159514181679",
+          "passage_id": "q2",
+          "quote": "We passed $200M in annualized revenue with a small team. Now we’re rebuilding how we ship. 🧵 https://t.co/KN9OEnzpdm"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "俄罗斯国家杜马通过法案，符合条件的稳定币交易免征22%增值税，追溯至2026年9月1日生效。",
+      "author": "Cointelegraph",
+      "id": "2133759239944348041",
+      "sources": [
+        {
+          "id": "2133759239944348041",
+          "author": "Cointelegraph",
+          "url": "https://x.com/Cointelegraph/status/2133759239944348041",
+          "published_at": "Fri Dec 18 03:00:20 +0000 2026"
+        }
+      ],
+      "icon": "🇷🇺",
+      "resonance": false,
+      "event": "俄罗斯稳定币交易免增值税",
+      "new_information": "免征22%增值税，追溯至9月1日",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133759239944348041"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133759239944348041",
+          "passage_id": "t7",
+          "quote": "🔸 Russia’s State Duma approved a bill exempting eligible stablecoin transactions from the 22% VAT, retroactive to September 1, 2026."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "SGRodriques肯定Claude Conjectures，但认为生物学除智能外还受实验验证制约：基因组等计算领域会快速推进，药物开发等仍需10–20年。他希望Anthropic同时公布验证失败的结果。",
+      "author": "SGRodriques",
+      "id": "2133727449360027757",
+      "sources": [
+        {
+          "id": "2133727449360027757",
+          "author": "SGRodriques",
+          "url": "https://x.com/SGRodriques/status/2133727449360027757",
+          "published_at": "Fri Dec 18 00:54:01 +0000 2026"
+        }
+      ],
+      "icon": "🔬",
+      "resonance": false,
+      "event": "Claude Conjectures验证瓶颈",
+      "new_information": "反驳“生物学数学化”，指出实验验证是关键制约",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133727449360027757"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133727449360027757",
+          "passage_id": "t4",
+          "quote": "In biology, there are two bottlenecks: intelligence and verification. More intelligence allows you to come up with more and better hypotheses, but it does not automatically help you verify those hypotheses any faster. There are certain areas of biology where intelligence is more of a bottleneck than others, and in those areas, language models will enable"
+        },
+        {
+          "source_id": "2133727449360027757",
+          "passage_id": "t11",
+          "quote": "1. We will see extremely rapid progress in the areas of biology that are particularly amenable to in silico work, such as genomics. All of Anthropic’s conjectures must be validated experimentally, and that will take time, but my guess is that most of them are probably right-ish."
+        },
+        {
+          "source_id": "2133727449360027757",
+          "passage_id": "t14",
+          "quote": "3. Finally, over the course of the next 10 or 20 years, we will make headway on the rest of biology, which consists primarily of problems that are slow to validate, including drug development. This will happen extremely fast by historical standards, but will still take a decade or two. But we will get there. (Indeed, you should expect remarkable progress in"
+        },
+        {
+          "source_id": "2133727449360027757",
+          "passage_id": "t19",
+          "quote": "Until then, I hope all of the frontier labs will exercise restraint in the way they discuss unverified findings from the models. There is a major risk that Anthropic’s very well-executed Conjectures launch turns into the starting gun for the great slop-ification of science. To avoid this, I also hope that they share negative results as well as positive ones,"
+        },
+        {
+          "source_id": "2133727449360027757",
+          "passage_id": "t20",
+          "quote": "which is essential for evaluating the ability of models to make new discoveries. (I.e., if they validated four hypotheses successfully, how many did they try to validate unsuccessfully?) When you have the biggest megaphone in the world, the way you choose to use it matters."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据Shopify前CTO晒出的图表，一年内每周合并PR从一万多增至六万多，每万次合并严重事故率降至近零。其Agent River今年5月参与约1/8的合并PR；App重构期间，Agent每天把人工审查意见写入技能文档。",
+      "author": "runes_leo",
+      "id": "2133806717469417837",
+      "sources": [
+        {
+          "id": "2133806717469417837",
+          "author": "runes_leo",
+          "url": "https://x.com/runes_leo/status/2133806717469417837",
+          "published_at": "Fri Dec 18 06:09:00 +0000 2026"
+        }
+      ],
+      "icon": "🛠️",
+      "resonance": false,
+      "event": "Shopify AI工程效率数据",
+      "new_information": "周合并PR增至六万多，严重事故率降至近零",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133806717469417837"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133806717469417837",
+          "passage_id": "t1",
+          "quote": "这是 Shopify 前 CTO 看到自家公司工程数据后的感慨。"
+        },
+        {
+          "source_id": "2133806717469417837",
+          "passage_id": "t2",
+          "quote": "橙色是每周合并的代码变更数量，蓝色是每万次合并对应的严重事故数。"
+        },
+        {
+          "source_id": "2133806717469417837",
+          "passage_id": "t3",
+          "quote": "过去一年，每周合并量从一万多涨到了六万多，严重事故率却一路跌到了接近零。"
+        },
+        {
+          "source_id": "2133806717469417837",
+          "passage_id": "t8",
+          "quote": "今年5月份的时候，公司每8个合并的 PR 里，就有1个是它参与编写的。"
+        },
+        {
+          "source_id": "2133806717469417837",
+          "passage_id": "t17",
+          "quote": "在这次 App 重构期间，每天结束的时候，他们都会让一个 Agent 把当天人类留下的所有代码审查意见重新看一遍，更新到自己的 Skills 和架构文档里。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "0xJeff统计，链上推理单日用量创近2.5万亿token新高（不含Venice），另有Pearl达7140亿、Orbio于12月16日达1100亿，均为各自新高。",
+      "author": "0xJeff",
+      "id": "2133810410478321679",
+      "sources": [
+        {
+          "id": "2133810410478321679",
+          "author": "0xJeff",
+          "url": "https://x.com/0xJeff/status/2133810410478321679",
+          "published_at": "Fri Dec 18 06:23:40 +0000 2026"
+        }
+      ],
+      "icon": "🧠",
+      "resonance": false,
+      "event": "链上推理用量新高",
+      "new_information": "不含Venice的单日链上推理量近2.5万亿token，创新高",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133810410478321679"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133810410478321679",
+          "passage_id": "t1",
+          "quote": "> New ATH day of almost ~2.5T tok/day (excluding Venice)"
+        },
+        {
+          "source_id": "2133810410478321679",
+          "passage_id": "t3",
+          "quote": "> Orbio hit 110B tok/day ATH on Dec 16"
+        },
+        {
+          "source_id": "2133810410478321679",
+          "passage_id": "t5",
+          "quote": "> Pearl also hit 714B tok/day ATH"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "cyrilXBT称，BTC在12月17日跌至4.24万美元后反弹超8%，爆仓以空头为主，MVRV Z值跌破0；但ETF五日净流出10.6亿美元，恐贪指数仅8。他给出的关键位：收复5.05万美元（20日均线）趋势才开始转向，4.24万美元须守住。",
+      "author": "cyrilXBT",
+      "id": "2133849803864048063",
+      "sources": [
+        {
+          "id": "2133849803864048063",
+          "author": "cyrilXBT",
+          "url": "https://x.com/cyrilXBT/status/2133849803864048063",
+          "published_at": "Fri Dec 18 09:00:12 +0000 2026"
+        }
+      ],
+      "icon": "₿",
+      "resonance": false,
+      "event": "BTC自4.24万美元低点反弹及关键价位",
+      "new_information": "反弹超8%以空头爆仓为主，MVRV Z跌破0，作者给出关键价位",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133849803864048063"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133849803864048063",
+          "passage_id": "t10",
+          "quote": "BTC dropped to $42.4K yesterday, its lowest since December 5."
+        },
+        {
+          "source_id": "2133849803864048063",
+          "passage_id": "t11",
+          "quote": "Then it ripped over 8%."
+        },
+        {
+          "source_id": "2133849803864048063",
+          "passage_id": "t12",
+          "quote": "Most of the liquidations were shorts."
+        },
+        {
+          "source_id": "2133849803864048063",
+          "passage_id": "t15",
+          "quote": "Bitcoin's MVRV Z score just dropped below zero."
+        },
+        {
+          "source_id": "2133849803864048063",
+          "passage_id": "t20",
+          "quote": "ETFs have bled $1.06B over five straight days."
+        },
+        {
+          "source_id": "2133849803864048063",
+          "passage_id": "t21",
+          "quote": "Fear and Greed is at 8."
+        },
+        {
+          "source_id": "2133849803864048063",
+          "passage_id": "t24",
+          "quote": "$50.5K: the 20 day average. Reclaim it and the trend starts to turn."
+        },
+        {
+          "source_id": "2133849803864048063",
+          "passage_id": "t26",
+          "quote": "$42.4K: yesterday's low. Has to hold."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "引文认为，美股本轮暴涨主要由空头回补和做市商负Gamma对冲驱动，摩根士丹利称当前负Gamma敞口为2010年以来最极端。周五四巫日到期退出的负Gamma不到一半，更多留到12月31日，下跌时同样会放大波动。kw666称盘前0DTE看涨期权大量涌入，并强调大仓位须保持对冲。",
+      "author": "kw666_2006",
+      "id": "2133849342117110072",
+      "sources": [
+        {
+          "id": "2133849342117110072",
+          "author": "kw666_2006",
+          "url": "https://x.com/kw666_2006/status/2133849342117110072",
+          "published_at": "Fri Dec 18 08:58:22 +0000 2026"
+        }
+      ],
+      "icon": "🎢",
+      "resonance": false,
+      "event": "美股暴涨的负Gamma解读",
+      "new_information": "四巫日退出的负Gamma不到一半，其余留至12月31日，下跌时同样放大",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133849342117110072"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133849342117110072",
+          "passage_id": "t0",
+          "quote": "昨天行情在我看来是大量0dte call涌入引发的，盘前几个小时就开始了一波一波向海浪一样，开盘后更是疯狂。那会的otm call价格扭曲程度是我近一年来都没看到的。其实我昨天晚上就感觉到要大涨，是从期权结构中得出的，但是也不敢，最后就下了个万分之几的单向仓位。大仓位必须是对冲的平衡的，这是原则。"
+        },
+        {
+          "source_id": "2133849342117110072",
+          "passage_id": "q4",
+          "quote": "可问题是，股价不但没跌，反而开始涨。空头浮亏越来越大，扛不住了，只能在市场上买回股票止损平仓。这个\"买回\"的动作，本身就是一笔买盘。当成千上万的空头同时买回，就越买越涨、越涨越逼着更多人买——踩踏式上涨，专业点叫\"逼空\"。高盛那个\"被做空最多\"的股票组合，一天就反弹了10%，这就是空头在夺路而逃。"
+        },
+        {
+          "source_id": "2133849342117110072",
+          "passage_id": "q6",
+          "quote": "关键来了：当他们背着负Gamma的时候，对冲逻辑会变成——涨了就追着买，跌了就追着卖。你听出来了吗？这是顺着一个方向踩油门，而不是踩刹车。指数一涨，他们被迫买入期货，买盘又把指数推得更高，于是再买……一个自我强化的正反馈。摩根士丹利说，眼下这种负Gamma敞口，是2010年以来最极端的一次。"
+        },
+        {
+          "source_id": "2133849342117110072",
+          "passage_id": "q7",
+          "quote": "    那为什么偏偏是这两天爆发？因为时间点太巧了——周五是所谓的\"三巫日\"，股指、个股、ETF的期权同时到期，名义规模约7.6万亿美元，历史最大。到期前，做市商要集中调整仓位、回补期货，这股买盘正好叠加进来，把涨幅进一步放大。"
+        },
+        {
+          "source_id": "2133849342117110072",
+          "passage_id": "q9",
+          "quote": "更关键：周五并不会让所有负Gamma消失。光头数据显示，到期退出的负Gamma不到一半，更大的仓位被留到了12月31日。这意味着——同一台机器，涨的时候帮你踩油门，跌的时候同样会帮你踩油门往下砸。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "币安今日北京时间16:30起上线USDC结算的EUR/USD、GBP/USD、USD/JPY永续，全天交易，每8小时结算资金费率。R_binance提示，周末外汇现货休市时合约仍可成交，周一可用同一分钟数据比较价差和盘口恢复情况；持仓过夜需计入资金费率。",
+      "author": "R_binance",
+      "id": "2133842289516818503",
+      "sources": [
+        {
+          "id": "2133842289516818503",
+          "author": "R_binance",
+          "url": "https://x.com/R_binance/status/2133842289516818503",
+          "published_at": "Fri Dec 18 08:30:21 +0000 2026"
+        }
+      ],
+      "icon": "💱",
+      "resonance": false,
+      "event": "币安上线三个外汇永续",
+      "new_information": "EUR/USD等三个外汇永续上线，及周末价差观察方法",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133842289516818503"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133842289516818503",
+          "passage_id": "t0",
+          "quote": "币安计划今天下午上线三份以 USDC 结算的外汇永续。按平台公告，北京时间 16:30 上 EUR/USD，16:35 上 GBP/USD，16:40 上 USD/JPY。产品会全天交易，是否可用取决于所在地区。"
+        },
+        {
+          "source_id": "2133842289516818503",
+          "passage_id": "t1",
+          "quote": "这次值得看的是周末。大部分外汇现货市场休市时，币安的合约仍能成交，但你看到的是交易所里的衍生品价格。周末有新闻，合约可以先动。等现货恢复报价，两边可能出现价差。公告还列了每八小时结算资金费率，持仓过夜要把这笔成本算进去。"
+        },
+        {
+          "source_id": "2133842289516818503",
+          "passage_id": "t2",
+          "quote": "如果只想观察，不用下单。开盘后先记下合约买一、卖一、标记价格和下一次资金费率。周末再记一次，同时标明外汇现货报价停在哪个时间。等周一现货重新报价，拿同一分钟的数据比较，看看价差收了多少、盘口有没有恢复。用这个办法能区分价格在动和当时能否按接近那个价格成交。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Bitwise ETF钱包12月17日在HyperCore收到31,504枚HYPE（约206万美元），为10月30日以来最大单笔存入，也是8月以来首个净流入周。",
+      "author": "HyperliquidNews",
+      "id": "2133638947712475224",
+      "sources": [
+        {
+          "id": "2133638947712475224",
+          "author": "HyperliquidNews",
+          "url": "https://x.com/HyperliquidNews/status/2133638947712475224",
+          "published_at": "Thu Dec 17 19:02:20 +0000 2026"
+        }
+      ],
+      "icon": "💧",
+      "resonance": false,
+      "event": "Bitwise ETF增持HYPE",
+      "new_information": "单日存入3.15万枚HYPE，8月来首个净流入周",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133638947712475224"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133638947712475224",
+          "passage_id": "t0",
+          "quote": "🚨 BITWISE IS ADDING $HYPE ON HYPERCORE."
+        },
+        {
+          "source_id": "2133638947712475224",
+          "passage_id": "t1",
+          "quote": "The @Bitwise ETF wallet has received 31,504 HYPE ($2.06M) today, its biggest deposit since October 30 ($2.55M)."
+        },
+        {
+          "source_id": "2133638947712475224",
+          "passage_id": "t2",
+          "quote": "It is also its first week of net inflows on HyperCore since August. https://t.co/SA9TNCDGDw"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "OKX Ventures认为策展金库的收费与风险分担仍不成熟：已列出的Morpho Vault V2中仅约三分之一资产可即时提取，按APY竞争时更保守的策展人可能流失存款。建议按完整信用周期、扣除信用损失、流动性成本和管理费后评估，而非只看AUM与APY。",
+      "author": "OKX_Ventures",
+      "id": "2133799264077959362",
+      "sources": [
+        {
+          "id": "2133799264077959362",
+          "author": "OKX_Ventures",
+          "url": "https://x.com/OKX_Ventures/status/2133799264077959362",
+          "published_at": "Fri Dec 18 05:39:23 +0000 2026"
+        }
+      ],
+      "icon": "🏦",
+      "resonance": false,
+      "event": "DeFi策展金库评估框架",
+      "new_information": "Vault V2仅约三分之一资产可即时提取，主张按完整信用周期评估策展人",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133799264077959362"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133799264077959362",
+          "passage_id": "t5",
+          "quote": "We think active curation is a good business, though the economics of how curators get paid and how they share risk are still fairly immature."
+        },
+        {
+          "source_id": "2133799264077959362",
+          "passage_id": "t7",
+          "quote": "As more wallets, exchanges and fintechs aggregate vaults, APY becomes an easy way for users to compare products. A curator that underwrites more conservatively and keeps more liquidity on hand could actually lose deposits to a more aggressive competitor."
+        },
+        {
+          "source_id": "2133799264077959362",
+          "passage_id": "t10",
+          "quote": "Only about a third of the assets in listed Morpho Vault V2s are immediately withdrawable. A seven-day timelock gives depositors seven days to react, but when most of the capital is already lent out, exits depend on repayments or fresh liquidity. Several vaults can also draw on the same underlying market, so early withdrawals eat into the liquidity available"
+        },
+        {
+          "source_id": "2133799264077959362",
+          "passage_id": "t15",
+          "quote": "Ultimately, a curator's performance should be measured over a full credit cycle, after credit losses, liquidity costs and management fees. Today, most of the attention goes to AUM and APY. Both can go up while credit risk is quietly accumulating."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Flying Tulip在Morpho推出ssftUSD循环借贷，最高6.5倍杠杆，官方估算稳定币净APY约37%，执行前可预览APY与健康因子。",
+      "author": "TTT_News_",
+      "id": "2133842203214536818",
+      "sources": [
+        {
+          "id": "2133842203214536818",
+          "author": "TTT_News_",
+          "url": "https://x.com/TTT_News_/status/2133842203214536818",
+          "published_at": "Fri Dec 18 08:30:00 +0000 2026"
+        }
+      ],
+      "icon": "🔁",
+      "resonance": false,
+      "event": "ssftUSD在Morpho循环借贷",
+      "new_information": "最高6.5倍杠杆，官方估算净APY约37%",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133842203214536818"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133842203214536818",
+          "passage_id": "t0",
+          "quote": "📈 NEW: @flyingtulip_ INTRODUCES ssftUSD LOOPING ON MORPHO, OFFERING AN ESTIMATED 37% NET APY ON STABLECOINS WITH UP TO 6.5X LEVERAGE."
+        },
+        {
+          "source_id": "2133842203214536818",
+          "passage_id": "t1",
+          "quote": "USERS CAN PREVIEW APY AND HEALTH FACTOR BEFORE EXECUTING LEVERAGED POSITIONS. https://t.co/wSc65SqXFQ"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "waleswoosh开始小额撸INK空投：买入xStocks存入Jupiter Lend赚积分，注册Kraken Pro获得500 Ink积分，并向Tydro存款，暂未参与NFT。",
+      "author": "waleswoosh",
+      "id": "2133860650308829493",
+      "sources": [
+        {
+          "id": "2133860650308829493",
+          "author": "waleswoosh",
+          "url": "https://x.com/waleswoosh/status/2133860650308829493",
+          "published_at": "Fri Dec 18 09:43:18 +0000 2026"
+        }
+      ],
+      "icon": "🪂",
+      "resonance": false,
+      "event": "INK空投参与路径",
+      "new_information": "xStocks存Jupiter Lend、Kraken Pro注册等撸法",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133860650308829493"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133860650308829493",
+          "passage_id": "t0",
+          "quote": "Started doing some small farming just in case this cooks so I'm not completely sidelined, bought some xStocks and deposited them into Jupiter Lend to earn points, got 500 Ink points for signing up for Kraken Pro, and deposited some money into Tydro, no NFTs yet but planning to add some"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "以太坊基金会研究员Justin Drake称，一个七人专家团队发现了针对椭圆曲线“更具毁灭性”的攻击，尚未公开；团队正评估后果，准备以负责任的方式披露。",
+      "author": "CoinMarketCap",
+      "id": "2133571693536788546",
+      "sources": [
+        {
+          "id": "2133571693536788546",
+          "author": "CoinMarketCap",
+          "url": "https://x.com/CoinMarketCap/status/2133571693536788546",
+          "published_at": "Thu Dec 17 14:35:06 +0000 2026"
+        }
+      ],
+      "icon": "🔓",
+      "resonance": false,
+      "event": "Justin Drake称椭圆曲线新攻击",
+      "new_information": "七人团队发现更强攻击，尚未公开，拟负责任披露",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133571693536788546"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133571693536788546",
+          "passage_id": "t0",
+          "quote": "LATEST: 🚨 Ethereum Foundation researcher Justin Drake says a team of seven world experts has \"found a much more devastating attack\" on elliptic curves that it hasn't released yet."
+        },
+        {
+          "source_id": "2133571693536788546",
+          "passage_id": "t1",
+          "quote": "\"We're working very, very hard to understand the consequences and publish in a responsible way.\" https://t.co/RO00pbPl4D"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "PhyrexNi测算：CPN年化支付额逾580亿美元，假设万分之五净网络费，年收入约2900万美元；要追平约9.94亿美元的年化净储备收入，支付额需近2万亿美元，为目前34倍。",
+      "author": "PhyrexNi",
+      "id": "2133824769036255401",
+      "sources": [
+        {
+          "id": "2133824769036255401",
+          "author": "PhyrexNi",
+          "url": "https://x.com/PhyrexNi/status/2133824769036255401",
+          "published_at": "Fri Dec 18 07:20:44 +0000 2026"
+        }
+      ],
+      "icon": "🧮",
+      "resonance": false,
+      "event": "Circle CPN网络费收入测算",
+      "new_information": "按假设费率测算，CPN需近2万亿美元年支付额才能追平储备收入",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133824769036255401"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133824769036255401",
+          "passage_id": "t5",
+          "quote": "而且 CPN 部分业务已经开始收费了。按照 Circle CEO 在财报会上公布的数据，截至 10月30日 CPN 年化支付金额超过了 580 亿美元。"
+        },
+        {
+          "source_id": "2133824769036255401",
+          "passage_id": "t6",
+          "quote": "假设每支付 10,000 美元，Circle 收取的网络费扣除直接成本以后能剩下 5 美元（万分之五），一年就是 2,900 万美元。"
+        },
+        {
+          "source_id": "2133824769036255401",
+          "passage_id": "t7",
+          "quote": "而 Circle 第三季度的储备收入扣掉分销和交易成本以后，折合一年约 9.94 亿美元。按照上面的假设 CPN 想通过网络费获得相同的收益，年支付金额需要接近 2 万亿美元，是目前的 34 倍。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "banteg在为Curve Twocrypto做数学形式化验证时发现关键提款漏洞，并于11月5日报告；受影响池无法升级，已通过调参缓解，他称未发现资金损失。Curve称该漏洞仅能借Lean发现。",
+      "author": "CurveFinance",
+      "id": "2133860843838373997",
+      "sources": [
+        {
+          "id": "2133860843838373997",
+          "author": "CurveFinance",
+          "url": "https://x.com/CurveFinance/status/2133860843838373997",
+          "published_at": "Fri Dec 18 09:44:05 +0000 2026"
+        },
+        {
+          "id": "2133861125255270511",
+          "author": "newmichwill",
+          "url": "https://x.com/newmichwill/status/2133861125255270511",
+          "published_at": "Fri Dec 18 09:45:12 +0000 2026"
+        }
+      ],
+      "icon": "🛠️",
+      "resonance": false,
+      "event": "Curve Twocrypto提款漏洞",
+      "new_information": "关键提款漏洞已通过调参缓解，未见资金损失",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133860843838373997",
+        "2133861125255270511"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133860843838373997",
+          "passage_id": "t0",
+          "quote": "Issue found and mitigated in Twocrypto."
+        },
+        {
+          "source_id": "2133860843838373997",
+          "passage_id": "t1",
+          "quote": "Very cool finding. Was only possible to find using Lean: fuzzing would have taken some thousands of years to find it."
+        },
+        {
+          "source_id": "2133860843838373997",
+          "passage_id": "q0",
+          "quote": "on november 5 i reported a critical withdrawal bug in curve’s twocrypto. i found it while trying to formally verify the math."
+        },
+        {
+          "source_id": "2133860843838373997",
+          "passage_id": "q1",
+          "quote": "the affected pools couldn’t be upgraded, so we mitigated the bug by changing their parameters. i found no evidence that anyone lost funds to it."
+        },
+        {
+          "source_id": "2133861125255270511",
+          "passage_id": "q0",
+          "quote": "on november 5 i reported a critical withdrawal bug in curve’s twocrypto. i found it while trying to formally verify the math."
+        },
+        {
+          "source_id": "2133861125255270511",
+          "passage_id": "q1",
+          "quote": "the affected pools couldn’t be upgraded, so we mitigated the bug by changing their parameters. i found no evidence that anyone lost funds to it."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Bitget获迪拜VARA颁发的完整VASP牌照，计划向合格阿联酋居民提供现货及最高5倍杠杆交易，相关服务尚需进一步批准。迪拜办公室初期最多30人，含常驻CEO与合规官。",
+      "author": "Foresight_News",
+      "id": "2133850106608972185",
+      "sources": [
+        {
+          "id": "2133850106608972185",
+          "author": "Foresight_News",
+          "url": "https://x.com/Foresight_News/status/2133850106608972185",
+          "published_at": "Fri Dec 18 09:01:25 +0000 2026"
+        },
+        {
+          "id": "2133846735424286875",
+          "author": "Cointelegraph",
+          "url": "https://x.com/Cointelegraph/status/2133846735424286875",
+          "published_at": "Fri Dec 18 08:48:01 +0000 2026"
+        },
+        {
+          "id": "2133856827628798453",
+          "author": "_FORAB",
+          "url": "https://x.com/_FORAB/status/2133856827628798453",
+          "published_at": "Fri Dec 18 09:28:07 +0000 2026"
+        },
+        {
+          "id": "2133853101958508747",
+          "author": "xiejiayinBitget",
+          "url": "https://x.com/xiejiayinBitget/status/2133853101958508747",
+          "published_at": "Fri Dec 18 09:13:19 +0000 2026"
+        }
+      ],
+      "icon": "🇦🇪",
+      "resonance": true,
+      "event": "Bitget获迪拜VARA牌照",
+      "new_information": "获完整VASP牌照，拟开放现货和最高5倍杠杆",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133850106608972185",
+        "2133846735424286875",
+        "2133856827628798453",
+        "2133853101958508747"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133850106608972185",
+          "passage_id": "t1",
+          "quote": "Bitget @Bitget_zh  宣布已获得迪拜虚拟资产监管局（VARA）颁发的完整虚拟资产服务提供商（VASP）牌照，涵盖其获批的全部业务活动。"
+        },
+        {
+          "source_id": "2133850106608972185",
+          "passage_id": "t2",
+          "quote": "Bitget 计划向符合条件的阿联酋居民提供现货及杠杆交易服务，各项服务将在取得必要批准后陆续上线。"
+        },
+        {
+          "source_id": "2133850106608972185",
+          "passage_id": "t3",
+          "quote": "此外，Bitget 计划将迪拜设为其中东及北非（MENA）地区的创新中心，汇聚区域及国际人才、技术与行业合作资源。迪拜办公室预计初期团队规模最多 30 人，包括常驻当地的 CEO 和合规官，并计划随业务发展继续扩充团队。"
+        },
+        {
+          "source_id": "2133846735424286875",
+          "passage_id": "t0",
+          "quote": "🇦🇪 JUST IN: Bitget secures a full VASP license from Dubai’s VARA."
+        },
+        {
+          "source_id": "2133846735424286875",
+          "passage_id": "t1",
+          "quote": "The exchange plans to offer spot and margin trading with up to 5x leverage to eligible UAE residents, subject to further approvals. https://t.co/ysJ0uavLDq"
+        },
+        {
+          "source_id": "2133856827628798453",
+          "passage_id": "t0",
+          "quote": "怎么都去迪拜了？Bitget 宣布其迪拜子公司，获得迪拜监管局正式交易所牌照，同时预计为当地办公室，增加更多现场办公人员，并配齐当地 CEO 和合规官，这意味着部分交易所员工，可能需要前往迪拜办公。"
+        },
+        {
+          "source_id": "2133853101958508747",
+          "passage_id": "q0",
+          "quote": "我们很高兴地宣布Bitget已正式获得迪拜虚拟资产监管局（VARA）颁发的完整虚拟资产服务商（VASP）牌照，获准在阿联酋市场开展全部核准业务活动。🇦🇪 https://t.co/EpDNYmXrJ1"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Allium 2027展望报告称，截至11月RWA已占链上交易与支付量的三分之一，一年前为6%。周末永续价格比周五收盘价更贴近股票重开价，Anthropic上市前一天，其pre-IPO永续对首日收盘价的定价比IPO价更准。",
+      "author": "Aster_DEX",
+      "id": "2133849816539271432",
+      "sources": [
+        {
+          "id": "2133849816539271432",
+          "author": "Aster_DEX",
+          "url": "https://x.com/Aster_DEX/status/2133849816539271432",
+          "published_at": "Fri Dec 18 09:00:15 +0000 2026"
+        },
+        {
+          "id": "2133848588560322721",
+          "author": "Micky_Gate",
+          "url": "https://x.com/Micky_Gate/status/2133848588560322721",
+          "published_at": "Fri Dec 18 08:55:23 +0000 2026"
+        },
+        {
+          "id": "2133813534127718521",
+          "author": "animocaresearch",
+          "url": "https://x.com/animocaresearch/status/2133813534127718521",
+          "published_at": "Fri Dec 18 06:36:05 +0000 2026"
+        }
+      ],
+      "icon": "📊",
+      "resonance": true,
+      "event": "Allium链上金融2027报告",
+      "new_information": "RWA占链上量1/3，永续价格领先股票重开价",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133849816539271432",
+        "2133848588560322721",
+        "2133813534127718521"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133849816539271432",
+          "passage_id": "q2",
+          "quote": "The groundwork was laid in 2026. Crypto's own markets slowed while stocks, Treasuries and payments grew onchain, and by November real-world assets made up a third of onchain trading and payment volume, up from 6% a year earlier."
+        },
+        {
+          "source_id": "2133849816539271432",
+          "passage_id": "q3",
+          "quote": "That shift changes what onchain data is for. On weekends, perpetual prices tracked where stocks reopened more closely than Friday's close did. The day before Anthropic listed, its pre-IPO perpetual priced the first-day close more closely than the IPO price did. Onchain markets are becoming a source of market intelligence for investors well beyond crypto."
+        },
+        {
+          "source_id": "2133848588560322721",
+          "passage_id": "t1",
+          "quote": "按 @AlliumLabs 最新发布的《State of Onchain Finance: 2027 Outlook》，@Gate_zh 今年前十个月现货交易量位列全球 TOP 3；报告里也把“分销渠道与资产发行同样重要”和代币化股票的演进摆在了台面上。"
+        },
+        {
+          "source_id": "2133813534127718521",
+          "passage_id": "t2",
+          "quote": "@AlliumLabs 's State of Onchain Finance: 2027 Outlook report on the gap between flat stablecoin supply and fast-growing tokenized real-world assets, and what it means for collateral in 2027."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Morpho Midnight固定利率借贷已在RockawayX策展的三个金库上线。Paul Frambot称Rockaway是首个通过timelock接入Midnight适配器的策展人，已结算首笔50万美元交易。",
+      "author": "PaulFrambot",
+      "id": "2133855640787235001",
+      "sources": [
+        {
+          "id": "2133855640787235001",
+          "author": "PaulFrambot",
+          "url": "https://x.com/PaulFrambot/status/2133855640787235001",
+          "published_at": "Fri Dec 18 09:23:24 +0000 2026"
+        }
+      ],
+      "icon": "🔒",
+      "resonance": false,
+      "event": "Morpho Midnight首批固定利率交易",
+      "new_information": "RockawayX策展的三个金库上线，并结算首笔50万美元交易",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133855640787235001"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133855640787235001",
+          "passage_id": "t0",
+          "quote": "Looks like Rockaway is the first curator to pass the timelock to add the Midnight adapter, and has already settled its first $500k trade."
+        },
+        {
+          "source_id": "2133855640787235001",
+          "passage_id": "q0",
+          "quote": "1/ Fixed-rate lending is live on three vaults curated by RockawayX on @Morpho."
+        },
+        {
+          "source_id": "2133855640787235001",
+          "passage_id": "q1",
+          "quote": "As of today, RockawayX USDC Yield, RockawayX Confidential RWA USDC and Belem RWA EURCV can lend through Morpho Midnight at a fixed rate for a fixed term."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据Kalshi转述，FBI发现朝鲜黑客经营一家虚假区块链公司，以“代码审查测试”诱骗加密开发者安装恶意软件，进而盗取加密资产。",
+      "author": "Kalshi",
+      "id": "2133843248632254807",
+      "sources": [
+        {
+          "id": "2133843248632254807",
+          "author": "Kalshi",
+          "url": "https://x.com/Kalshi/status/2133843248632254807",
+          "published_at": "Fri Dec 18 08:34:10 +0000 2026"
+        }
+      ],
+      "icon": "🕵️",
+      "resonance": false,
+      "event": "朝鲜黑客假公司钓鱼开发者",
+      "new_information": "FBI发现以代码审查测试植入恶意软件盗币",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133843248632254807"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133843248632254807",
+          "passage_id": "t0",
+          "quote": "🚨 FBI finds North Korean hackers ran a fake blockchain firm to lure crypto developers into \"code review tests\" that installed malware and stole crypto"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Mercor CEO否认为中国实验室做模型蒸馏，但称本月将停止对华销售，对华业务占收入比例很小。MaxForAI称Surge AI也在逐步停止对华销售。",
+      "author": "MaxForAI",
+      "id": "2133864228821893481",
+      "sources": [
+        {
+          "id": "2133864228821893481",
+          "author": "MaxForAI",
+          "url": "https://x.com/MaxForAI/status/2133864228821893481",
+          "published_at": "Fri Dec 18 09:57:32 +0000 2026"
+        }
+      ],
+      "icon": "🧑‍🔬",
+      "resonance": false,
+      "event": "Mercor停止对华销售",
+      "new_information": "Mercor本月停止对华销售，Surge AI也在逐步停止",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133864228821893481"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133864228821893481",
+          "passage_id": "q1",
+          "quote": "First, Mercor does not distill models for Chinese labs. We never use frontier models to create data for other companies."
+        },
+        {
+          "source_id": "2133864228821893481",
+          "passage_id": "q3",
+          "quote": "Still, as we’ve said, we’re ending sales to China this month."
+        },
+        {
+          "source_id": "2133864228821893481",
+          "passage_id": "q4",
+          "quote": "It was a very small percentage of our revenue, and our work is becoming increasingly critical to national security. It’s important to me that we have an active dialogue with Congress and the Administration on this issue, and I’m committed to working with lawmakers to set the standard for our entire industry."
+        },
+        {
+          "source_id": "2133864228821893481",
+          "passage_id": "t13",
+          "quote": "目前除了Mercor，另一家数据标注巨头Surge AI也在逐步停止对华销售。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据Eric Balchunas，Interactive Brokers将推出7×24小时交易，距其宣布24/5交易仅约10天，此次加入周末时段。",
+      "author": "EricBalchunas",
+      "id": "2133584716108329184",
+      "sources": [
+        {
+          "id": "2133584716108329184",
+          "author": "EricBalchunas",
+          "url": "https://x.com/EricBalchunas/status/2133584716108329184",
+          "published_at": "Thu Dec 17 15:26:51 +0000 2026"
+        }
+      ],
+      "icon": "🕐",
+      "resonance": false,
+      "event": "IBKR推7×24交易",
+      "new_information": "在24/5基础上加入周末交易",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133584716108329184"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133584716108329184",
+          "passage_id": "t0",
+          "quote": "Interactive brokers is going to 24/7 trading. They had just announced 24/5 trading 10 days ago, but adding weekends now.  Nihil sacrum. https://t.co/wU5BCTs8Vl"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Aptos Labs CTO提出抗量子三阶段计划：先在共识中采用Falcon签名，再用SLH-DSA为已提交状态做检查点，最后转向不依赖签名的共识；主网变更需治理投票。",
+      "author": "Aptos",
+      "id": "2133608676636397664",
+      "sources": [
+        {
+          "id": "2133608676636397664",
+          "author": "Aptos",
+          "url": "https://x.com/Aptos/status/2133608676636397664",
+          "published_at": "Thu Dec 17 17:02:03 +0000 2026"
+        }
+      ],
+      "icon": "🛡️",
+      "resonance": false,
+      "event": "Aptos抗量子共识计划",
+      "new_information": "共识层抗量子的三阶段路线",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133608676636397664"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133608676636397664",
+          "passage_id": "t1",
+          "quote": "Aptos Labs CTO @SashaSpiegelman and CEO @AveryChing on Sasha's three-stage plan for Aptos Labs engineering:"
+        },
+        {
+          "source_id": "2133608676636397664",
+          "passage_id": "t2",
+          "quote": "• Falcon, a lattice-based signature scheme, for consensus first"
+        },
+        {
+          "source_id": "2133608676636397664",
+          "passage_id": "t3",
+          "quote": "• SLH-DSA, a hash-based signature scheme, to checkpoint committed state"
+        },
+        {
+          "source_id": "2133608676636397664",
+          "passage_id": "t4",
+          "quote": "• Then consensus that doesn't rely on signatures at all"
+        },
+        {
+          "source_id": "2133608676636397664",
+          "passage_id": "t5",
+          "quote": "Changes to mainnet are subject to a governance vote."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Centrifuge称，首个参考美国房价指数的数字资产USHP基于其金库构建，追踪Index Industries专有指数，面向合格非美国投资者，无需持有具体房产即可获得美国房市敞口。",
+      "author": "centrifuge",
+      "id": "2133854533055021315",
+      "sources": [
+        {
+          "id": "2133854533055021315",
+          "author": "centrifuge",
+          "url": "https://x.com/centrifuge/status/2133854533055021315",
+          "published_at": "Fri Dec 18 09:19:00 +0000 2026"
+        }
+      ],
+      "icon": "🏠",
+      "resonance": false,
+      "event": "USHP美国房价指数代币",
+      "new_information": "首个追踪美国房价指数的代币，基于Centrifuge金库",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133854533055021315"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133854533055021315",
+          "passage_id": "t0",
+          "quote": "The first digital asset referencing a U.S. home price index is built on Centrifuge vaults."
+        },
+        {
+          "source_id": "2133854533055021315",
+          "passage_id": "q3",
+          "quote": "Built around a proprietary index developed by Index Industries, USHP applies to housing the same principles of index investing that transformed access to equity and fixed income markets."
+        },
+        {
+          "source_id": "2133854533055021315",
+          "passage_id": "q4",
+          "quote": "A new way for eligible non-U.S. investors to gain broad exposure to the U.S. housing market without owning individual properties."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据FT报道，Google已开始向Oracle等云厂商及Jane Street等交易机构出售TPU；Google Cloud今年前九个月收入增长84%。",
+      "author": "MaxForAI",
+      "id": "2133867511653552148",
+      "sources": [
+        {
+          "id": "2133867511653552148",
+          "author": "MaxForAI",
+          "url": "https://x.com/MaxForAI/status/2133867511653552148",
+          "published_at": "Fri Dec 18 10:10:34 +0000 2026"
+        }
+      ],
+      "icon": "🧠",
+      "resonance": false,
+      "event": "Google对外出售TPU",
+      "new_information": "TPU卖给Oracle与Jane Street，Cloud收入增84%",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133867511653552148"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133867511653552148",
+          "passage_id": "q5",
+          "quote": "Brin backed Thomas Kurian's push for more TPUs for Google Cloud, whose revenue jumped 84% in the first nine months of the year"
+        },
+        {
+          "source_id": "2133867511653552148",
+          "passage_id": "q6",
+          "quote": "Google has started selling TPUs to other hyperscalers such as Oracle and to Wall Street traders including Jane Street"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "1Password公布数周前事件的根因：员工参加虚假招聘面试，运行了含恶意软件的编程题；攻击者转入其工作设备窃取GitHub令牌，向生产环境推送恶意版本，并导出客户账户元数据。",
+      "author": "GrahamHelton3",
+      "id": "2133634107728957557",
+      "sources": [
+        {
+          "id": "2133634107728957557",
+          "author": "GrahamHelton3",
+          "url": "https://x.com/GrahamHelton3/status/2133634107728957557",
+          "published_at": "Thu Dec 17 18:43:06 +0000 2026"
+        }
+      ],
+      "icon": "🔑",
+      "resonance": false,
+      "event": "1Password事件根因分析",
+      "new_information": "假面试植入恶意软件，最终导出客户元数据",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133634107728957557"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133634107728957557",
+          "passage_id": "t1",
+          "quote": ">  1Password employee interviewed for a job that wasn't real"
+        },
+        {
+          "source_id": "2133634107728957557",
+          "passage_id": "t2",
+          "quote": "> Coding challenge had malware"
+        },
+        {
+          "source_id": "2133634107728957557",
+          "passage_id": "t3",
+          "quote": "> The employee ran it on their personal machine"
+        },
+        {
+          "source_id": "2133634107728957557",
+          "passage_id": "t5",
+          "quote": "> Stole a GitHub CLI OAuth token (PAT?)"
+        },
+        {
+          "source_id": "2133634107728957557",
+          "passage_id": "t7",
+          "quote": "> Used the stolen token to push a malicious release directly to prod"
+        },
+        {
+          "source_id": "2133634107728957557",
+          "passage_id": "t8",
+          "quote": "> Compromised backend exported customer account metadata"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Node.js发布26.15.1，修复JSON.parse()中的严重漏洞CVE-2026-143945。26.x用户应升级至26.15.1或更高版本，24.x与22.x不受影响。",
+      "author": "nodejs",
+      "id": "2133636197192810696",
+      "sources": [
+        {
+          "id": "2133636197192810696",
+          "author": "nodejs",
+          "url": "https://x.com/nodejs/status/2133636197192810696",
+          "published_at": "Thu Dec 17 18:51:25 +0000 2026"
+        }
+      ],
+      "icon": "🩹",
+      "resonance": false,
+      "event": "Node.js JSON.parse严重漏洞",
+      "new_information": "26.x需升级至26.15.1，旧版本线不受影响",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133636197192810696"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133636197192810696",
+          "passage_id": "t1",
+          "quote": "Node.js 26.15.1 is now available and addresses a critical severity vulnerability in JSON.parse() (CVE-2026-143945)."
+        },
+        {
+          "source_id": "2133636197192810696",
+          "passage_id": "t2",
+          "quote": "Users of the 26.x release line should upgrade to 26.15.1 or later. Node.js 24.x and 22.x are not affected."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "spark888称币安推出MON定期理财，7天APR 365%、90天APR 420%；作者因有90天定期，感觉MON短期内可能拉盘。",
+      "author": "spark888",
+      "id": "2133762148774117834",
+      "sources": [
+        {
+          "id": "2133762148774117834",
+          "author": "spark888",
+          "url": "https://x.com/spark888/status/2133762148774117834",
+          "published_at": "Fri Dec 18 03:11:54 +0000 2026"
+        }
+      ],
+      "icon": "⛏️",
+      "resonance": false,
+      "event": "作者称币安推出MON定期理财",
+      "new_information": "作者称币安MON定期理财7天APR 365%、90天APR 420%，并据此感觉MON短期可能拉盘",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2133762148774117834"
+      ],
+      "evidence": [
+        {
+          "source_id": "2133762148774117834",
+          "passage_id": "t1",
+          "quote": "币安推出 $MON 定期理财，APR达到7天365%、90天420%"
+        },
+        {
+          "source_id": "2133762148774117834",
+          "passage_id": "t3",
+          "quote": "有90天定期，感觉MON短期内可能拉盘"
+        }
+      ],
+      "editorial_version": 2
+    }
+  ],
+  "last_updated": "2026-12-18"
+}

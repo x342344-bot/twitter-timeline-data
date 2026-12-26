@@ -1,0 +1,1154 @@
+{
+  "items": [
+    {
+      "category": "🔴 立即关注",
+      "summary": "Sifi的WarpLink合约因amountOffset未校验被利用，攻击者借旧的无限授权盗币，损失约23.5万–32万美元。团队自2024年起不活跃，合约仍在7条链运行，需立即撤销授权。",
+      "author": "officer_secret",
+      "id": "2136880271911711134",
+      "sources": [
+        {
+          "id": "2136880271911711134",
+          "author": "officer_secret",
+          "url": "https://x.com/officer_secret/status/2136880271911711134",
+          "published_at": "Sat Dec 26 17:42:12 +0000 2026"
+        }
+      ],
+      "icon": "🚨",
+      "resonance": false,
+      "event": "Sifi WarpLink旧授权被盗",
+      "new_information": "漏洞成因、损失规模，合约仍在7条链运行",
+      "urgency_reason": "合约仍在7条链运行，未撤销的旧无限授权可能继续被盗",
+      "attention_source_ids": [
+        "2136880271911711134"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136880271911711134",
+          "passage_id": "t9",
+          "quote": "5. Sifi (~$320K across ETH, Polygon, Optimism, Arbitrum): Unchecked amountOffset before mstore in WarpLink.processWarpStatelessMulti overwrote TransientState.payer and amount to drain old unlimited approvals. Losses ~$235K-$320K; team inactive since 2024 while contract stays live on 7 chains, revoke approvals now."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Binance临时将多只除息杠杆ETF合约的资金费结算周期由8小时改为1小时。Metabape披露其KORU、NVD跨所抢跑套利（做多Bitget、做空Binance），分别在折价约130BP、获利300BP时平仓。他认为除息金额、对手定价和交易所规则三重不确定，使该套利整体为-EV。",
+      "author": "Metabape",
+      "id": "2136821720627736902",
+      "sources": [
+        {
+          "id": "2136821720627736902",
+          "author": "Metabape",
+          "url": "https://x.com/Metabape/status/2136821720627736902",
+          "published_at": "Sat Dec 26 13:49:33 +0000 2026"
+        },
+        {
+          "id": "2136843416873136308",
+          "author": "Metabape",
+          "url": "https://x.com/Metabape/status/2136843416873136308",
+          "published_at": "Sat Dec 26 15:15:45 +0000 2026"
+        }
+      ],
+      "icon": "⚖️",
+      "resonance": false,
+      "event": "Binance除息ETF资费规则突变",
+      "new_information": "结算周期改为1h，作者公开套利操作与-EV判断",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136821720627736902",
+        "2136843416873136308"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136821720627736902",
+          "passage_id": "t0",
+          "quote": "尾部风险降临： @binance 突然修改了几个除息 ETF 的资费结算周期，从 8h 变成了 1h。"
+        },
+        {
+          "source_id": "2136821720627736902",
+          "passage_id": "q6",
+          "quote": "所以我的选择是在 @binance 贴水没有异常的阶段抢跑，做多 @bitget  做空 BN。"
+        },
+        {
+          "source_id": "2136821720627736902",
+          "passage_id": "q8",
+          "quote": "最后运气比较好，伴随着休市后资费压力的消失，后到场的套利者们下手没轻没重的，导致如果把 BG 当作公允价，BN 已经折价 130BP 了，在我预估的除息金额下，属于折价过头了，于是选择平仓落袋。"
+        },
+        {
+          "source_id": "2136821720627736902",
+          "passage_id": "q18",
+          "quote": "拿到今天，发现市场又开始过高地估算它的除息金额了，于是赚了 300 BP 落袋平仓。"
+        },
+        {
+          "source_id": "2136843416873136308",
+          "passage_id": "t25",
+          "quote": "方才币安规则一改，我瞬间就开始亏钱了。"
+        },
+        {
+          "source_id": "2136843416873136308",
+          "passage_id": "t27",
+          "quote": "1. 除息金额不确定；2. 对手盘怎么估算的除息不确定；3.交易所会不会突然改规则不确定。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "Morgan Stanley称，除SpaceX外太空板块总价值已不足其5%，板块自6月以来下跌约50%。2027年偏好受益于发射多元化或不受SpaceX冲击的公司，超配SPCX、RKLB、MDA、HAWK，并下调FLY、VOYG、GOGO目标价。",
+      "author": "liquidtrading",
+      "id": "2136865979590205758",
+      "sources": [
+        {
+          "id": "2136865979590205758",
+          "author": "liquidtrading",
+          "url": "https://x.com/liquidtrading/status/2136865979590205758",
+          "published_at": "Sat Dec 26 16:45:25 +0000 2026"
+        }
+      ],
+      "icon": "🚀",
+      "resonance": false,
+      "event": "Morgan Stanley太空股评级",
+      "new_information": "超配4只，下调3只目标价",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136865979590205758"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136865979590205758",
+          "passage_id": "t0",
+          "quote": "JUST IN: The rest of the space sector is now worth less than 5% of SpaceX ($SPCX), per Morgan Stanley, after space stocks reversed a ~60% pre-IPO rally with a ~50% drop since June, far steeper than the S&P 500's +8% gain and -5.7% pullback."
+        },
+        {
+          "source_id": "2136865979590205758",
+          "passage_id": "t1",
+          "quote": "Into 2027, Morgan Stanley favors companies benefiting from launch diversification or shielded from SpaceX disruption, naming $SPCX, $RKLB, $MDA, and $HAWK as Overweights while cutting price targets on $FLY ($36 to $23), $VOYG ($37 to $31), and $GOGO ($7 to $5), with execution hinging on technical milestones across tightening launch capacity, lunar momentum,"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🟡 机会与信号",
+      "summary": "0xdetweiler称，Metric近30天DEX成交量90亿美元、TVL 3,500万美元，已位列第4大DEX并上线Base，Galaxy为其提供500万美元流动性。作者认为积分计划仅开展6周，现在冲排名的竞争较小。",
+      "author": "0xdetweiler",
+      "id": "2136848598612725962",
+      "sources": [
+        {
+          "id": "2136848598612725962",
+          "author": "0xdetweiler",
+          "url": "https://x.com/0xdetweiler/status/2136848598612725962",
+          "published_at": "Sat Dec 26 15:36:21 +0000 2026"
+        }
+      ],
+      "icon": "🎯",
+      "resonance": false,
+      "event": "Metric积分计划早期",
+      "new_information": "成交量与流动性数据，作者认为积分竞争仍低",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136848598612725962"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136848598612725962",
+          "passage_id": "t2",
+          "quote": "- 35m TVL"
+        },
+        {
+          "source_id": "2136848598612725962",
+          "passage_id": "t3",
+          "quote": "- $9bn in dex volume last 30d"
+        },
+        {
+          "source_id": "2136848598612725962",
+          "passage_id": "t4",
+          "quote": "- already #4 dex after uni, aero, and pancakeswap"
+        },
+        {
+          "source_id": "2136848598612725962",
+          "passage_id": "t5",
+          "quote": "- just launched on base and already gaining volume there, with support from base eco"
+        },
+        {
+          "source_id": "2136848598612725962",
+          "passage_id": "t6",
+          "quote": "- fund liquidity with the likes of galaxy LP'ing $5m into @metricxyz"
+        },
+        {
+          "source_id": "2136848598612725962",
+          "passage_id": "t9",
+          "quote": "- only 6 weeks into the points program, its way less competitive to get a higher rank in the program than it will be in ~3 months time (a few bullish announcements by the team in 2027 and this gets harder to get points)"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Binance通知部分地区用户，2027年1月1日起平台主体由阿联酋改为不丹。0xVeryBigOrange认为此举意在避开阿联酋2027年起按CARF采集税务数据，但出入金仍受CRS约束，底层仍关联阿布扎比实体。",
+      "author": "0xVeryBigOrange",
+      "id": "2136783182171111677",
+      "sources": [
+        {
+          "id": "2136783182171111677",
+          "author": "0xVeryBigOrange",
+          "url": "https://x.com/0xVeryBigOrange/status/2136783182171111677",
+          "published_at": "Sat Dec 26 11:16:24 +0000 2026"
+        },
+        {
+          "id": "2136731962392162675",
+          "author": "_FORAB",
+          "url": "https://x.com/_FORAB/status/2136731962392162675",
+          "published_at": "Sat Dec 26 07:52:53 +0000 2026"
+        }
+      ],
+      "icon": "🏔️",
+      "resonance": false,
+      "event": "Binance主体迁往不丹",
+      "new_information": "1月1日起主体变更，作者解读为规避CARF数据采集",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136783182171111677",
+        "2136731962392162675"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136783182171111677",
+          "passage_id": "t0",
+          "quote": "今天下午币安给部分地区用户发了通知，2027年1月1号起平台主体要从阿联酋切到不丹，很多人第一反应是币安怎么又搬家了，其实你把时间线对一下，就能看明白币安在干嘛。"
+        },
+        {
+          "source_id": "2136783182171111677",
+          "passage_id": "t1",
+          "quote": "今年1月币安才把全球主体迁到阿联酋，按理说没必要折腾，但根据OECD的新规，阿联酋虽然是2028年才正式做第一批加密税务信息交换，真正开始按CARF和CRS 2.0采集用户数据的日子就是2027年1月1号。也就是说，如果不在这个时间点之前把签约主体和数据控制者切出去，明年一整年你在平台上的加密货币、稳定币，包括用稳定币买的美股代币，都会被按规矩记进待交换的账本里。"
+        },
+        {
+          "source_id": "2136783182171111677",
+          "passage_id": "t5",
+          "quote": "1、新条款里不丹的Binance Asia接了签约主体和数据控制者，但底层的撮合和次级托管还是留了口子给阿布扎比那边的实体，法律上确实先隔了一层，后面OECD和阿联酋监管会不会顺着底层架构继继追，这个还要走着看。"
+        },
+        {
+          "source_id": "2136783182171111677",
+          "passage_id": "t6",
+          "quote": "2、不自动交换不代表完全没有税务问题，真正卡脖子的从来都是出入金，只要钱最后进了CRS辖区的银行或者券商，该看到的还是能看到，切不丹最大的意义只是让你在交易所里面日常交易、换仓、滚雪球的过程，不至于被实时透明化。"
+        },
+        {
+          "source_id": "2136731962392162675",
+          "passage_id": "t0",
+          "quote": "全球最大的加密货币交易所币安，下午陆续向部分地区用户推送通知，平台主体将由阿联酋变更为不丹。"
+        },
+        {
+          "source_id": "2136731962392162675",
+          "passage_id": "t3",
+          "quote": "而不丹是亚洲少数，没加入 CRS 和 CARF 税务交换的地区，且愿意颁发金融牌照，算是暂缓了税务担忧。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Coinbase确认异常外流源于公司资金的充值处理漏洞，现已修补，客户资金安全。追踪方统计外流约8,560万–8,600万美元，已换成42,454 ETH和1,868万DAI；Bybit冻结约60.4万USDC。",
+      "author": "Cointelegraph",
+      "id": "2136756609237803077",
+      "sources": [
+        {
+          "id": "2136756609237803077",
+          "author": "Cointelegraph",
+          "url": "https://x.com/Cointelegraph/status/2136756609237803077",
+          "published_at": "Sat Dec 26 09:30:49 +0000 2026"
+        },
+        {
+          "id": "2136880271911711134",
+          "author": "officer_secret",
+          "url": "https://x.com/officer_secret/status/2136880271911711134",
+          "published_at": "Sat Dec 26 17:42:12 +0000 2026"
+        }
+      ],
+      "icon": "🏦",
+      "resonance": false,
+      "event": "Coinbase异常外流定性",
+      "new_information": "官方确认为公司资金充值漏洞，Bybit冻结部分资金",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136756609237803077",
+        "2136880271911711134"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136756609237803077",
+          "passage_id": "t0",
+          "quote": "⚡ LATEST: Binance's Yi He is backing Coinbase after its Christmas exploit."
+        },
+        {
+          "source_id": "2136880271911711134",
+          "passage_id": "t1",
+          "quote": "1. Coinbase, update (~$85.6M-$86M confirmed): Coinbase confirmed a deposit-processing bug on corporate funds (patched, customer funds safe, recovery underway). Trackers put outflows at ~$85.6M-$86M (mostly USDC/cbBTC), swapped into 42,454 ETH and 18.68M DAI across ~80 wallets. New: Bybit froze ~604,095 USDC (~0.7%) across six deposit addresses on ETH, Base,"
+        },
+        {
+          "source_id": "2136880271911711134",
+          "passage_id": "t2",
+          "quote": "and Arbitrum."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Lido节点运营商Launchnodes基础设施遭入侵，1,144个验证者共259,596 ETH（约占Lido质押2.75%）将在约17天内有序退出。Lido称无密钥泄露迹象，预计stETH APR下降约9bps，持有人无需操作。",
+      "author": "LidoFinance",
+      "id": "2136859614469911009",
+      "sources": [
+        {
+          "id": "2136859614469911009",
+          "author": "LidoFinance",
+          "url": "https://x.com/LidoFinance/status/2136859614469911009",
+          "published_at": "Sat Dec 26 16:20:07 +0000 2026"
+        },
+        {
+          "id": "2136613170290594127",
+          "author": "Cointelegraph",
+          "url": "https://x.com/Cointelegraph/status/2136613170290594127",
+          "published_at": "Sat Dec 26 00:00:50 +0000 2026"
+        },
+        {
+          "id": "2136880271911711134",
+          "author": "officer_secret",
+          "url": "https://x.com/officer_secret/status/2136880271911711134",
+          "published_at": "Sat Dec 26 17:42:12 +0000 2026"
+        }
+      ],
+      "icon": "🔐",
+      "resonance": true,
+      "event": "Lido运营商Launchnodes被入侵",
+      "new_information": "验证者退出规模、APR影响及无需用户操作",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136859614469911009",
+        "2136613170290594127",
+        "2136880271911711134"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136859614469911009",
+          "passage_id": "t0",
+          "quote": "Following yesterday's disclosure, Lido contributors are assisting Launchnodes with the orderly exit of its validators from the Lido protocol, a precaution following an investigation into an infrastructure compromise at Launchnodes. The Lido protocol and its smart contracts are not affected."
+        },
+        {
+          "source_id": "2136859614469911009",
+          "passage_id": "t1",
+          "quote": "There continues to be no indication that validator keys were accessed or indication that there is an elevated risk of slashing. Withdrawal credentials for Lido validators point to protocol contracts, so no Node Operator can redirect staked ETH."
+        },
+        {
+          "source_id": "2136859614469911009",
+          "passage_id": "t5",
+          "quote": "While these validators are offline, a minor decrease of ~ 9bps in stETH APR is expected below a pre-offline reference of 2.30%. This may be partially offset by other factors including higher execution layer rewards and withdrawal finalization (e.g. the 12/26 rebase of 2.27%)."
+        },
+        {
+          "source_id": "2136859614469911009",
+          "passage_id": "t8",
+          "quote": "• 1,144 validators holding 259,596 ETH are being exited, with 182,897 ETH currently offline"
+        },
+        {
+          "source_id": "2136859614469911009",
+          "passage_id": "t9",
+          "quote": "• Most of that stake moves to other Curated Module operators over ~17 days"
+        },
+        {
+          "source_id": "2136859614469911009",
+          "passage_id": "t11",
+          "quote": "No action is required from stETH holders or integrators. Lido's diverse Node Operator set and reserve fund of over 6,800 stETH are designed to contain and mitigate disruptions."
+        },
+        {
+          "source_id": "2136613170290594127",
+          "passage_id": "t0",
+          "quote": "🚨 BIG: $289M in staked $ETH reportedly went offline two days before Lido disclosed the breach."
+        },
+        {
+          "source_id": "2136613170290594127",
+          "passage_id": "t1",
+          "quote": "Lido hasn't confirmed the figure."
+        },
+        {
+          "source_id": "2136880271911711134",
+          "passage_id": "t10",
+          "quote": "6. Lido / Launchnodes (no theft reported): Node operator Launchnodes disclosed an infra breach (offline since Dec 23). 1,144 validators with 259,596 ETH (~2.75% of Lido stake) are exiting over ~17 days; no sign of key access or higher slashing risk. Estimated impact ~421 ETH (~9 bps stETH APR dip); reimbursement requested."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据财新，AI驱动的黑客攻击了50多家中国支付公司，盗走数百万元人民币，这是本轮全球网络攻击潮首次波及中国内地。监管已发出预警，金蝶建议客户必要时暂停银企直连付款。",
+      "author": "coinbureau",
+      "id": "2136855027386065227",
+      "sources": [
+        {
+          "id": "2136855027386065227",
+          "author": "coinbureau",
+          "url": "https://x.com/coinbureau/status/2136855027386065227",
+          "published_at": "Sat Dec 26 16:01:54 +0000 2026"
+        },
+        {
+          "id": "2136852555804348517",
+          "author": "WatcherGuru",
+          "url": "https://x.com/WatcherGuru/status/2136852555804348517",
+          "published_at": "Sat Dec 26 15:52:04 +0000 2026"
+        }
+      ],
+      "icon": "💳",
+      "resonance": false,
+      "event": "中国支付公司遭AI攻击",
+      "new_information": "攻击潮首次波及内地，50余家机构受影响",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136855027386065227",
+        "2136852555804348517"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136855027386065227",
+          "passage_id": "t0",
+          "quote": "🇨🇳 BREAKING: AI hackers hit 50+ Chinese payment firms and steal MILLIONS of yuan as the global cyberattack wave reaches mainland CHINA for the first time, per Caixin."
+        },
+        {
+          "source_id": "2136855027386065227",
+          "passage_id": "t1",
+          "quote": "Regulators have warned financial institutions, and software maker Kingdee is telling clients to PAUSE direct bank payments if needed."
+        },
+        {
+          "source_id": "2136852555804348517",
+          "passage_id": "t0",
+          "quote": "JUST IN: 🇨🇳 Over 50 Chinese payment firms hit by AI cyberattack as hackers steal millions of yuan."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据WSJ，朝鲜FaceStealer团伙（FBI称已盗取超4亿美元）曾入侵至少5名Binance员工，其中包括两名高管，并借ChatGPT、Claude等工具编写恶意软件、搜寻助记词。Binance称已完成处置，无资金损失。",
+      "author": "LarkDavis",
+      "id": "2136756508561928510",
+      "sources": [
+        {
+          "id": "2136756508561928510",
+          "author": "LarkDavis",
+          "url": "https://x.com/LarkDavis/status/2136756508561928510",
+          "published_at": "Sat Dec 26 09:30:25 +0000 2026"
+        },
+        {
+          "id": "2136880271911711134",
+          "author": "officer_secret",
+          "url": "https://x.com/officer_secret/status/2136880271911711134",
+          "published_at": "Sat Dec 26 17:42:12 +0000 2026"
+        }
+      ],
+      "icon": "🕵️",
+      "resonance": false,
+      "event": "FaceStealer入侵Binance员工",
+      "new_information": "WSJ披露入侵5名员工及AI辅助作案流程",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136756508561928510",
+        "2136880271911711134"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136756508561928510",
+          "passage_id": "t0",
+          "quote": "North Korea's FaceStealer crew stole over $400M in crypto from 1,400+ victims, and the new WSJ investigation shows how they scaled it:"
+        },
+        {
+          "source_id": "2136756508561928510",
+          "passage_id": "t1",
+          "quote": "They plugged ChatGPT, Claude, Gemini, and Grok straight into the heist pipeline to write malware, comb stolen laptop drives for seed phrases, and build psychological profiles of their next targets."
+        },
+        {
+          "source_id": "2136880271911711134",
+          "passage_id": "t11",
+          "quote": "7. Binance / FaceStealer (WSJ): A separate North Korean group behind FaceStealer fake-video-call attacks (1,400+ victims, >$400M stolen per FBI) reportedly breached at least five Binance staff, including two execs, nearly a year before October's ~$6B heist. Binance says it remediated the intrusions with no losses or link to October."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Butter Network事件后，Binance Wallet推出100万美元跨链桥保护计划，覆盖集成桥被黑事件。错误授权和助记词泄露不在保障范围内，具体细则待公布。",
+      "author": "binance",
+      "id": "2136847005892944295",
+      "sources": [
+        {
+          "id": "2136847005892944295",
+          "author": "binance",
+          "url": "https://x.com/binance/status/2136847005892944295",
+          "published_at": "Sat Dec 26 15:30:01 +0000 2026"
+        },
+        {
+          "id": "2136880271911711134",
+          "author": "officer_secret",
+          "url": "https://x.com/officer_secret/status/2136880271911711134",
+          "published_at": "Sat Dec 26 17:42:12 +0000 2026"
+        }
+      ],
+      "icon": "🛡️",
+      "resonance": false,
+      "event": "Binance Wallet跨链桥保护计划",
+      "new_information": "100万美元保障池，排除错误授权与助记词泄露",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136847005892944295",
+        "2136880271911711134"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136847005892944295",
+          "passage_id": "t1",
+          "quote": "Binance Wallet is introducing a $1M Cross-Chain Bridge Protection Program to better support eligible users in the event of third-party bridge incidents."
+        },
+        {
+          "source_id": "2136880271911711134",
+          "passage_id": "t15",
+          "quote": "11. Binance Wallet ($1M Bridge Protection): Launched a $1M Cross-Chain Bridge Protection Program for integrated-bridge hacks after Butter Network; bad approvals and leaked seeds excluded, rules TBA."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Feel上线由Hyperliquid支持的Pre-IPO永续合约，可交易OpenAI、Stripe、Anduril、Kalshi等未上市公司；Gon0x_称OpenAI周六交易估值达1.61万亿美元。",
+      "author": "Gon0x_",
+      "id": "2136864224135840131",
+      "sources": [
+        {
+          "id": "2136864224135840131",
+          "author": "Gon0x_",
+          "url": "https://x.com/Gon0x_/status/2136864224135840131",
+          "published_at": "Sat Dec 26 16:38:26 +0000 2026"
+        }
+      ],
+      "icon": "📈",
+      "resonance": false,
+      "event": "Feel上线Pre-IPO永续合约",
+      "new_information": "Feel新上线基于Hyperliquid的私企估值永续",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136864224135840131"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136864224135840131",
+          "passage_id": "t0",
+          "quote": "OpenAI is trading at $1.61T on a Saturday."
+        },
+        {
+          "source_id": "2136864224135840131",
+          "passage_id": "t5",
+          "quote": "Pre-IPO perps are now live on Feel."
+        },
+        {
+          "source_id": "2136864224135840131",
+          "passage_id": "q2",
+          "quote": "OpenAI. Stripe. Anduril. Ramp. Kalshi. Polymarket. Kraken."
+        },
+        {
+          "source_id": "2136864224135840131",
+          "passage_id": "q3",
+          "quote": "Pre-IPO perps on Feel, powered by @HyperliquidX https://t.co/yfTNjPqocz"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Google 2026年前9个月零回购、发股融资近430亿美元。Daniel Sparks测算，即便营业利润年复合增17%，若股本年增略超1%、市盈率降至22倍，2029年底股价约360美元，仍低于历史高点。",
+      "author": "CryptoTrix1",
+      "id": "2136859199967748334",
+      "sources": [
+        {
+          "id": "2136859199967748334",
+          "author": "CryptoTrix1",
+          "url": "https://x.com/CryptoTrix1/status/2136859199967748334",
+          "published_at": "Sat Dec 26 16:18:28 +0000 2026"
+        }
+      ],
+      "icon": "🔍",
+      "resonance": false,
+      "event": "Google由回购转向发股融资及Daniel Sparks的稀释估值测算",
+      "new_information": "Google 2026年前9个月停止回购、改为发股融资近430亿美元",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136859199967748334"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136859199967748334",
+          "passage_id": "t0",
+          "quote": "最近读了Daniel Sparks 的最新文章，他在文章中给出了一个值得思考的判断：即使谷歌未来三年营业利润保持17%的年复合增长率，到2029年底，其股价可能仍然无法回到历史最高点。"
+        },
+        {
+          "source_id": "2136859199967748334",
+          "passage_id": "t3",
+          "quote": "2026年前9个月，谷歌一股都没有回购。"
+        },
+        {
+          "source_id": "2136859199967748334",
+          "passage_id": "t4",
+          "quote": "相反，它通过发行普通股融资了近430亿美元。"
+        },
+        {
+          "source_id": "2136859199967748334",
+          "passage_id": "t27",
+          "quote": "如果稀释后股本每年增长略高于1%："
+        },
+        {
+          "source_id": "2136859199967748334",
+          "passage_id": "t28",
+          "quote": "每股收益16.45美元，对应股价约360美元。"
+        },
+        {
+          "source_id": "2136859199967748334",
+          "passage_id": "t43",
+          "quote": "作者预计，如果未来利润增速放缓，市盈率下降至22倍，那么到2029年底，股价约为360美元。"
+        },
+        {
+          "source_id": "2136859199967748334",
+          "passage_id": "t45",
+          "quote": "甚至仍比此前的历史最高收盘价低约11%。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "据Delphi Digital，Hyperliquid 2026年builder fees超过1亿美元，月度规模较7月增至近三倍，Trust Wallet与fomo贡献其中60%的增长。",
+      "author": "Delphi_Digital",
+      "id": "2136865068465922423",
+      "sources": [
+        {
+          "id": "2136865068465922423",
+          "author": "Delphi_Digital",
+          "url": "https://x.com/Delphi_Digital/status/2136865068465922423",
+          "published_at": "Sat Dec 26 16:41:48 +0000 2026"
+        }
+      ],
+      "icon": "💧",
+      "resonance": false,
+      "event": "Hyperliquid builder fees年度规模",
+      "new_information": "全年破1亿美元，增长集中于两家前端",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136865068465922423"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136865068465922423",
+          "passage_id": "t0",
+          "quote": "Hyperliquid builder fees surpassed $100M in 2026."
+        },
+        {
+          "source_id": "2136865068465922423",
+          "passage_id": "t1",
+          "quote": "Monthly totals have nearly tripled since July, with Trust Wallet and fomo accounting for 60% of that growth. https://t.co/ZmW3O6GNcB"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "dario_nakamoto称，ECB今年收到的网络事件报告由45起增至90起，柬埔寨在银行IT系统遭接管后将跨行转账限额设为500美元至1月；他认为AI擅长攻破复杂银行系统，自托管BTC没有此类攻击面。",
+      "author": "dario_nakamoto",
+      "id": "2136872749419172108",
+      "sources": [
+        {
+          "id": "2136872749419172108",
+          "author": "dario_nakamoto",
+          "url": "https://x.com/dario_nakamoto/status/2136872749419172108",
+          "published_at": "Sat Dec 26 17:12:19 +0000 2026"
+        },
+        {
+          "id": "2136645048858996857",
+          "author": "mert",
+          "url": "https://x.com/mert/status/2136645048858996857",
+          "published_at": "Sat Dec 26 02:07:31 +0000 2026"
+        }
+      ],
+      "icon": "🔑",
+      "resonance": false,
+      "event": "AI攻击银行与自托管安全论",
+      "new_information": "以银行遭攻击数据论证自托管相对更安全",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136872749419172108",
+        "2136645048858996857"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136872749419172108",
+          "passage_id": "t2",
+          "quote": "- Cyber incidents reported to the ECB doubled this year (45 to 90), with ~40% involving third-party IT providers."
+        },
+        {
+          "source_id": "2136872749419172108",
+          "passage_id": "t3",
+          "quote": "- Cambodia capped interbank transfers at $500 until January after hackers took over bank IT systems. Malaysia slapped caps on instant digital payments too."
+        },
+        {
+          "source_id": "2136872749419172108",
+          "passage_id": "t7",
+          "quote": "AI is good at finding bugs in complex software. A modern bank isn't a vault, it's a patchwork mess of old code, web portals, APIs, cloud servers, and hundreds of external IT vendors. Attackers only need one bug in one vendor's software to get inside. That is practical, actionable, and happening every week."
+        },
+        {
+          "source_id": "2136872749419172108",
+          "passage_id": "t8",
+          "quote": "Self-custodied Bitcoin has none of that attack surface. \"Bitcoin hacks\" are  exchanges or custodians getting breached, meaning the exact same stack as a bank."
+        },
+        {
+          "source_id": "2136645048858996857",
+          "passage_id": "t3",
+          "quote": "iv) after PQ-cryptography, you can feasibly argue that value at rest in a bank becomes relatively higher risk than value at rest on a blockchain (assuming similar account controls like diversified MFA)"
+        },
+        {
+          "source_id": "2136645048858996857",
+          "passage_id": "t6",
+          "quote": "vii) so it seems entirely likely to me that there's a window in which, if self-custody can execute, it can come out relatively more secure than banks for a large portion of the market (i.e those without tier-1 banking infra)"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Crypto_Suy引用的推文称，OKX Wallet下周将推出一键后量子升级，X Layer将加码后量子生态，推动后量子采用的项目将获更多支持。",
+      "author": "Crypto_Suy",
+      "id": "2136847486937649200",
+      "sources": [
+        {
+          "id": "2136847486937649200",
+          "author": "Crypto_Suy",
+          "url": "https://x.com/Crypto_Suy/status/2136847486937649200",
+          "published_at": "Sat Dec 26 15:31:56 +0000 2026"
+        }
+      ],
+      "icon": "⚛️",
+      "resonance": false,
+      "event": "OKX Wallet后量子升级",
+      "new_information": "被引推文称下周上线一键后量子升级",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136847486937649200"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136847486937649200",
+          "passage_id": "q1",
+          "quote": "Next week, OKX Wallet will roll out one-click post-quantum upgrades."
+        },
+        {
+          "source_id": "2136847486937649200",
+          "passage_id": "q2",
+          "quote": "We’ll double down on X Layer post-quantum ecosystem to help users make the switch."
+        },
+        {
+          "source_id": "2136847486937649200",
+          "passage_id": "q4",
+          "quote": "Every project driving post-quantum adoption will get more support from X Layer than ever before."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "与DeepSeek相关的DSH已发布release candidate 1。teortaxesTex称周一起大概率推出rc.2、随后发布新模型，被引作者预计DeepSeek 48小时内官宣新模型，均为推测。",
+      "author": "teortaxesTex",
+      "id": "2136866160671101376",
+      "sources": [
+        {
+          "id": "2136866160671101376",
+          "author": "teortaxesTex",
+          "url": "https://x.com/teortaxesTex/status/2136866160671101376",
+          "published_at": "Sat Dec 26 16:46:08 +0000 2026"
+        }
+      ],
+      "icon": "🐋",
+      "resonance": false,
+      "event": "DeepSeek新模型临近传闻",
+      "new_information": "DSH发布rc.1，有作者预计48小时内发新模型",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136866160671101376"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136866160671101376",
+          "passage_id": "t0",
+          "quote": "We’ve made it to a release candidate 1!"
+        },
+        {
+          "source_id": "2136866160671101376",
+          "passage_id": "t1",
+          "quote": "This is the first sequence of this exact shape for DSH, and it’s 1AM of Sunday in China. From Monday, though, rc.2 is highly probable, and then a new model. https://t.co/qfAvQ6lLtV"
+        },
+        {
+          "source_id": "2136866160671101376",
+          "passage_id": "q0",
+          "quote": "@teortaxesTex Cui Tianyi released two new versions of dsh within half an hour. I expect we'll see DeepSeek officially launch a new model within the next 48 hours. @teortaxesTex https://t.co/27mVTPLZUC"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "蔡泽凡团队提出LastKV，称在128K上下文下将KV Cache从36GiB压至3.75GiB；8B模型17项基准均分由46.21升至48.62，部分模型单步训练耗时增10%–13%。团队称将开源。",
+      "author": "MaxForAI",
+      "id": "2136844986117177778",
+      "sources": [
+        {
+          "id": "2136844986117177778",
+          "author": "MaxForAI",
+          "url": "https://x.com/MaxForAI/status/2136844986117177778",
+          "published_at": "Sat Dec 26 15:22:00 +0000 2026"
+        }
+      ],
+      "icon": "🧠",
+      "resonance": false,
+      "event": "LastKV压缩KV Cache",
+      "new_information": "显存压缩近10倍，基准分略升",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136844986117177778"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136844986117177778",
+          "passage_id": "t3",
+          "quote": "威斯康星大学麦迪逊分校的博士生蔡泽凡在X上宣布，他们成功将128K上下文下的KV Cache显存占用从36GiB降到了3.75GiB，压缩了近10倍，模型表现甚至还更好了。、"
+        },
+        {
+          "source_id": "2136844986117177778",
+          "passage_id": "t6",
+          "quote": "传统Transformer的每一层都需要单独保存一份历史KV Cache，而他们提出的LastKV，让所有层共享较早上下文的最后一层KV Cache，只对最近两个分块保留完整缓存。"
+        },
+        {
+          "source_id": "2136844986117177778",
+          "passage_id": "t7",
+          "quote": "在3B模型上，确实实现了近10倍的KV Cache压缩。另外，在8B模型的对照实验中，17项Benchmark的平均分也从46.21提升到了48.62。"
+        },
+        {
+          "source_id": "2136844986117177778",
+          "passage_id": "t8",
+          "quote": "代价是部分语言模型的单步训练时间增加了10%至13%。"
+        },
+        {
+          "source_id": "2136844986117177778",
+          "passage_id": "q3",
+          "quote": "We will open-source it."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "韩国计划于2027年末将跨境稳定币支付写入外汇法，并为稳定币发行方单独制定反洗钱规则。",
+      "author": "Cointelegraph",
+      "id": "2136681112751477218",
+      "sources": [
+        {
+          "id": "2136681112751477218",
+          "author": "Cointelegraph",
+          "url": "https://x.com/Cointelegraph/status/2136681112751477218",
+          "published_at": "Sat Dec 26 04:30:49 +0000 2026"
+        }
+      ],
+      "icon": "🇰🇷",
+      "resonance": false,
+      "event": "韩国稳定币入外汇法",
+      "new_information": "跨境支付入法时间表及发行方反洗钱规则",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136681112751477218"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136681112751477218",
+          "passage_id": "t0",
+          "quote": "🇰🇷 REGULATION: South Korea plans to write cross-border stablecoin payments into its FX law in late 2027."
+        },
+        {
+          "source_id": "2136681112751477218",
+          "passage_id": "t1",
+          "quote": "Stablecoin issuers get their own AML rules too. https://t.co/DGiOkIm4Et"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "MetaMask Money上线由MoonPay提供的美元账户号码，用户可直接以美元收款并通过ACH入金。该账户并非银行账户，无FDIC保障，仅限合格地区使用。",
+      "author": "MetaMask",
+      "id": "2136872354051453222",
+      "sources": [
+        {
+          "id": "2136872354051453222",
+          "author": "MetaMask",
+          "url": "https://x.com/MetaMask/status/2136872354051453222",
+          "published_at": "Sat Dec 26 17:10:45 +0000 2026"
+        },
+        {
+          "id": "2136875485514670552",
+          "author": "moonpay",
+          "url": "https://x.com/moonpay/status/2136875485514670552",
+          "published_at": "Sat Dec 26 17:23:11 +0000 2026"
+        }
+      ],
+      "icon": "🦊",
+      "resonance": false,
+      "event": "MetaMask Money美元收款",
+      "new_information": "提供美元账户号码，支持ACH入金",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136872354051453222",
+        "2136875485514670552"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136872354051453222",
+          "passage_id": "t0",
+          "quote": "Get paid in USD straight into MetaMask Money."
+        },
+        {
+          "source_id": "2136872354051453222",
+          "passage_id": "t1",
+          "quote": "Account numbers provided by @MoonPay. Not a bank account. No FDIC or deposit guarantee coverage. Available in eligible regions."
+        },
+        {
+          "source_id": "2136872354051453222",
+          "passage_id": "q0",
+          "quote": "You can now pay directly into MetaMask via ACH. https://t.co/5mHtJbSnU7"
+        },
+        {
+          "source_id": "2136875485514670552",
+          "passage_id": "q0",
+          "quote": "Get paid in USD straight into MetaMask Money."
+        },
+        {
+          "source_id": "2136875485514670552",
+          "passage_id": "q1",
+          "quote": "Account numbers provided by @MoonPay. Not a bank account. No FDIC or deposit guarantee coverage. Available in eligible regions."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Unchained节目讨论一项据报由AI发现、尚未公开的椭圆曲线密码攻击。kaepora主张NSA与AI实验室公开安全性损失的量化数字，节目也讨论了公开是否会让易受攻击的钱包成为目标。",
+      "author": "laurashin",
+      "id": "2136860885805318497",
+      "sources": [
+        {
+          "id": "2136860885805318497",
+          "author": "laurashin",
+          "url": "https://x.com/laurashin/status/2136860885805318497",
+          "published_at": "Sat Dec 26 16:25:10 +0000 2026"
+        },
+        {
+          "id": "2136860886111523066",
+          "author": "Unchained_pod",
+          "url": "https://x.com/Unchained_pod/status/2136860886111523066",
+          "published_at": "Sat Dec 26 16:25:10 +0000 2026"
+        }
+      ],
+      "icon": "🔓",
+      "resonance": false,
+      "event": "AI发现ECC攻击是否应公开",
+      "new_information": "kaepora要求实验室公开安全损失量化数字",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136860885805318497",
+        "2136860886111523066"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136860885805318497",
+          "passage_id": "q1",
+          "quote": "There's reportedly an AI-found attack on elliptic curve cryptography, the math behind crypto wallets. Should we be told how bad it is? 🔐"
+        },
+        {
+          "source_id": "2136860885805318497",
+          "passage_id": "q2",
+          "quote": "@kaepora told me the NSA and the AI labs should \"commit to a number.\" I asked whether that number would put a target on every vulnerable wallet."
+        },
+        {
+          "source_id": "2136860886111523066",
+          "passage_id": "q1",
+          "quote": "There's reportedly an AI-found attack on elliptic curve cryptography, the math behind crypto wallets. Should we be told how bad it is? 🔐"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "PhyrexNi的免费大单墙数据站新增K线墙图（默认显示Binance现货与合约200万美元以上挂单）、后撤标记及Claude Haiku 5.5大单分析；作者称除Hyperliquid外挂单归属不可见，AI判断仅为推测。",
+      "author": "PhyrexNi",
+      "id": "2136855915978743836",
+      "sources": [
+        {
+          "id": "2136855915978743836",
+          "author": "PhyrexNi",
+          "url": "https://x.com/PhyrexNi/status/2136855915978743836",
+          "published_at": "Sat Dec 26 16:05:25 +0000 2026"
+        }
+      ],
+      "icon": "🧱",
+      "resonance": false,
+      "event": "PhyrexNi大单墙工具更新",
+      "new_information": "新增K线墙图、后撤标记及AI大单分析",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136855915978743836"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136855915978743836",
+          "passage_id": "t1",
+          "quote": "昨天更新了实时版，小伙伴说要看 K 线版本，就立刻安排，有小伙伴说要看后撤标记，我也立刻安排，这应该就是最大的优势，免费，免注册这些就不提了，而且我是全部开源的，所有代码都在订阅区开源了。"
+        },
+        {
+          "source_id": "2136855915978743836",
+          "passage_id": "t2",
+          "quote": "不但是开源，而且没有数据来源的依赖，任何人，只要自己架服务器，架 PostgreSQL 数据库就完全可以自己跑，我这次还加入了 Claude Haiku 5.5 的 AI 分析功能。"
+        },
+        {
+          "source_id": "2136855915978743836",
+          "passage_id": "q2",
+          "quote": "1. K 线墙图，在 1 分到 4 小时的 K 线上，画出每堵大单墙什么时候挂出来，最后是被吃掉还是撤走，价格靠近过几次。墙跟着行情即时更新，默认只看 Binance 现货和合约、200 万美元以上。价格下面还有这根 K 线的倒数。"
+        },
+        {
+          "source_id": "2136855915978743836",
+          "passage_id": "q3",
+          "quote": "2. 后撤标记，价格快碰到时，墙没成交就撤走，又在更远处挂出同样的数量，会标出往后挪了几次（这个数据只是推断）。"
+        },
+        {
+          "source_id": "2136855915978743836",
+          "passage_id": "q16",
+          "quote": "需要注意的是 AI 会比实时行情慢一些，挂单也随时可以撤，而且除了 Hyperliquid 这种链上能看到地址的，其它交易所都不会公布是谁挂的单，所以这些判断都是推测，未必一定是对的。"
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "Deutsche Bank预计到2028年，Anthropic（ANT）将拿下相当于Microsoft现有全球IT支出份额的一半；外推至2030年，对应年收入约6,950亿美元，约占全球IT支出的7%。",
+      "author": "IamRamenPanda",
+      "id": "2136872327434600534",
+      "sources": [
+        {
+          "id": "2136872327434600534",
+          "author": "IamRamenPanda",
+          "url": "https://x.com/IamRamenPanda/status/2136872327434600534",
+          "published_at": "Sat Dec 26 17:10:38 +0000 2026"
+        }
+      ],
+      "icon": "🤖",
+      "resonance": false,
+      "event": "Deutsche Bank预测ANT收入",
+      "new_information": "2028年份额预测及2030年约6,950亿美元收入",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136872327434600534"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136872327434600534",
+          "passage_id": "q0",
+          "quote": "Deutsche Bank expects $ANT to capture half of $MSFT share of global IT spending by 2028."
+        },
+        {
+          "source_id": "2136872327434600534",
+          "passage_id": "q1",
+          "quote": "Extend this chart another 2 years and Deutsche Bank has Anthropic generating ~$695B in annual revenue which is equivalent to ~7% of global IT spending."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "SpaceX Starship第16次飞行部署24颗Starlink卫星后返回发射塔，Super Heavy助推器也已回收，首次实现在同一任务中回收轨道火箭的两级。",
+      "author": "MarioNawfal",
+      "id": "2136718663033958788",
+      "sources": [
+        {
+          "id": "2136718663033958788",
+          "author": "MarioNawfal",
+          "url": "https://x.com/MarioNawfal/status/2136718663033958788",
+          "published_at": "Sat Dec 26 07:00:02 +0000 2026"
+        }
+      ],
+      "icon": "🛰️",
+      "resonance": false,
+      "event": "Starship首次两级完全回收",
+      "new_information": "Flight 16实现两级同任务回收",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136718663033958788"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136718663033958788",
+          "passage_id": "t1",
+          "quote": "Starship went to space, dropped off 24 Starlink satellites and returned to its launch tower. Its Super Heavy booster was already back home."
+        },
+        {
+          "source_id": "2136718663033958788",
+          "passage_id": "t2",
+          "quote": "For the first time ever, both stages of an orbital rocket were recovered on the SAME mission."
+        }
+      ],
+      "editorial_version": 2
+    },
+    {
+      "category": "🔵 值得一读",
+      "summary": "美国海军军舰现身古巴近海，Fox称有报道指美国可能对古巴发动军事打击；ABC称特朗普政府与五角大楼日益频繁讨论军事行动，五角大楼称在该区域进行“训练活动”。",
+      "author": "FoxNews",
+      "id": "2136796816574206438",
+      "sources": [
+        {
+          "id": "2136796816574206438",
+          "author": "FoxNews",
+          "url": "https://x.com/FoxNews/status/2136796816574206438",
+          "published_at": "Sat Dec 26 12:10:35 +0000 2026"
+        },
+        {
+          "id": "2136668577558339813",
+          "author": "ABC",
+          "url": "https://x.com/ABC/status/2136668577558339813",
+          "published_at": "Sat Dec 26 03:41:00 +0000 2026"
+        }
+      ],
+      "icon": "⚓",
+      "resonance": false,
+      "event": "美军舰现身古巴近海",
+      "new_information": "军舰现身古巴近海，媒体称美方讨论可能的军事行动",
+      "urgency_reason": "",
+      "attention_source_ids": [
+        "2136796816574206438",
+        "2136668577558339813"
+      ],
+      "evidence": [
+        {
+          "source_id": "2136796816574206438",
+          "passage_id": "t0",
+          "quote": "A U.S. Navy warship is spotted off the coast of Cuba as reports emerge of a possible American military strike on the communist-run island."
+        },
+        {
+          "source_id": "2136668577558339813",
+          "passage_id": "t0",
+          "quote": "A U.S. Navy warship was seen Thursday morning sailing toward Cuba, as the Trump administration and the Pentagon have been increasingly discussing possible military action against the island nation."
+        },
+        {
+          "source_id": "2136668577558339813",
+          "passage_id": "t1",
+          "quote": "The Pentagon said the U.S. is conducting \"training events\" in the area."
+        }
+      ],
+      "editorial_version": 2
+    }
+  ],
+  "last_updated": "2026-12-26"
+}
